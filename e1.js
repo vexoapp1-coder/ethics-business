@@ -2,38 +2,38 @@
 export const L1 = [
  {
   "id": "lec1",
-  "no": "محاضرة 1",
-  "title": "مقدمة: المادة، والمهنة، والمفاهيم الأساسية",
-  "track": "أخلاقيات",
-  "source": "1-Introduction.pdf — 36 صفحة",
-  "summary": "المحاضرة بتحدد شكل المادة وتقييمها، وبعدين تدخل في تعريف المهنة الهندسية، وتعزيز مصلحة الجمهور، والخلفية التاريخية لأخلاقيات الهندسة، والمفاهيم الثلاثة اللي بتبني عليها المادة كلها: الكفاءة، والمسؤولية، والسلامة.",
+  "no": "Lecture 1",
+  "title": "Introduction: the course, the profession, and the core concepts",
+  "track": "ethics",
+  "source": "1-Introduction.pdf — 36 slides",
+  "summary": "The lecture sets out how the course is assessed, then moves to what a profession is, what the engineering profession is, how promoting the public interest is defined, where engineering ethics came from, and the three ideas the whole course rests on: competence, responsibility and safety.",
   "parts": [
    {
     "id": "p1",
-    "title": "إطار المادة والتقييم",
+    "title": "Course framework and assessment",
     "blocks": [
      {
       "k": "p",
-      "text": "المادة اسمها Engineering Law, Ethics, and Business Foundations وكودها HUM x71، لطلبة البرامج العلمية الخاصة (SSP) بكلية الهندسة، والمحاضرات بتوقيع M. Hassan."
+      "text": "The course is Engineering Law, Ethics, and Business Foundations, code HUM x71, taught to students of the Special Science Programs in the Faculty of Engineering. The lectures are signed M. Hassan."
      },
      {
       "k": "bullets",
       "items": [
-       "التقييم: الحضور 5 درجات، الميدترم الأول 25، الميدترم الثاني 20، والفاينل 50.",
-       "نوع الأسئلة في كل الامتحانات: اختيار من متعدد (MCQ).",
-       "الانتقال من جروب لجروب تاني غير مسموح، والحضور نفسه مش بيتتبع.",
-       "المرجع الأساسي: Martin وSchinzinger، كتاب Ethics in Engineering، McGraw Hill، 2005، بالإضافة لمقالات ومواقع عن التعليم الهندسي والجمعيات المهنية وقوانين الهندسة."
+       "Assessment: attendance 5 marks, first midterm 25, second midterm 20, final 50.",
+       "Every exam is multiple choice (MCQ).",
+       "Moving from one group to another is not allowed, and attendance itself is not tracked.",
+       "Main reference: Martin and Schinzinger, Ethics in Engineering, McGraw Hill, 2005, alongside articles and sites on engineering education, professional societies and engineering law."
       ]
      },
      {
       "k": "note",
-      "text": "الامتحانات بتحط الأخلاق والقوانين والتسويق في ورقة واحدة، فالميدترم مش مقسوم مواد."
+      "text": "The exams put ethics, law and marketing on one paper, so the midterm is not split by topic."
      }
     ],
     "questions": [
      {
       "id": "l1q1",
-      "stem": "طالب حضّر كل المحاضرات، وجاب 20 من 25 في الميدترم الأول و15 من 20 في الميدترم الثاني. قبل الفاينل بيسأل صاحبه: «أقصى درجة أقدر أوصلها في المادة كام؟»",
+      "stem": "A student attended every lecture and scored 20 out of 25 on the first midterm and 15 out of 20 on the second. Before the final he asks a friend: \"What is the highest total I can still reach in this course?\"",
       "options": [
        "100",
        "95",
@@ -41,280 +41,280 @@ export const L1 = [
        "90"
       ],
       "correct": 3,
-      "why": "توزيع الدرجات: حضور 5 + ميدترم أول 25 + ميدترم ثاني 20 + فاينل 50. اللي جمعه الطالب 5 + 20 + 15 = 40، والفاينل 50، فالمجموع الأقصى 90. اللي بيختار 100 أو 95 بينسى إن الميدترمين سحبوا درجات خلاص، واللي بيختار 85 بينسى الحضور.",
-      "ref": "محاضرة 1 — شريحة 6"
+      "why": "The marks are attendance 5 + first midterm 25 + second midterm 20 + final 50. He already holds 5 + 20 + 15 = 40, and the final is worth 50, so the ceiling is 90. Answering 100 or 95 forgets that the two midterms have already taken their share, and 85 forgets the attendance marks.",
+      "ref": "Lecture 1 — slide 6"
      },
      {
       "id": "l1q2",
-      "stem": "قبل الميدترم، طالب بيجهّز إجابات طويلة على شكل مقال لكل موضوع في المحاضرات، لأنه متوقع إن الأسئلة «تحليلية مفتوحة». صاحبه بيقوله إن شكله غلط. مين الصح وليه؟",
+      "stem": "Before the midterm a student prepares long essay-style answers for every topic, expecting \"open analytical questions\". A friend tells him that is the wrong preparation. Who is right, and why?",
       "options": [
-       "الاتنين صح، لأن الميدترم مقال والفاينل اختيار من متعدد",
-       "الطالب صح، لأن الأخلاق موضوع رأي ومينفعش يتقاس باختيار من متعدد",
-       "صاحبه صح، لأن كل الامتحانات في المادة MCQ فالتدريب لازم يكون على اختيار من متعدد",
-       "مفيش قاعدة، كل دكتور بيحدد شكل ورقته"
+       "Both: the midterm is essay and the final is multiple choice",
+       "The student: ethics is a matter of opinion and cannot be tested by multiple choice",
+       "The friend: every exam in this course is MCQ, so practice has to be multiple choice",
+       "Neither: each instructor decides the format of his own paper"
       ],
       "correct": 2,
-      "why": "المحاضرة بتقول صريح إن نوع الامتحانات MCQ، ومن غير استثناء للميدترم أو الفاينل. الاستعداد بإجابات مقال بيضيع وقت على شكل مش موجود في الورقة.",
-      "ref": "محاضرة 1 — شريحة 6"
+      "why": "The lecture states plainly that the exams are MCQ, with no exception for the midterm or the final. Preparing essay answers spends time on a format that will not appear on the paper.",
+      "ref": "Lecture 1 — slide 6"
      },
      {
       "id": "l1q3",
-      "stem": "طالب عنده تعارض في الجدول مع جروب تاني في نفس المادة، فقرر يحضر مع الجروب التاني ويقدم معاهم. إيه موقف اللائحة زي ما المحاضرة قالتها؟",
+      "stem": "A student has a timetable clash with another group taking the same course, so he decides to attend with that group and sit the exam with them. What does the course rule say?",
       "options": [
-       "مسموح، لأن الحضور نفسه مش بيتتبع",
-       "مسموح مرة واحدة في الترم",
-       "مسموح لو الدكتور وافق",
-       "غير مسموح بالانتقال من جروب لجروب"
+       "Allowed, because attendance itself is not tracked",
+       "Allowed once per term",
+       "Allowed if the instructor agrees",
+       "Moving from one group to another is not allowed"
       ],
       "correct": 3,
-      "why": "الشريحة بتقول «Moving from one group to another is NOT allowed»، وفي نفس الوقت بتقول إن الحضور مش بيتتبع. يعني عدم تتبع الحضور مش إذن بالانتقال؛ القرارين منفصلين.",
-      "ref": "محاضرة 1 — شريحة 6"
+      "why": "The slide says \"Moving from one group to another is NOT allowed\" while also saying attendance is not tracked. Not tracking attendance is not permission to switch groups; the two rules are separate.",
+      "ref": "Lecture 1 — slide 6"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "ليه أخلاقيات الهندسة قضية حقيقية؟",
+    "title": "Why engineering ethics is a real issue",
     "blocks": [
      {
       "k": "key",
-      "text": "أخلاقيات الهندسة قضية حقيقية بالأخص في المشروعات الكبيرة، لأنها بتأثر في أعداد كبيرة من الناس."
+      "text": "Engineering ethics is a real issue, above all on large projects, because those projects affect large numbers of people."
      },
      {
       "k": "p",
-      "text": "المحاضرة بتفتح النقاش بسؤال: الشخص الأخلاقي يقدر يبقى مهندس أخلاقي بسهولة، ولا محتاج توجيه؟ وبعده أسئلة تطبيقية: هل نقدر نطبق أخلاقيات الهندسة؟ مين اللي يطبقها؟ امتى؟ إزاي؟ وإيه التحديات؟"
+      "text": "The lecture opens with a discussion question: can an ethical person simply be an ethical engineer, or does he need guidance? It then asks applied questions: can engineering ethics be applied at all, who applies it, when, how, and what are the challenges?"
      },
      {
       "k": "note",
-      "text": "الأسئلة دي مقصودة تفضل مفتوحة في المحاضرة الأولى. اللي بيتحسم بعدها إن الأخلاق المهنية مش مجرد نية شخصية، وإن تطبيقها له شروط وأدوات."
+      "text": "These questions are meant to stay open in the first lecture. What the course settles afterwards is that professional ethics is not merely a personal intention, and that applying it needs conditions and tools."
      }
     ],
     "questions": [
      {
       "id": "l1q4",
-      "stem": "مهندس شغال في محطة معالجة بتخدم حي كامل، ومدير المشروع بيقوله في اجتماع: «الأخلاق دي حاجة شخصية، إحنا هنا بنتكلم هندسة وتكاليف وجدول». إزاي تقييم الكلام ده على أساس المحاضرة؟",
+      "stem": "An engineer on a treatment plant serving a whole district is told by the project manager in a meeting: \"Ethics is a personal matter. Here we talk engineering, cost and schedule.\" How should that be judged on the lecture's terms?",
       "options": [
-       "غلط، لأن المدير ملزم يوقف المشروع لحد ما تحسم لجنة أخلاقية",
-       "صح، بشرط إن المشروع يلتزم بالقانون فقط",
-       "صح، لأن الأخلاق قرار فردي خارج نطاق المشروع",
-       "غلط، لأن المشروعات الكبيرة بتأثر في أعداد كبيرة من الناس، فالأخلاق جوهر العمل الهندسي فيها"
+       "Wrong: the manager must halt the project until an ethics committee rules",
+       "Right, provided the project complies with the law",
+       "Right: ethics is an individual decision outside the scope of a project",
+       "Wrong: large projects affect large numbers of people, so ethics is central to the engineering work itself"
       ],
       "correct": 3,
-      "why": "المحاضرة بتبدأ من إن أخلاقيات الهندسة قضية حقيقية بالأخص في المشروعات الكبيرة لأن تأثيرها بيطال أعداد كبيرة من الناس. واللي بيحوّل الموضوع لقضية شخصية أو بيستبدل الأخلاق بالقانون بيخالف نقطة البداية دي، واللي بيخترع إجراء (لجنة أخلاقية توقف المشروع) مش موجود في المحاضرة.",
-      "ref": "محاضرة 1 — شريحة 11"
+      "why": "The lecture starts from the claim that engineering ethics is a real issue, especially on large projects, because their impact reaches large numbers of people. Anyone who turns it into a private matter or swaps ethics for law contradicts that starting point, and the option about an ethics committee halting the project invents a procedure the lecture never mentions.",
+      "ref": "Lecture 1 — slide 11"
      },
      {
       "id": "l1q5",
-      "stem": "طالب بيقول: «أنا شخص أخلاقي، فمش محتاج أدرس أخلاقيات الهندسة». المحاضرة بتعامل السؤال ده إزاي؟",
+      "stem": "A student says: \"I am an ethical person, so I do not need to study engineering ethics.\" How does the lecture handle that?",
       "options": [
-       "بتقول إن الأخلاق المهنية مستحيلة التعلم",
-       "بتأكد كلامه: الشخصية الأخلاقية كافية",
-       "بتقول إن الأخلاق في الهندسة مجرد سمعة الشركة",
-       "بتفتحه كنقاش وتكمّل بأسئلة التطبيق: هل يمكن تطبيقها، مين يطبقها، امتى وإزاي، وإيه التحديات"
+       "It says professional ethics cannot be taught",
+       "It agrees: personal character is enough",
+       "It says ethics in engineering is only a matter of company reputation",
+       "It keeps it as a discussion and moves to application: can it be applied, who applies it, when and how, and what the challenges are"
       ],
       "correct": 3,
-      "why": "الشريحة بتحط السؤال كـ«Group discussion» وبعده خمسة أسئلة تطبيق: إمكان التطبيق، ومين، وامتى، وإزاي، والتحديات. يعني المحاضرة مش بتحسم إن الشخصية كافية، ومش بتنكر التعلم، وإنما بتنقل النقاش للتطبيق.",
-      "ref": "محاضرة 1 — شريحة 16"
+      "why": "The slide poses the question as a group discussion and follows it with five applied questions: whether it can be applied, by whom, when, how, and what the challenges are. The lecture does not conclude that character is enough, nor that it cannot be learned; it moves the argument to application.",
+      "ref": "Lecture 1 — slide 16"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "المهنة الهندسية وتعزيز مصلحة الجمهور",
+    "title": "The engineering profession and promoting the public interest",
     "blocks": [
      {
       "k": "p",
-      "text": "المحاضرة بتسأل: إيه هي المهنة؟ وإيه المهنة الهندسية؟ وبتعرض فيديو ونماذج للمهنة الهندسية، وبعدها تحدد إن تعزيز رفاهية الجمهور بيتكون من تلات حاجات مع بعض."
+      "text": "The lecture asks what a profession is and what the engineering profession is, shows a video and models of the profession, and then defines promoting the well-being of the public as three things held together."
      },
      {
       "k": "bullets",
       "items": [
-       "(1) عدم القيام بأفعال محظورة مهنيًا.",
-       "(2) منع الضرر عن الجمهور.",
-       "(3) العمل بشكل إيجابي على تعزيز رفاهية الجمهور."
+       "(1) Not doing acts that the profession forbids.",
+       "(2) Preventing harm to the public.",
+       "(3) Actively working to promote the public's well-being."
       ]
      },
      {
       "k": "note",
-      "text": "التلاتة مع بعض. الاكتفاء بعدم الضرر جزء واحد من التلاتة، مش التعريف كله."
+      "text": "All three together. Stopping at \"do no harm\" covers one of the three, not the definition."
      }
     ],
     "questions": [
      {
       "id": "l1q6",
-      "stem": "مهندس صيانة في مصنع لقى إن عيب في تصميم صمام ممكن يسرب غاز في ورشة مجاورة لسكن. هو مش مسؤول عن التصميم، ومفيش قانون بيجبره يبلغ. عايز يحدد موقفه من «تعزيز رفاهية الجمهور» زي ما المحاضرة عرّفتها. إيه أنسب تصرف؟",
+      "stem": "A maintenance engineer finds a valve design fault that could leak gas into a workshop next to housing. He is not responsible for the design and no law obliges him to report. Judged against the lecture's definition of promoting the public's well-being, what should he do?",
       "options": [
-       "يستنى لحد ما يحصل حادث ويتأكد إن العيب حقيقي",
-       "يكتفي بإنه ما يشاركش في تركيب الصمام",
-       "ما يعملش حاجة تخصه، لأنه ملتزم بس باللي في القانون",
-       "يبلّغ ويشتغل على منع الضرر، ويساهم إيجابيًا في حماية الورشة والسكان"
+       "Wait until an accident proves the fault is real",
+       "Simply decline to take part in installing the valve",
+       "Nothing: he is answerable only to the law",
+       "Report it, work to prevent the harm, and take an active part in protecting the workshop and the residents"
       ],
       "correct": 3,
-      "why": "تعريف تعزيز رفاهية الجمهور في المحاضرة تلات عناصر: الامتناع عن الأفعال المحظورة مهنيًا، ومنع الضرر، والتعزيز الإيجابي للرفاهية. واللي بيعمل العنصر الأول بس (الامتناع) بيسيب الضرر يحصل، واللي بيستبدل الأخلاق بالقانون بيستنى نصًا صريحًا، واللي بيأجل لحد ما حد يشتكي بيخالف فكرة المنع الاستباقي.",
-      "ref": "محاضرة 1 — شريحة 23"
+      "why": "The lecture defines promoting the public's well-being as three elements: refraining from acts forbidden to the profession, preventing harm, and actively promoting well-being. Acting only on the first leaves the harm to happen, waiting for an explicit legal duty is the legal-minimum reading the lecture rejects, and waiting for a complaint contradicts the idea of preventing harm before it occurs.",
+      "ref": "Lecture 1 — slide 23"
      },
      {
       "id": "l1q7",
-      "stem": "في امتحان، سؤال بيسأل عن «promoting the well-being of the public». طالب كتب: «إن المهندس ما يعملش أفعال محظورة مهنيًا وما يضرش الناس». إيه اللي ناقص في إجابته؟",
+      "stem": "An exam question asks about \"promoting the well-being of the public\". A student writes: \"The engineer does not do anything the profession forbids and does not harm people.\" What is missing?",
       "options": [
-       "مفيش ناقص، ده التعريف الكامل",
-       "ناقص ذكر القانون المصري",
-       "ناقص ذكر إن المسؤولية فردية",
-       "ناقص العنصر الإيجابي: العمل الفعلي على تعزيز رفاهية الجمهور"
+       "Nothing: that is the full definition",
+       "A reference to Egyptian law",
+       "A statement that responsibility is individual",
+       "The active element: actually working to promote the public's well-being"
       ],
       "correct": 3,
-      "why": "العنصر التالت في الشريحة هو «Actively promoting the public's well-being». إجابة الطالب غطّت الأول والتاني بس، فحوّلت التعريف لموقف سلبي.",
-      "ref": "محاضرة 1 — شريحة 23"
+      "why": "The third element on the slide is \"Actively promoting the public's well-being\". The student's answer covers the first two only, which turns the definition into a passive one.",
+      "ref": "Lecture 1 — slide 23"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "الخلفية التاريخية",
+    "title": "Historical background",
     "blocks": [
      {
       "k": "p",
-      "text": "أخلاقيات الهندسة كتخصص لسه حديثة، وأصغر من أخلاقيات الطب (قسم أبقراط) وأخلاقيات القانون. السبب اللي المحاضرة بتطرحه: التركيز كان على المنتجات وتأثيرها على المجتمع، مش على «الدراما الإنسانية» اللي ورا إنتاجها، يعني مفيش اهتمام بالمهندسين كبشر."
+      "text": "Engineering ethics is a young speciality, smaller than medical ethics (the Hippocratic oath) and legal ethics. The reason the lecture gives is that attention went to products and their effect on society rather than to the human drama behind making them, that is, the engineers themselves were not the subject."
      },
      {
       "k": "bullets",
       "items": [
-       "من السبعينيات بدأ الاهتمام المنظم من المهندسين ومن تخصصات أكاديمية تانية.",
-       "أخلاقيات الهندسة بقت «تخصص بيني» بيضم الفلسفة والعلوم الاجتماعية والقانون ونظرية الأعمال، بالإضافة لنظرية الهندسة.",
-       "1758 ق.م: قانون بناء بابل.",
-       "1838: كود البواخر الأمريكي، وبيتضمن فحص وسائل الأمان في السفن والغلايات والمحركات.",
-       "1848: Boston Society of Civil Engineers، وبعدها 1884: IEEE، و1915: American Association of Engineers، و1934: NSPE.",
-       "في أوائل القرن العشرين، منظمات هندسية كتير بدأت تضع أكواد أخلاق لأعضائها."
+       "From the 1970s organised interest began, both from engineers and from other academic disciplines.",
+       "Engineering ethics became an interdisciplinary field drawing on philosophy, the social sciences, law and business theory alongside engineering theory.",
+       "1758 BC: the Babylonian building code.",
+       "1838: the American steamboat code, covering inspection of safety measures in vessels, boilers and engines.",
+       "1848: Boston Society of Civil Engineers; then 1884: IEEE; 1915: American Association of Engineers; 1934: NSPE.",
+       "In the early twentieth century many engineering organisations began writing codes of ethics for their members."
       ]
      }
     ],
     "questions": [
      {
       "id": "l1q8",
-      "stem": "دكتور بيسأل في الامتحان: إيه أقدم وثيقة تنظيم مذكورة في المحاضرة والخاصة بالبناء؟",
+      "stem": "An exam asks for the oldest document in the lecture that regulates construction. Which is it?",
       "options": [
-       "كود البواخر الأمريكي 1838",
-       "قسم أبقراط 460–370 ق.م",
-       "قانون بناء بابل 1758 ق.م",
-       "كود أخلاق NSPE سنة 1934"
+       "The American steamboat code, 1838",
+       "The Hippocratic oath, 460-370 BC",
+       "The Babylonian building code, 1758 BC",
+       "The NSPE code of ethics, 1934"
       ],
       "correct": 2,
-      "why": "قانون بناء بابل سنة 1758 قبل الميلاد هو الأقدم في القائمة. كود البواخر 1838 متأخر عنه بألفين سنة تقريبًا، وقسم أبقراط قسم طبي مش وثيقة بناء، وNSPE منظمة 1934.",
-      "ref": "محاضرة 1 — شرائح 27–29"
+      "why": "The Babylonian building code of 1758 BC is the oldest item on the list. The steamboat code comes roughly two thousand years later, the Hippocratic oath is a medical oath rather than a construction document, and the NSPE dates from 1934.",
+      "ref": "Lecture 1 — slides 27-29"
      },
      {
       "id": "l1q9",
-      "stem": "طالب بيكتب في بحث إن أخلاقيات الهندسة «بدأت كتخصص منظم مع إنشاء أول جمعية هندسية في 1848». إيه الغلط في الجملة؟",
+      "stem": "A student writes that engineering ethics \"began as an organised speciality with the first engineering society in 1848\". What is wrong with the sentence?",
       "options": [
-       "البداية كانت سنة 1884 مع IEEE",
-       "البداية كانت سنة 1934 مع NSPE",
-       "مفيش غلط، الجمعيات الهندسية هي بداية التخصص",
-       "البداية المنظمة للتخصص كانت في السبعينيات، أما 1848 فبداية تأسيس جمعيات هندسية"
+       "It began in 1884 with the IEEE",
+       "It began in 1934 with the NSPE",
+       "Nothing: the societies are where the speciality began",
+       "Organised work on the speciality began in the 1970s; 1848 is the start of engineering societies"
       ],
       "correct": 3,
-      "why": "المحاضرة بتفصل بين الاتنين: الجمعيات بدأت من 1848، لكن الاهتمام النظامي بأخلاقيات الهندسة كتخصص مبدأش غير في السبعينيات، ووقتها بقت تخصص بيني.",
-      "ref": "محاضرة 1 — شريحة 26 و30"
+      "why": "The lecture separates the two: the societies start in 1848, but systematic attention to engineering ethics as a speciality only begins in the 1970s, when it also became interdisciplinary.",
+      "ref": "Lecture 1 — slides 26 and 30"
      },
      {
       "id": "l1q10",
-      "stem": "ليه أخلاقيات الهندسة اتأخرت عن أخلاقيات الطب والقانون في الظهور كتخصص؟",
+      "stem": "Why did engineering ethics appear as a speciality later than medical and legal ethics?",
       "options": [
-       "لأن الطب والقانون أقدم مهن من الهندسة بقرون",
-       "لأن القانون كان بيمنع تدريس الأخلاق للمهندسين",
-       "لأن المهندسين مكانوش بيقعوا في مشاكل أخلاقية",
-       "لأن التركيز كان على المنتجات وتأثيرها على المجتمع، مش على البشر اللي بيصنعوها"
+       "Because medicine and law are centuries older as professions",
+       "Because the law forbade teaching ethics to engineers",
+       "Because engineers never faced ethical problems",
+       "Because attention went to products and their effect on society rather than to the people who make them"
       ],
       "correct": 3,
-      "why": "الشريحة بتقول إن التركيز كان على المنتجات وتأثيرها على المجتمع بدل «الدراما الإنسانية» ورا إنتاجها، ومفيش اهتمام بالمهندسين كبشر. وأي تفسير بيرجع التأخر لغياب القوانين أو لقلة عدد المهندسين مش في المحاضرة؛ السبب اللي ذكرته هو التركيز على المنتجات وإغفال البشر اللي ورا إنتاجها.",
-      "ref": "محاضرة 1 — شريحة 26"
+      "why": "The slide says attention went to products and their impact on society rather than to the human drama behind producing them, and that engineers as people were not the focus. Any explanation resting on absent laws or on the number of engineers is not in the lecture; the stated cause is the focus on products at the expense of the people behind them.",
+      "ref": "Lecture 1 — slide 26"
      }
     ]
    },
    {
     "id": "p5",
-    "title": "المفاهيم الأساسية: الكفاءة، المسؤولية، السلامة",
+    "title": "Core concepts: competence, responsibility, safety",
     "blocks": [
      {
       "k": "p",
-      "text": "المفاهيم الأساسية للسلوك المهني الهندسي اللي المادة بتبني عليها:"
+      "text": "The core concepts of professional engineering conduct that the course builds on:"
      },
      {
       "k": "bullets",
       "items": [
-       "الكفاءة (Competence): المهندس خبير معرفي، واللي بتاخده في الكلية.",
-       "المسؤولية (Responsibility): المعرفة قوة ولازم تُستخدم بحكمة، وبتتمرن عليها في أي شغل جماعي كطالب. وسؤال المحاضرة: لو إحنا مهندسين مسؤولين، هل محتاجين accountability كمان؟",
-       "السلامة (Safety): المهندس لازم يكون واعي بالضرر المحتمل وحساس ليه ويسعى لتجنبه، ودي مش مادة السلامة بس."
+       "Competence: the engineer is a knowledge expert, and this is what the degree trains.",
+       "Responsibility: knowledge is power and must be used wisely; it is practised in any group work as a student. The lecture's question: if we are responsible engineers, do we also need accountability?",
+       "Safety: the engineer must be aware of possible harm, sensitive to it and work to avoid it, and this is not the same as the safety course."
       ]
      },
      {
       "k": "key",
-      "text": "المسؤولية القانونية فردية، والمحاضرة مش بتشتغل عليها (مش موضوعها مين هيتم محاسبته). المسؤولية الأخلاقية مشتركة."
+      "text": "Legal responsibility is individual, and the lecture does not work on it (who gets punished is not its subject). Moral responsibility is shared."
      }
     ],
     "questions": [
      {
       "id": "l1q11",
-      "stem": "مهندس دارس تصميم الخزان كويس جدًا وذاكر الكود، لكنه ما حسبش إيه اللي يحصل للخزان بعد عشرين سنة استخدام ولا إيه اللي يحصل لو اتحط في تربة مختلفة. أنهي مفهوم أساسي من مفاهيم المحاضرة أهمله؟",
+      "stem": "An engineer designs a tank carefully and knows the code by heart, but never asks what happens to the tank after twenty years of service or what happens if it is installed in different soil. Which core concept did he neglect?",
       "options": [
-       "الحياد",
-       "السلامة",
-       "الكفاءة",
-       "المسؤولية"
+       "Neutrality",
+       "Safety",
+       "Competence",
+       "Responsibility"
       ],
       "correct": 1,
-      "why": "السلامة في المحاضرة معناها الوعي بالضرر المحتمل والحساسية له والسعي لتجنبه، و«مش مادة السلامة بس». المهندس هنا كفء في حدود المنهج، لكنه ما اشتغلش على الضرر المحتمل على المدى الطويل، وده بالظبط اللي السلامة بتغطيه.",
-      "ref": "محاضرة 1 — شريحة 32"
+      "why": "Safety in the lecture means awareness of possible harm, sensitivity to it, and working to avoid it, and it is explicitly not the same as the safety course. The engineer here is competent within the syllabus but never worked on possible harm over the long run, which is exactly what safety covers.",
+      "ref": "Lecture 1 — slide 32"
      },
      {
       "id": "l1q12",
-      "stem": "انهار سقالة في موقع، ونيابة بتسأل: مين المسؤول اللي هيتم محاسبته؟ وفي نفس الوقت فريق المشروع بيسأل: إحنا كفريق قصرنا في إيه؟ إزاي المحاضرة بتفرّق بين السؤالين؟",
+      "stem": "A scaffold collapses on site. The prosecution asks who will be held accountable, while the project team asks where the team fell short. How does the lecture separate the two questions?",
       "options": [
-       "مفيش فرق، المسؤولية دايمًا فردية",
-       "الاتنين سؤال قانوني واحد",
-       "الأول عن المسؤولية القانونية وهي فردية، والتاني عن المسؤولية الأخلاقية وهي مشتركة",
-       "الأول أخلاقي والتاني قانوني"
+       "There is no difference: responsibility is always individual",
+       "They are the same legal question",
+       "The first is legal responsibility, which is individual; the second is moral responsibility, which is shared",
+       "The first is ethical and the second is legal"
       ],
       "correct": 2,
-      "why": "الشريحة بتفصل: المسؤولية القانونية فردية، والمحاضرة مش مركزة على مين هيتم محاسبته. المسؤولية الأخلاقية مشتركة. سؤال النيابة قانوني، وسؤال الفريق أخلاقي.",
-      "ref": "محاضرة 1 — شريحة 33"
+      "why": "The slide separates them: legal responsibility is individual and the lecture does not focus on who is punished, while moral responsibility is shared. The prosecution's question is legal; the team's question is ethical.",
+      "ref": "Lecture 1 — slide 33"
      },
      {
       "id": "l1q13",
-      "stem": "جملة «المعرفة قوة ولازم تُستخدم بحكمة» بتربط بين مفهومين في المحاضرة. إيه هما؟",
+      "stem": "The sentence \"knowledge is power and must be used wisely\" links two of the lecture's concepts. Which two?",
       "options": [
-       "الكفاءة والمسؤولية",
-       "السلامة والقانون",
-       "المسؤولية والحضور",
-       "الكفاءة والسلامة"
+       "Competence and responsibility",
+       "Safety and law",
+       "Responsibility and attendance",
+       "Competence and safety"
       ],
       "correct": 0,
-      "why": "الكفاءة هي إن المهندس خبير معرفي (المعرفة)، والمسؤولية هي إن القوة دي تُستخدم بحكمة. السلامة مفهوم تالت مستقل: الوعي بالضرر المحتمل وتجنبه.",
-      "ref": "محاضرة 1 — شريحة 32"
+      "why": "Competence is the engineer as a knowledge expert, which is the power, and responsibility is the requirement to use that power wisely. Safety is a separate third concept: awareness of possible harm and avoiding it.",
+      "ref": "Lecture 1 — slide 32"
      }
     ]
    },
    {
     "id": "p6",
-    "title": "مفيش كتاب قواعد",
+    "title": "There is no rulebook",
     "blocks": [
      {
       "k": "key",
-      "text": "مفيش «rulebook» فيه أوامر ونواهي ثابتة يتعلمها المهندس وينفذها. اللي لازم يتعلمه الطالب هو أدوات تحليلية يطبقها على خبرات، عشان يقدر يحكم على ملاءمة الأفعال والقرارات في حياته المهنية. وده هيبقى أوضح مع نظريات الأخلاق."
+      "text": "There is no rulebook of fixed do's and don'ts for an engineer to learn and apply. What the student must learn are analytical tools to apply to experience, so as to judge whether actions and decisions are fitting in professional life. This becomes clearer with ethical theory."
      }
     ],
     "questions": [
      {
       "id": "l1q14",
-      "stem": "مهندس جديد طلب من مديره «قائمة بالأوامر والنواهي» عشان يمشي عليها في القرارات الصعبة. إيه الرد اللي يتفق مع المحاضرة؟",
+      "stem": "A new engineer asks his manager for \"a list of do's and don'ts\" to follow in hard decisions. What answer fits the lecture?",
       "options": [
-       "القائمة موجودة في كتاب Martin وSchinzinger كجدول جاهز",
-       "القائمة موجودة في كود النقابة ويتبعها حرفيًا",
-       "القرارات الأخلاقية كلها متروكة للضمير من غير أي أدوات",
-       "مفيش كتاب قواعد ثابت؛ المطلوب أدوات تحليل تتطبق على الخبرة عشان تحكم على القرار"
+       "The list exists as a ready-made table in Martin and Schinzinger",
+       "The list is in the professional code and is followed literally",
+       "Ethical decisions are left entirely to conscience, with no tools",
+       "There is no fixed rulebook; what is needed is analytical tools applied to experience to judge the decision"
       ],
       "correct": 3,
-      "why": "الشريحة بتنفي وجود rulebook فيه do's and don'ts، وبتقول إن الطالب لازم يتعلم أدوات تحليلية ويطبقها على خبرات للحكم على ملاءمة الأفعال. واللي بيحوّل النقاش لضمير فردي بيخالف فكرة الأدوات، لأن الضمير وحده مش أداة تحليل.",
-      "ref": "محاضرة 1 — شريحة 35"
+      "why": "The slide denies that a rulebook of do's and don'ts exists and says the student must learn analytical tools and apply them to experience in order to judge whether actions are fitting. Turning the discussion into private conscience also misses the point, since conscience alone is not a tool of analysis.",
+      "ref": "Lecture 1 — slide 35"
      }
     ]
    }
@@ -322,141 +322,141 @@ export const L1 = [
  },
  {
   "id": "lec2",
-  "no": "محاضرة 2",
-  "title": "موضوعات أخلاقيات الهندسة",
-  "track": "أخلاقيات",
-  "source": "2-Themes of Engineering ethics.pdf — 27 صفحة",
-  "summary": "المحاضرة بتمشي على مسار المهمة الهندسية من التصميم للتخلص من المنتج، وتحدد المشكلة الأخلاقية المحتملة في كل مرحلة، وبعدين أسباب فشل المشروعات، والموضوعات السبعة لأخلاقيات الهندسة، ومفاهيم أساسية (الوقاية، وأصحاب المصلحة، والنسبية الأخلاقية، والمعضلات)، وخطوات حل المعضلة.",
+  "no": "Lecture 2",
+  "title": "Themes of engineering ethics",
+  "track": "ethics",
+  "source": "2-Themes of Engineering ethics.pdf — 27 slides",
+  "summary": "The lecture follows the engineering mission from design to disposal and names the ethical problem waiting at each stage, then covers why engineering problems happen, the seven themes of engineering ethics, the working concepts (preventive ethics, stakeholders, relativism, dilemmas), and the steps for resolving a dilemma.",
   "parts": [
    {
     "id": "p1",
-    "title": "مسار المهمة الهندسية",
+    "title": "The engineering mission chain",
     "blocks": [
      {
       "k": "p",
-      "text": "أي منتج هندسي بيمشي في سلسلة مراحل متتابعة، وكل مرحلة ليها طبيعة قرار مختلفة:"
+      "text": "Every engineered product moves through a chain of stages, and each stage carries a different kind of decision:"
      },
      {
       "k": "bullets",
       "items": [
-       "التصميم المبدئي (Conceptual design)، وتحديد الأهداف (Goals).",
-       "التحليل التفصيلي (Detailed analysis)، ثم المحاكاة والنماذج الأولية (Simulation, prototyping).",
-       "الجدولة (Scheduling)، ثم الشراء (Purchasing).",
-       "تصنيع الأجزاء (Fabrication)، ثم التجميع/الإنشاء (Assembly/construction).",
-       "ضبط الجودة والاختبار (Quality control/testing)، ثم الإعلان والبيع (Advertising and sales).",
-       "الشحن والتركيب والتدريب (Shipping, installation, training)، ثم وسائل وإجراءات السلامة.",
-       "الاستخدام (Use)، ثم الصيانة وقطع الغيار والإصلاح.",
-       "متابعة تأثير المنتج (Monitoring)، ثم إعادة التدوير/التخلص (Recycling/disposal)."
+       "Conceptual design, and setting goals.",
+       "Detailed analysis, then simulation and prototyping.",
+       "Scheduling, then purchasing.",
+       "Fabrication of parts, then assembly or construction.",
+       "Quality control and testing, then advertising and sales.",
+       "Shipping, installation and training, then safety measures and procedures.",
+       "Use, then maintenance, spare parts and repair.",
+       "Monitoring the product's effect, then recycling or disposal."
       ]
      }
     ],
     "questions": [
      {
       "id": "l2q1",
-      "stem": "فريق تصميم استلم مشروع مضخة، وبدأ فورًا في تحليل تفصيلي وحسابات إجهادات، وبعد شهرين اكتشف إن العميل كان عايز المضخة لمياه شرب مش لصرف صناعي، فاتغيرت كل الافتراضات. أنهي مرحلة اتخطت؟",
+      "stem": "A design team takes on a pump project and goes straight into detailed analysis and stress calculations. Two months later it discovers the client wanted the pump for drinking water, not industrial effluent, and every assumption has to change. Which stage was skipped?",
       "options": [
-       "التحليل التفصيلي",
-       "الصيانة وقطع الغيار",
-       "ضبط الجودة",
-       "تحديد الأهداف (Goals)"
+       "Detailed analysis",
+       "Maintenance and spare parts",
+       "Quality control",
+       "Setting the goals"
       ],
       "correct": 3,
-      "why": "مسار المهمة في المحاضرة بيبدأ بالتصميم المبدئي ثم تحديد الأهداف قبل التحليل التفصيلي. الفريق دخل التحليل التفصيلي قبل ما يثبّت الأهداف (نوع الاستخدام)، فرجع لورا شهرين.",
-      "ref": "محاضرة 2 — شرائح 4–6"
+      "why": "The mission chain starts with conceptual design and setting the goals before detailed analysis. The team entered detailed analysis before fixing the goal (what the water is for), and lost two months going back.",
+      "ref": "Lecture 2 — slides 4-6"
      },
      {
       "id": "l2q2",
-      "stem": "شركة بتختبر نموذج أولي لمعدة ثقيلة، والاختبارات كلها اتعملت في ورشة مغلقة على أرض مستوية وفي جو جاف، مع إن المعدة هتشتغل في مواقع ترابية وممطرة. المشكلة دي بتقع في أنهي مرحلة؟",
+      "stem": "A company tests a prototype of heavy equipment entirely in a closed workshop on flat ground in dry weather, although the machine will work on muddy sites in the rain. Which stage does the problem belong to?",
       "options": [
-       "الإعلان والبيع",
-       "إعادة التدوير",
-       "المحاكاة والنماذج الأولية (Simulation, prototyping)",
-       "الشراء"
+       "Advertising and sales",
+       "Recycling",
+       "Simulation and prototyping",
+       "Purchasing"
       ],
       "correct": 2,
-      "why": "المحاضرة بتحط تحت «Simulation, prototyping» المشكلة الآتية: اختبار النموذج الأولي في أفضل الظروف فقط أو عدم إكمال الاختبار. الاختبار في ورشة مغلقة على أرض مستوية هو بالظبط «أفضل الظروف».",
-      "ref": "محاضرة 2 — شريحة 7"
+      "why": "Under simulation and prototyping the lecture lists testing the prototype only under the best conditions, or not completing the testing. A closed workshop on flat ground is exactly \"the best conditions\".",
+      "ref": "Lecture 2 — slide 7"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "المشكلة الأخلاقية المحتملة في كل مهمة",
+    "title": "The ethical problem waiting at each task",
     "blocks": [
      {
       "k": "p",
-      "text": "لكل مهمة هندسية مشكلتها الخاصة. الجدول ده أهم جزء في المحاضرة للامتحان، لأن الأسئلة بتيجي بموقف والمطلوب تحدد المرحلة:"
+      "text": "Every engineering task has its own problem. This table is the part of the lecture most likely to be examined, because the question gives a situation and asks you to name the stage:"
      },
      {
       "k": "table",
       "head": [
-       "المهمة",
-       "المشكلة الأخلاقية المحتملة"
+       "Task",
+       "Possible ethical problem"
       ],
       "rows": [
        [
-        "التصميم المبدئي",
-        "انتهاك براءات الاختراع أو الأسرار التجارية"
+        "Conceptual design",
+        "Infringement of patents or trade secrets"
        ],
        [
-        "الأهداف",
-        "تصميم بيعتمد على مواد غير متاحة أو غير مختبرة"
+        "Goals",
+        "A design resting on materials that are unavailable or untested"
        ],
        [
-        "التحليل التفصيلي",
-        "استخدام حاسم لبيانات الهاندبوك وبرامج كمبيوتر مبنية على منهجيات غير معروفة"
+        "Detailed analysis",
+        "Decisive use of handbook data and computer programs built on unknown methodologies"
        ],
        [
-        "المحاكاة والنماذج",
-        "اختبار النموذج في أفضل الظروف فقط أو عدم إكماله"
+        "Simulation and prototyping",
+        "Testing the prototype only under the best conditions, or not completing the tests"
        ],
        [
-        "الجدولة",
-        "وعد بإنجاز غير واقعي مبني على بيانات غير كافية"
+        "Scheduling",
+        "Promising an unrealistic completion date based on insufficient data"
        ],
        [
-        "الشراء",
-        "اختبار غير كافٍ للأجزاء المشتراة"
+        "Purchasing",
+        "Inadequate testing of bought-in parts"
        ],
        [
-        "تصنيع الأجزاء",
-        "جودة متغيرة للمواد والمصنعية"
+        "Fabrication",
+        "Variable quality of materials and workmanship"
        ],
        [
-        "التجميع/الإنشاء",
-        "تجاهل الإجهاد الناتج عن الحركات المتكررة على العمال"
+        "Assembly and construction",
+        "Ignoring the strain that repetitive movement puts on workers"
        ],
        [
-        "ضبط الجودة والاختبار",
-        "الاختبار مش مستقل لكنه تحت مدير الإنتاج"
+        "Quality control and testing",
+        "Testing that is not independent but sits under the production manager"
        ],
        [
-        "الإعلان والبيع",
-        "إعلان مضلل (في التوافر أو الجودة)"
+        "Advertising and sales",
+        "Misleading advertising, whether about availability or quality"
        ],
        [
-        "الشحن والتركيب والتدريب",
-        "التركيب والتدريب متعاقد عليهما من الباطن"
+        "Shipping, installation, training",
+        "Installation and training subcontracted out"
        ],
        [
-        "وسائل السلامة",
-        "غياب «مخرج سلامة» بسيط"
+        "Safety measures",
+        "The absence of a simple safety exit"
        ],
        [
-        "الاستخدام",
-        "كتالوجات التشغيل مش جاهزة"
+        "Use",
+        "Operating manuals that are not ready"
        ],
        [
-        "الصيانة وقطع الغيار",
-        "التردد في استدعاء المنتج (recall) بعد اكتشاف عيب"
+        "Maintenance and spare parts",
+        "Reluctance to recall a product after a defect is found"
        ],
        [
-        "متابعة المنتج",
-        "مفيش إجراء رسمي لمتابعة دورة حياة المنتج"
+        "Monitoring",
+        "No formal procedure for following the product through its life"
        ],
        [
-        "إعادة التدوير/التخلص",
-        "الإعلان العام عن المخاطر"
+        "Recycling and disposal",
+        "Public disclosure of risks"
        ]
       ]
      }
@@ -464,325 +464,325 @@ export const L1 = [
     "questions": [
      {
       "id": "l2q3",
-      "stem": "مصنع بيصنع لوحات كهربائية، ومدير الإنتاج هو اللي بيوقع على نتائج اختبار الجودة بنفسه، وبيرفض أي عينة تتعاد لأنها «بتعطّل الخط». المشكلة دي بتخص أنهي مرحلة، وإيه جوهرها؟",
+      "stem": "A plant making electrical panels has the production manager sign off the quality test results himself, and he refuses to re-test any sample because it \"holds up the line\". Which stage does this belong to, and what is the problem?",
       "options": [
-       "ضبط الجودة والاختبار، والاختبار مش مستقل لكنه تحت مدير الإنتاج",
-       "الإعلان والبيع، وإعلان مضلل",
-       "تصنيع الأجزاء، والجودة متغيرة",
-       "المتابعة، ومفيش إجراء رسمي"
+       "Quality control and testing, where testing is not independent but sits under the production manager",
+       "Advertising and sales, with misleading claims",
+       "Fabrication, with variable quality",
+       "Monitoring, with no formal procedure"
       ],
       "correct": 0,
-      "why": "الجدول بيحط تحت «Quality control/testing»: الاختبار مش مستقل لكنه تحت مدير الإنتاج. وجود مدير الإنتاج كصاحب قرار النتائج هو فقدان الاستقلال، مش مشكلة جودة المواد.",
-      "ref": "محاضرة 2 — شريحة 8"
+      "why": "The table puts under quality control and testing: testing that is not independent but under the production manager. The manager deciding his own results is a loss of independence, not a materials quality problem.",
+      "ref": "Lecture 2 — slide 8"
      },
      {
       "id": "l2q4",
-      "stem": "شركة أجهزة منزلية عرفت إن موديل معين بيسبب حرائق في حالات نادرة، فقررت تأجيل قرار استدعاء المنتج لحد ما «البيانات تتأكد أكتر»، مع إنها بتستمر في البيع. المشكلة دي بتخص أنهي مرحلة؟",
+      "stem": "A home appliance company learns that one model causes fires in rare cases, and decides to postpone any recall until \"the data is firmer\" while continuing to sell. Which stage does this belong to?",
       "options": [
-       "الشراء",
-       "الاستخدام",
-       "وسائل السلامة",
-       "الصيانة وقطع الغيار والإصلاح"
+       "Purchasing",
+       "Use",
+       "Safety measures",
+       "Maintenance, spare parts and repair"
       ],
       "correct": 3,
-      "why": "تحت «Maintenance, parts, repairs» المحاضرة بتحط: التردد في استدعاء المنتج بعد ما يتكتشف إنه معيب. التأجيل مع استمرار البيع هو بالظبط التردد ده.",
-      "ref": "محاضرة 2 — شريحة 8"
+      "why": "Under maintenance, parts and repairs the lecture lists reluctance to recall a product once a defect is known. Postponing while sales continue is exactly that reluctance.",
+      "ref": "Lecture 2 — slide 8"
      },
      {
       "id": "l2q5",
-      "stem": "مهندس في شركة ناشئة بيستخدم في التصميم المبدئي آلية اتعلمها من شركة كان شغال فيها، والآلية دي كانت متسجلة كبراءة اختراع لصاحب العمل القديم. أنهي بند في الجدول بيتحقق هنا؟",
+      "stem": "An engineer at a startup uses, in conceptual design, a mechanism he learned at his previous employer, where it was patented by that employer. Which row of the table is triggered?",
       "options": [
-       "غياب مخرج سلامة",
-       "انتهاك براءات الاختراع أو الأسرار التجارية في التصميم المبدئي",
-       "كتالوج التشغيل مش جاهز",
-       "وعد بإنجاز غير واقعي"
+       "Absence of a safety exit",
+       "Infringement of patents or trade secrets in conceptual design",
+       "An operating manual that is not ready",
+       "Promising an unrealistic completion date"
       ],
       "correct": 1,
-      "why": "تحت «Conceptual design» المحاضرة بتحط انتهاك براءات الاختراع أو الأسرار التجارية. المشكلة ظهرت في مرحلة التصميم المبدئي، والبقية بنود مراحل تانية.",
-      "ref": "محاضرة 2 — شريحة 7"
+      "why": "Under conceptual design the lecture lists infringement of patents or trade secrets. The problem arises at the design stage, and the other options belong to later stages.",
+      "ref": "Lecture 2 — slide 7"
      },
      {
       "id": "l2q6",
-      "stem": "مدير مشروع وعد العميل بتسليم محطة مياه في 8 شهور بدل 14، اعتمادًا على «تقديرات سريعة» من غير جدول زمني مفصّل، وبعدين ضغط على الفريق عشان يلحق. المشكلة في أنهي مرحلة؟",
+      "stem": "A project manager promises the client a water plant in 8 months instead of 14, based on \"quick estimates\" with no detailed schedule, then presses the team to catch up. Which stage is the problem in?",
       "options": [
-       "إعادة التدوير",
-       "التحليل التفصيلي",
-       "الجدولة (Scheduling)",
-       "التجميع والإنشاء"
+       "Recycling",
+       "Detailed analysis",
+       "Scheduling",
+       "Assembly and construction"
       ],
       "correct": 2,
-      "why": "تحت «Scheduling of tasks»: الوعد بإنجاز غير واقعي مبني على بيانات غير كافية. الضغط على الفريق نتيجة، لكن أصل المشكلة هو الوعد في مرحلة الجدولة.",
-      "ref": "محاضرة 2 — شريحة 7"
+      "why": "Under scheduling the lecture lists promising an unrealistic completion date based on insufficient data. Pressing the team is the consequence; the origin of the problem is the promise made at the scheduling stage.",
+      "ref": "Lecture 2 — slide 7"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "أسباب المشاكل الهندسية",
+    "title": "Why engineering problems happen",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "نقص الرؤية: تفكير الجماعة (group thinking) بيشجع القبول على حساب التفكير النقدي، ومحتاجين تشجيع التفكير خارج الصندوق. وتفكير الجماعة مختلف عن القيم المشتركة.",
-       "عدم الكفاءة: وده بيرتبط بمدى جدّيتك في الدراسة.",
-       "نقص الوقت أو المواد المناسبة: سوء إدارة.",
-       "عقلية الصوامع (silo mentality): المعلومات مقسمة، ومحتاجين مشاركة معلومات.",
-       "الاستخدام أو التخلص غير السليم من المنتج.",
-       "عدم الأمانة وضغط الإدارة للاختصارات: وإيه «الخط الأحمر» بتاعك؟",
-       "عدم الانتباه لأداء المنتج: محتاجين متابعة الأداء بعد انتهاء المشروع."
+       "Lack of vision: group thinking rewards agreement at the expense of critical thought, and thinking outside the box needs encouraging. Group thinking is not the same as shared values.",
+       "Incompetence: tied to how seriously you take your studies.",
+       "Lack of time or of suitable materials: poor management.",
+       "Silo mentality: information is compartmentalised, and information needs to be shared.",
+       "Improper use or disposal of the product.",
+       "Dishonesty and management pressure for shortcuts: what is your bottom line?",
+       "Inattention to how the product performs: performance has to be followed after the project ends."
       ]
      }
     ],
     "questions": [
      {
       "id": "l2q7",
-      "stem": "فريق كامل في شركة استشاري اتفق في اجتماع إن «التصميم كده كفاية» مع إن واحد من الفريق عنده اعتراض فني، وسكت عشان ما يبقاش الشخص اللي بيعطّل. المحاضرة بتسمي الظاهرة دي إيه، وبتحذّر من إيه؟",
+      "stem": "A whole team at a consultancy agrees in a meeting that \"the design is good enough\", although one member has a technical objection and stays quiet so as not to be the one who holds things up. What does the lecture call this, and what does it warn against?",
       "options": [
-       "تفكير الجماعة، وهو مش زي القيم المشتركة وبيضعّف التفكير النقدي",
-       "قيم مشتركة، وهي مطلوبة",
-       "نقص الكفاءة، والحل المذاكرة",
-       "عقلية الصوامع، والحل مشاركة المعلومات"
+       "Group thinking, which is not shared values and weakens critical thought",
+       "Shared values, which are desirable",
+       "Incompetence, solved by studying",
+       "Silo mentality, solved by sharing information"
       ],
       "correct": 0,
-      "why": "السكوت من أجل التوافق هو group thinking، والمحاضرة بتحطّه تحت نقص الرؤية وبتفرّقه صريح عن القيم المشتركة. عقلية الصوامع حاجة تانية (تقسيم المعلومات)، ونقص الكفاءة مرتبط بجدية الدراسة.",
-      "ref": "محاضرة 2 — شريحة 10"
+      "why": "Staying quiet for the sake of agreement is group thinking, which the lecture files under lack of vision and explicitly separates from shared values. Silo mentality is a different failure (compartmentalised information), and incompetence is tied to how seriously one studies.",
+      "ref": "Lecture 2 — slide 10"
      },
      {
       "id": "l2q8",
-      "stem": "في مشروع مشترك بين تلات إدارات، كل إدارة بتحتفظ ببياناتها الفنية عندها، ومهندس التصميم بياخد قرارات على بيانات ناقصة لأن حد تاني عنده الجزء المكمّل. أنهي سبب من أسباب المشاكل ينطبق؟",
+      "stem": "In a joint project across three departments each department keeps its technical data to itself, so the design engineer decides on incomplete data because someone else holds the missing half. Which cause applies?",
       "options": [
-       "الإعلان المضلل",
-       "عدم الكفاءة",
-       "نقص الوقت",
-       "عقلية الصوامع وتقسيم المعلومات"
+       "Misleading advertising",
+       "Incompetence",
+       "Lack of time",
+       "Silo mentality and compartmentalised information"
       ],
       "correct": 3,
-      "why": "الوصف مطابق لـ«silo mentality: compartmentalized information»، والمحاضرة بتحط الحل: الحاجة لمشاركة المعلومات.",
-      "ref": "محاضرة 2 — شريحة 10"
+      "why": "The description matches \"silo mentality: compartmentalized information\", and the lecture gives the remedy: information needs to be shared.",
+      "ref": "Lecture 2 — slide 10"
      },
      {
       "id": "l2q9",
-      "stem": "مدير بيقول لمهندس: «العيب ده صغير، ولو ذكرناه في التقرير هيتأخر التسليم، سجّله كملاحظة على الجنب». إيه اللي المحاضرة بتحطه كسؤال حاسم هنا؟",
+      "stem": "A manager tells an engineer: \"The defect is minor. If we put it in the report the handover slips, so log it as a side note.\" What question does the lecture treat as decisive here?",
       "options": [
-       "هل المدير أعلى منك في الدرجة؟ لأن الطاعة أولوية",
-       "إيه الخط الأحمر (bottom line) بتاعك، لأن ضغط الإدارة للاختصارات وعدم الأمانة سبب أساسي للمشاكل",
-       "هل التقرير هيتقرأ من العميل؟ لأن ده اللي يحدد",
-       "هل العيب مذكور في الكود؟ لأن الكود هو المرجع الوحيد"
+       "Is the manager senior to you, since obedience comes first",
+       "What is your bottom line, since dishonesty and management pressure for shortcuts are a basic cause of problems",
+       "Will the client read the report, since that is what decides",
+       "Is the defect mentioned in the code, since the code is the only reference"
       ],
       "correct": 1,
-      "why": "المحاضرة بتحط «Dishonesty and management pressure for shortcuts — What is your bottom line?». السؤال مش عن الكود ولا التسلسل الإداري، وإنما عن الحد اللي مش هتعديه.",
-      "ref": "محاضرة 2 — شريحة 10"
+      "why": "The lecture raises \"dishonesty and management pressure for shortcuts: what is your bottom line?\". The question is neither the code nor the chain of command; it is the line you will not cross.",
+      "ref": "Lecture 2 — slide 10"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "موضوعات أخلاقيات الهندسة السبعة",
+    "title": "The seven themes of engineering ethics",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "1) المشروعات الهندسية تجارب اجتماعية بتولّد إمكانيات جديدة ومخاطر، والمهندسون شركاء في المسؤولية عن خلق المنافع ومنع الضرر والإشارة للمخاطر.",
-       "2) القيم الأخلاقية سارية في كل جوانب التطور التكنولوجي، فالأخلاق والتميّز الهندسي بيمشوا مع بعض (افتكر خطوات أي منتج هندسي).",
-       "3) المعنى الشخصي والالتزامات الشخصية مهمة في أخلاقيات الهندسة، مع مبادئ المسؤولية المكتوبة في أكواد الأخلاق والملزمة لكل المهندسين.",
-       "4) تعزيز السلوك المسؤول أهم من معاقبة الأخطاء. والاهتمامات الأخلاقية أهم من الاهتمامات القانونية.",
-       "5) المعضلات الأخلاقية بتحصل في الهندسة لأن القيم الأخلاقية كتيرة وبتتعارض.",
-       "6) أخلاقيات الهندسة لازم تستكشف المستوى الجزئي (قرارات الأفراد والشركات) والكلي (الاتجاه العام للتطور التكنولوجي)، والاتنين مترابطين.",
-       "7) التطور التكنولوجي بيستحق تفاؤلًا حذرًا، يعني تفاؤل مع حذر."
+       "1) Engineering projects are social experiments that generate new possibilities and new risks, and engineers share responsibility for creating the benefits, preventing harm and pointing out the risks.",
+       "2) Ethical values run through every part of technological development, so ethics and engineering excellence go together (think of the stages of any engineered product).",
+       "3) Personal meaning and personal commitment matter in engineering ethics, alongside the principles written into codes of ethics that bind every engineer.",
+       "4) Promoting responsible conduct matters more than punishing wrongdoing, and ethical concerns matter more than legal ones.",
+       "5) Ethical dilemmas arise in engineering because ethical values are many and they conflict.",
+       "6) Engineering ethics has to work at the micro level (decisions of individuals and firms) and the macro level (the general direction of technological development), and the two are connected.",
+       "7) Technological development deserves cautious optimism, that is, optimism together with caution."
       ]
      }
     ],
     "questions": [
      {
       "id": "l2q10",
-      "stem": "مهندس بيقول: «إحنا بنسلّم منتج ونمشي، المسؤولية تبدأ بعد ما العميل يستلم». أنهي موضوع من موضوعات المحاضرة بيخالف الكلام ده؟",
+      "stem": "An engineer says: \"We hand over the product and walk away; responsibility starts when the client takes delivery.\" Which of the lecture's themes contradicts him?",
       "options": [
-       "الموضوع الخامس: تعارض القيم",
-       "الموضوع الأول: المشروعات تجارب اجتماعية والمهندس مسؤول عن منع الضرر والإشارة للمخاطر",
-       "الموضوع السادس: المستوى الجزئي والكلي",
-       "الموضوع السابع: التفاؤل الحذر"
+       "Theme five: conflicting values",
+       "Theme one: projects are social experiments and the engineer is responsible for preventing harm and pointing out risks",
+       "Theme six: the micro and macro levels",
+       "Theme seven: cautious optimism"
       ],
       "correct": 1,
-      "why": "الموضوع الأول بيقول إن المشروعات الهندسية تجارب اجتماعية بتولّد منافع ومخاطر، والمهندس بيشارك في المسؤولية عن خلق المنافع ومنع الضرر والإشارة للمخاطر، فالمسؤولية مش بتنتهي بالتسليم.",
-      "ref": "محاضرة 2 — شريحة 12"
+      "why": "Theme one says engineering projects are social experiments that generate benefits and risks, and that the engineer shares responsibility for creating benefits, preventing harm and pointing out risks, so responsibility does not end at handover.",
+      "ref": "Lecture 2 — slide 12"
      },
      {
       "id": "l2q11",
-      "stem": "شركة عندها حادثة بسبب إهمال، والمدير عايز «يعاقب اللي غلط جامد عشان الناس تتعظ». المحاضرة بتقول إن الأولوية في أخلاقيات الهندسة حاجة تانية. إيه هي؟",
+      "stem": "After an accident caused by negligence, a manager wants to \"punish the guilty hard so people learn a lesson\". The lecture puts something else first in engineering ethics. What?",
       "options": [
-       "تغيير فريق العمل بالكامل",
-       "تسريع الإنتاج لتعويض الخسارة",
-       "تعزيز السلوك المسؤول أهم من معاقبة الأخطاء",
-       "تغطية الحادثة قانونيًا قبل أي حاجة"
+       "Replacing the whole team",
+       "Speeding up production to recover the loss",
+       "Promoting responsible conduct matters more than punishing wrongdoing",
+       "Covering the incident legally before anything else"
       ],
       "correct": 2,
-      "why": "الموضوع الرابع: «Promoting responsible conduct is even more important than punishing wrong doings»، ومعاه إن الاهتمامات الأخلاقية أهم من القانونية.",
-      "ref": "محاضرة 2 — شريحة 13"
+      "why": "Theme four: promoting responsible conduct is even more important than punishing wrong doings, and it comes with the claim that ethical concerns outrank legal ones.",
+      "ref": "Lecture 2 — slide 13"
      },
      {
       "id": "l2q12",
-      "stem": "دكتور بيسأل عن معنى «cautious optimism» في الموضوع السابع. أنهي إجابة أدق؟",
+      "stem": "An exam asks what \"cautious optimism\" means in theme seven. Which answer is most exact?",
       "options": [
-       "رفض التكنولوجيا الجديدة لحد ما تثبت أمانها",
-       "حذر مطلق لأن كل تكنولوجيا جديدة خطر",
-       "تفاؤل بالتطور التكنولوجي مع حذر في تطبيقه",
-       "تفاؤل مطلق لأن التكنولوجيا بتحل كل المشاكل"
+       "Rejecting new technology until it is proven safe",
+       "Unqualified caution, because every new technology is dangerous",
+       "Optimism about technological development together with caution in applying it",
+       "Unqualified optimism, because technology solves every problem"
       ],
       "correct": 2,
-      "why": "الشريحة بتترجمها: optimism with caution. وأي إجابة بتقع في ناحية واحدة (تفاؤل خالص أو حذر خالص) مش هي المقصودة، لأن المحاضرة بتجمع الاتنين.",
-      "ref": "محاضرة 2 — شريحة 14"
+      "why": "The slide glosses it as optimism with caution. Any answer that lands on one side only, pure optimism or pure caution, misses the point, because the lecture holds the two together.",
+      "ref": "Lecture 2 — slide 14"
      }
     ]
    },
    {
     "id": "p5",
-    "title": "مفاهيم أساسية: الوقاية، أصحاب المصلحة، النسبية، المعضلات",
+    "title": "Working concepts: prevention, stakeholders, relativism, dilemmas",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "أخلاقيات الهندسة كمجموعة قيم: المسؤوليات والحقوق اللي المفروض يتبناها المشتغلون بالهندسة، مع المثل والالتزامات الشخصية المرغوبة.",
-       "أخلاقيات الهندسة كمجال بحث: دراسة القرارات والسياسات والقيم المرغوبة أخلاقيًا في الممارسة والبحث الهندسي، يعني لازم تتطبق.",
-       "الأخلاق الوقائية (Preventive ethics): تفكير وعمل أخلاقي هدفه منع الضرر الأخلاقي والمعضلات القابلة للتجنب؛ المهندس لازم يكون استباقي ويتوقع المعضلات ويحللها، شبه تصميم أنظمة السلامة وبرامج الصيانة الوقائية.",
-       "نظرية أصحاب المصلحة (Stakeholder theory): للشركة مسؤوليات تجاه كل الجماعات اللي ليها مصلحة حيوية فيها: الموظفين، العملاء، الموزعين، الموردين، المجتمعات المحلية، والجمهور. ومحتاج جهد منظم لتحديدهم والتواصل معاهم، والفرق بين الإشراك (involving) والإبلاغ (informing).",
-       "النسبية الأخلاقية (Ethical relativism): إن الأفعال تكون صحيحة أخلاقيًا داخل مجتمع معين لما تكون مقبولة بقانون أو عرف أو تقاليد هذا المجتمع، وبس بسبب كده.",
-       "المعضلة الأخلاقية: موقف بتتعارض فيه أسباب أخلاقية، أو تطبيق القيم الأخلاقية بيبقى مش واضح، ومش ظاهر فورًا اللي المفروض يتعمل."
+       "Engineering ethics as a set of values: the responsibilities and rights engineers are expected to adopt, along with desirable personal ideals and commitments.",
+       "Engineering ethics as a field of study: the study of morally desirable decisions, policies and values in engineering practice and research, which means it has to be applied.",
+       "Preventive ethics: ethical thinking and action aimed at preventing moral harm and avoidable dilemmas; the engineer should be proactive, anticipating and analysing dilemmas, much like designing safety systems and preventive maintenance programmes.",
+       "Stakeholder theory: the firm has responsibilities to every group with a vital interest in it, namely employees, customers, distributors, suppliers, local communities and the public. Identifying them and communicating with them takes organised effort, and there is a difference between involving and informing.",
+       "Ethical relativism: acts are morally right within a given society when they are accepted by that society's law, custom or tradition, and for that reason alone.",
+       "Ethical dilemma: a situation in which ethical reasons conflict, or in which applying ethical values is unclear, and it is not immediately obvious what should be done."
       ]
      }
     ],
     "questions": [
      {
       "id": "l2q13",
-      "stem": "شركة بتصمم ماكينة جديدة، وبدل ما تستنى حادثة وتحللها، عملت مراجعة استباقية للمخاطر المتوقعة وحطّت إجراءات تمنعها قبل الإنتاج. ده مثال على إيه؟",
+      "stem": "Designing a new machine, a company does not wait for an accident to analyse one. It reviews the expected risks up front and puts procedures in place to prevent them before production. What is this an example of?",
       "options": [
-       "معضلة أخلاقية",
-       "النسبية الأخلاقية",
-       "الأخلاق الوقائية (Preventive ethics)",
-       "نظرية أصحاب المصلحة"
+       "An ethical dilemma",
+       "Ethical relativism",
+       "Preventive ethics",
+       "Stakeholder theory"
       ],
       "correct": 2,
-      "why": "الأخلاق الوقائية هي التفكير والعمل الأخلاقي لمنع الضرر والمعضلات القابلة للتجنب، والمحاضرة بتشبهها بتصميم أنظمة السلامة وبرامج الصيانة الوقائية.",
-      "ref": "محاضرة 2 — شريحة 18"
+      "why": "Preventive ethics is ethical thinking and action aimed at preventing harm and avoidable dilemmas, which the lecture compares to designing safety systems and preventive maintenance programmes.",
+      "ref": "Lecture 2 — slide 18"
      },
      {
       "id": "l2q14",
-      "stem": "مصنع قرر يفتح خط تواصل مع سكان المنطقة، ومش بس يبعتلهم إشعارات بالقرارات اللي اتخذها. الفرق بين الحالتين في المحاضرة إيه؟",
+      "stem": "A plant decides to open a channel with the residents around it rather than simply sending them notices of the decisions it has taken. What is the difference the lecture draws?",
       "options": [
-       "الأول واجب قانوني والتاني اختياري",
-       "الاتنين مطلوبين بس للسكان اللي بيشتكوا",
-       "الأول إشراك (involving) والتاني إبلاغ (informing)، والمحاضرة بتشدد على الفرق",
-       "الاتنين نفس الحاجة"
+       "The first is a legal duty and the second is optional",
+       "Both are required only for residents who complain",
+       "The first is involving and the second is informing, and the lecture stresses the difference",
+       "The two are the same thing"
       ],
       "correct": 2,
-      "why": "تحت نظرية أصحاب المصلحة الشريحة بتكتب «Involving vs. informing !!!»، يعني الفرق جوهري: الإشراك مشاركة، والإبلاغ إعلام من طرف واحد.",
-      "ref": "محاضرة 2 — شريحة 19"
+      "why": "Under stakeholder theory the slide writes \"Involving vs. informing !!!\", meaning the difference is fundamental: involving is participation, informing is one-way notification.",
+      "ref": "Lecture 2 — slide 19"
      },
      {
       "id": "l2q15",
-      "stem": "مدير بيقول: «في البلد اللي إحنا بنشتغل فيها مفيش قانون بيمنع التخلص من المخلفات في النهر، فكده شغلنا صح أخلاقيًا». الادعاء ده بيقوم على أنهي موقف، وإيه مشكلته؟",
+      "stem": "A manager says: \"Where we operate no law forbids dumping waste in the river, so our conduct is ethically correct.\" Which position does that claim rest on, and what is the problem with it?",
       "options": [
-       "الأخلاق الوقائية، ومشكلتها إنها بطيئة",
-       "التفاؤل الحذر، ومشكلته إنه مش واضح",
-       "النسبية الأخلاقية، ومشكلتها إنها بتساوي الصواب الأخلاقي بما يقبله القانون أو العرف في المجتمع",
-       "نظرية أصحاب المصلحة، ومشكلتها إنها بتوسّع المسؤولية"
+       "Preventive ethics, whose problem is that it is slow",
+       "Cautious optimism, whose problem is that it is vague",
+       "Ethical relativism, whose problem is that it equates moral rightness with what a society's law or custom accepts",
+       "Stakeholder theory, whose problem is that it widens responsibility"
       ],
       "correct": 2,
-      "why": "النسبية الأخلاقية بتقول إن الفعل صح داخل مجتمع لما يكون مقبول بقانون أو عرف أو تقاليد هذا المجتمع. والاعتماد على «مفيش قانون» هو تطبيق مباشر لها. المحاضرة بتحطها للنقاش («Do you approve ethical relativism?») وبتعرضها كموقف له اعتراضات، مش كحل.",
-      "ref": "محاضرة 2 — شريحة 20"
+      "why": "Ethical relativism holds that an act is right within a society when that society's law, custom or tradition accepts it. Relying on \"there is no law\" applies it directly. The lecture raises it as a discussion question (\"Do you approve ethical relativism?\") and presents it as a contested position, not a solution.",
+      "ref": "Lecture 2 — slide 20"
      }
     ]
    },
    {
     "id": "p6",
-    "title": "خطوات حل المعضلة الأخلاقية",
+    "title": "Steps for resolving an ethical dilemma",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "1) الوضوح الأخلاقي: حدد القيم الأخلاقية ذات الصلة، يعني هل في حاجة غلط من الناحية الأخلاقية؟",
-       "2) الوضوح المفاهيمي: وضّح المفاهيم الأساسية، يعني إيه القضايا المتضمنة؟",
-       "3) الإلمام بالوقائع: اجمع المعلومات ذات الصلة، وخد وقتك قبل ما تنطّ للحلول.",
-       "4) الإلمام بالخيارات: اعتبر كل الخيارات الحقيقية المتاحة، واسأل: هل تفكير الجماعة هيساعد؟",
-       "5) القرار المُعلَّل: اتخذ قرارًا معقولًا، يعني تقدر تبرره للآخرين. وهل محتاجين نبرر قراراتنا؟"
+       "1) Moral clarity: identify the ethical values at stake, that is, is something morally wrong here?",
+       "2) Conceptual clarity: clarify the basic concepts, that is, what issues are involved?",
+       "3) Informed about the facts: gather the relevant information, and take your time before jumping to solutions.",
+       "4) Informed about the options: consider every real option available, and ask whether group thinking is at work.",
+       "5) A justified decision: reach a reasonable decision, meaning one you can justify to others. And do our decisions need justifying?"
       ]
      },
      {
       "k": "note",
-      "text": "الترتيب هو اللي بيتسأل عليه: قيم، فمفاهيم، فوقائع، فخيارات، فقرار مبرر. الخطوة التالتة هي اللي بتتخطى غالبًا في الامتحانات."
+      "text": "The order is what gets examined: values, then concepts, then facts, then options, then a justified decision. The third step is the one most often skipped."
      }
     ],
     "questions": [
      {
       "id": "l2q16",
-      "stem": "فريق هندسي اتحط قدامه موقف: عميل عايز تعديل بيقلل عامل الأمان عشان يوفّر تكلفة. الفريق اتقفل على «الحل الأوسط» في نص ساعة، من غير ما يسأل عن كود السلامة المصري ولا يحسب التكلفة الفعلية للتعديل. أنهي خطوة اتخطت؟",
+      "stem": "An engineering team faces a client who wants a change that lowers a safety factor to save cost. The team settles on \"a middle solution\" in half an hour without checking the Egyptian safety code or costing the change properly. Which step was skipped?",
       "options": [
-       "الوضوح الأخلاقي",
-       "القرار المعلَّل",
-       "مفيش خطوة اتخطت",
-       "الإلمام بالوقائع (جمع المعلومات قبل الحلول)"
+       "Moral clarity",
+       "A justified decision",
+       "No step was skipped",
+       "Being informed about the facts, before jumping to solutions"
       ],
       "correct": 3,
-      "why": "الخطوة التالتة في المحاضرة: «Informed about the facts: obtain relevant information — spend some time before jumping to solutions». الفريق نطّ للحل قبل جمع الوقائع (الكود والتكلفة الفعلية).",
-      "ref": "محاضرة 2 — شريحة 23"
+      "why": "Step three in the lecture: \"Informed about the facts: obtain relevant information, spend some time before jumping to solutions.\" The team jumped to a solution before gathering the facts, namely the code and the real cost.",
+      "ref": "Lecture 2 — slide 23"
      },
      {
       "id": "l2q17",
-      "stem": "سؤال «هل تفكير الجماعة هيساعد؟» بيظهر في أنهي خطوة من خطوات حل المعضلة؟",
+      "stem": "The question \"will group thinking help here?\" appears in which step of resolving a dilemma?",
       "options": [
-       "القرار المعلَّل (الخطوة الخامسة)",
-       "الوضوح المفاهيمي (الخطوة الثانية)",
-       "الوضوح الأخلاقي (الخطوة الأولى)",
-       "الإلمام بالخيارات (الخطوة الرابعة)"
+       "A justified decision (step five)",
+       "Conceptual clarity (step two)",
+       "Moral clarity (step one)",
+       "Being informed about the options (step four)"
       ],
       "correct": 3,
-      "why": "الشريحة بتحط السؤال تحت الخطوة الرابعة: الإلمام بالخيارات واعتبار كل الخيارات الحقيقية المتاحة، وبعدها بس السؤال عن تفكير الجماعة.",
-      "ref": "محاضرة 2 — شريحة 23"
+      "why": "The slide places the question under step four: being informed about the options and considering every real option available, and only then asking about group thinking.",
+      "ref": "Lecture 2 — slide 23"
      }
     ]
    },
    {
     "id": "p7",
-    "title": "الشركة مقابل الفرد، وتشبيه التصميم",
+    "title": "Firm versus individual, and the design analogy",
     "blocks": [
      {
       "k": "p",
-      "text": "ليه التركيز اتحوّل من أخلاقيات المهندس الفرد لأخلاقيات الشركات؟ لأن الموارد العامة نمت (سكك حديد، ترع، ومشروعات كبيرة مكنش يقدر يعملها غير مؤسسات تكنولوجية ضخمة)، والطلب على المهندسين انفجر، والتدريب بقى قايم على العلوم والرياضيات. فبقى للشركات دور أكبر من المهندس الفرد، والتركيز انتقل من المهني الأخلاقي للشركات الأخلاقية."
+      "text": "Why did attention shift from the ethics of the individual engineer to the ethics of firms? Because public resources grew (railways, canals and projects only very large technological organisations could build), demand for engineers exploded, and training became scientific and mathematical. Firms came to matter more than the individual engineer, and attention moved from the ethical professional to the ethical firm."
      },
      {
       "k": "p",
-      "text": "وفي جزء تاني مهم: بعض المشاكل الأخلاقية حلولها صح (واجب) أو غلط (محظور)، لكن معضلات تانية ليها أكتر من حل مسموح، وبعضها أفضل أو أسوأ من بعض في جوانب معينة أو إجمالًا."
+      "text": "There is a second point worth keeping: some ethical problems have right (obligatory) and wrong (forbidden) answers, while other dilemmas admit more than one permissible solution, and some of those are better or worse than others on particular counts or overall."
      },
      {
       "k": "key",
-      "text": "التصميم الهندسي نموذج للتفكير في القرار الأخلاقي: بيشمل تحسين وfeedback، وبدائل مسموحة متعددة، وقيم متكاملة، وحلول غير مقبولة بوضوح، وعدم يقين وغموض، وعملية ديناميكية بسلسلة مشاكل. التصميم الهندسي مش ليه حل واحد."
+      "text": "Engineering design is the model for thinking about an ethical decision: it involves optimisation and feedback, several permissible alternatives, integrated values, clearly unacceptable solutions, uncertainty and ambiguity, and a dynamic process of one problem after another. Engineering design does not have only one solution."
      }
     ],
     "questions": [
      {
       "id": "l2q18",
-      "stem": "باحث بيقول إن أخلاقيات الهندسة المفروض تركز على ضمير المهندس الفرد، لأن الشركات «مجرد تجمّع أفراد». إزاي ترد من المحاضرة؟",
+      "stem": "A researcher argues that engineering ethics should focus on the conscience of the individual engineer, because firms are \"just collections of individuals\". How should you answer from the lecture?",
       "options": [
-       "بالرفض، لأن الشركات مش خاضعة للقانون",
-       "بالقبول، لأن المسؤولية القانونية فردية",
-       "بالقبول، لأن الموضوع الرابع بيهتم بالسلوك المسؤول الفردي",
-       "بالرفض، لأن نمو المشروعات الكبيرة والطلب على المهندسين خلّى للشركات دور أكبر، والتركيز اتحوّل لأخلاقيات الشركات"
+       "Disagree, because firms are not subject to law",
+       "Agree, because legal responsibility is individual",
+       "Agree, because theme four cares about responsible individual conduct",
+       "Disagree, because the growth of large projects and of demand for engineers gave firms a larger role and moved attention to the ethics of firms"
       ],
       "correct": 3,
-      "why": "الشريحة بتشرح تحول التركيز: موارد عامة ومشروعات ضخمة، طلب متزايد على المهندسين، تدريب علمي/رياضي، فبقى للشركات دور أكبر، والتركيز انتقل من المهني الأخلاقي للشركات الأخلاقية.",
-      "ref": "محاضرة 2 — شريحة 24"
+      "why": "The slide explains the shift: public resources and very large projects, exploding demand for engineers, scientific and mathematical training. Firms took on a larger role and attention moved from the ethical professional to the ethical firm.",
+      "ref": "Lecture 2 — slide 24"
      },
      {
       "id": "l2q19",
-      "stem": "مدير بيسأل: «إحنا بنعمل تصميم، إزاي ده يساعدنا في قرار أخلاقي؟ التصميم له حسابات والقرار الأخلاقي رأي». إيه أدق رد من المحاضرة؟",
+      "stem": "A manager asks: \"We do design work; how does that help with an ethical decision? Design has calculations, an ethical decision is opinion.\" What is the sharpest answer from the lecture?",
       "options": [
-       "العلاقة إن التصميم له حل واحد صح، والقرار الأخلاقي كمان",
-       "التصميم نموذج للقرار الأخلاقي: بدائل مسموحة متعددة، تحسين وfeedback، قيم متعددة، وعدم يقين، وزي التصميم مش ليه حل واحد",
-       "العلاقة إن الاتنين بيتحكموا بالقانون",
-       "مفيش علاقة، القرار الأخلاقي إلهام شخصي"
+       "The relation is that design has one right answer, and so does an ethical decision",
+       "Design is the model for an ethical decision: several permissible alternatives, optimisation and feedback, multiple values, uncertainty, and like design it has no single solution",
+       "The relation is that both are governed by law",
+       "There is no relation; an ethical decision is personal inspiration"
       ],
       "correct": 1,
-      "why": "الشريحة بتحط تشبيه التصميم بالتفصيل: optimization وfeedback، بدائل مسموحة، دمج قيم متعددة، حلول غير مقبولة، عدم يقين وغموض، عملية ديناميكية، وبتأكد «Engineering design does not have only one solution».",
-      "ref": "محاضرة 2 — شريحة 26"
+      "why": "The slide sets out the analogy in detail: optimisation and feedback, permissible alternatives, integrating multiple values, unacceptable solutions, uncertainty and ambiguity, a dynamic process, and it states that engineering design does not have only one solution.",
+      "ref": "Lecture 2 — slide 26"
      }
     ]
    }
@@ -790,365 +790,365 @@ export const L1 = [
  },
  {
   "id": "lec3a",
-  "no": "محاضرة 3-1",
-  "title": "الهندسة كتجربة اجتماعية",
-  "track": "أخلاقيات",
-  "source": "3-1 Engineering as experimentation.pdf — 21 صفحة",
-  "summary": "المحاضرة بتكبّر فكرة التصميم التكراري لحد ما تشوف المشروع الهندسي كله كتجربة على مقياس اجتماعي بتشمل ناس حقيقيين. وبتشرح التشابه والاختلاف بين المشروع والتجربة، والتعلم من الماضي، وأسباب الكوارث، والموافقة المستنيرة، ومين المسؤول، ومعنى accountability وsafe exits.",
+  "no": "Lecture 3-1",
+  "title": "Engineering as social experimentation",
+  "track": "ethics",
+  "source": "3-1 Engineering as experimentation.pdf — 21 slides",
+  "summary": "The lecture scales the idea of iterative design up until the whole engineering project is a social experiment carried out on real people. It covers how a project resembles an experiment and how it differs, learning from the past, why disasters happen, informed consent, who is responsible, and what accountability and safe exits mean.",
   "parts": [
    {
     "id": "p1",
-    "title": "من التصميم التكراري للتجربة الاجتماعية",
+    "title": "From iterative design to social experiment",
     "blocks": [
      {
       "k": "p",
-      "text": "عملية التصميم الهندسي العادية تكرارية: بتتعمل تصاميم تجريبية، وبتتعدّل على أساس معلومات راجعة من الاختبارات. وده بيحصل في الاختبارات المبدئية أو المحاكاة، وفي مرحلة الإنتاج كمان."
+      "text": "Ordinary engineering design is iterative: trial designs are made and adjusted on the basis of information fed back from testing. This happens in preliminary tests or simulation, and it continues in the production phase."
      },
      {
       "k": "key",
-      "text": "المطلوب إننا نوسّع المفهوم: الهندسة تجربة على مقياس اجتماعي بتشمل أشخاصًا حقيقيين (human subjects)، مش تجربة في معمل."
+      "text": "The lecture asks you to widen the concept: engineering is an experiment on a social scale that involves real human subjects, not a trial in a laboratory."
      }
     ],
     "questions": [
      {
       "id": "l3aq1",
-      "stem": "مهندس بيشتغل في مصنع، وبيعدّل في تصميم ماكينة على أساس قراءات من الاختبارات، وبعد ما الماكينة تدخل الإنتاج بيعدّل تاني على أساس شكاوى التشغيل. زميله بيقول: «التعديل بعد الإنتاج مش تصميم، ده تصليح». على أساس المحاضرة، مين أدق؟",
+      "stem": "An engineer at a plant adjusts a machine design from test readings, and after the machine enters production he adjusts it again from operating complaints. A colleague says: \"Changing it after production is not design, that is repair.\" Judged by the lecture, who is closer?",
       "options": [
-       "المهندس صح، بس فقط لو التعديل بسبب عيب في المواد",
-       "الزميل صح، لأن التصميم بيخلص قبل الإنتاج",
-       "المهندس صح، لأن التصميم التكراري بيعتمد على معلومات راجعة من الاختبارات، والمراجعة مستمرة في مرحلة الإنتاج كمان",
-       "الاتنين غلط، لأن التعديل لازم يكون بقرار إداري"
+       "The engineer, but only if the change is due to a materials defect",
+       "The colleague, because design ends before production",
+       "The engineer, because iterative design relies on feedback from testing and the review continues into production as well",
+       "Neither, because any change needs a management decision"
       ],
       "correct": 2,
-      "why": "المحاضرة بتقول إن التصميم الهندسي تكرارية بتعتمد على معلومات راجعة من الاختبارات، وبتنص إن ده بيتطبق في الاختبارات المبدئية أو المحاكاة وفي مرحلة الإنتاج. يعني التعديل على أساس الfeedback جزء من التصميم، مش تصليح.",
-      "ref": "محاضرة 3-1 — شريحة 5"
+      "why": "The lecture says engineering design is iterative and relies on feedback from tests, and states that this applies to preliminary tests or simulation and to the production phase. Adjusting on feedback is part of design, not repair.",
+      "ref": "Lecture 3-1 — slide 5"
      },
      {
       "id": "l3aq2",
-      "stem": "شركة بتصمم محطة طاقة، ومدير المشروع بيقول: «إحنا بنعمل تجربة على نطاق صغير في المعمل، فلما ننجح ننقل للميدان». إيه اللي المحاضرة بتضيفه على الفهم ده؟",
+      "stem": "A company designing a power plant has a project manager who says: \"We run a small trial in the lab, and when it works we move to the field.\" What does the lecture add to that picture?",
       "options": [
-       "إن التجربة الاجتماعية ممنوعة قانونًا",
-       "إن الميدان مش تجربة لأنه مش علمي",
-       "إن التجربة في المعمل كافية لو اتعملت بدقة",
-       "إن المشروع نفسه على الميدان تجربة على مقياس اجتماعي بتشمل بشر، وده بيغير المسؤوليات"
+       "Social experimentation is legally forbidden",
+       "The field is not an experiment because it is not scientific",
+       "A lab trial is enough if it is done carefully",
+       "The field project is itself a social-scale experiment involving people, which changes the responsibilities"
       ],
       "correct": 3,
-      "why": "المحاضرة بتطلب توسيع المفهوم للهندسة نفسها: تجربة على مقياس اجتماعي بتشمل human subjects. الفكرة دي هي أساس كل باقي المحاضرة: الموافقة المستنيرة، والمسؤولية المشتركة، والمراقبة.",
-      "ref": "محاضرة 3-1 — شريحة 5"
+      "why": "The lecture asks for the concept to be widened to engineering itself: an experiment on a social scale involving human subjects. That idea underpins the rest of the lecture: informed consent, shared responsibility, and monitoring.",
+      "ref": "Lecture 3-1 — slide 5"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "التشابه بين المشروع الهندسي والتجربة",
+    "title": "How a project resembles an experiment",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "(1) الاتنين بيتعملوا في جهل جزئي: فيه عدم يقين كتير في التصميم والمواد وطبيعة الإجهادات. وموهبة المهندس بالظبط في قدرته على إنجاز المهام بأمان ومعاه معرفة جزئية بالقوانين العلمية للطبيعة والمجتمع، وده اللي بيخلي معامل الأمان (safety factor) مهم.",
-       "(2) الاتنين ليهم نتائج غير مؤكدة.",
-       "(3) الاتنين محتاجين مراقبة وتغذية راجعة، مش على المستوى الداخلي بس، وإنما كمان في متابعة استخدام العميل."
+       "(1) Both are carried out in partial ignorance: there is much uncertainty about the design, the materials and the nature of the loads. The engineer's skill lies precisely in completing tasks safely with partial knowledge of the scientific laws of nature and society, which is what makes the safety factor matter.",
+       "(2) Both have uncertain outcomes.",
+       "(3) Both need monitoring and feedback, not only internally but also in following the client's use."
       ]
      }
     ],
     "questions": [
      {
       "id": "l3aq3",
-      "stem": "مهندس إنشائي بيحسب عمود، وبيقرر يستخدم معامل أمان أكبر من الحد الأدنى في الكود لأنه مش متأكد من خواص التربة. زميله بيقول: «ده إهدار للمواد». إيه اللي المحاضرة بتقوله عن القرار ده؟",
+      "stem": "A structural engineer calculating a column decides to use a safety factor above the code minimum because he is unsure of the soil properties. A colleague calls that a waste of material. What does the lecture say about the decision?",
       "options": [
-       "الزميل صح، لأن الكود هو المرجع النهائي",
-       "القرار غلط، لأن معامل الأمان بيقلل الكفاءة",
-       "القرار مبرر، بس فقط في المشروعات الكبيرة",
-       "القرار مبرر، لأن المشروعات بتتعمل في جهل جزئي، ومعامل الأمان بيغطي عدم اليقين"
+       "The colleague is right, because the code is the final reference",
+       "The decision is wrong, because a safety factor reduces efficiency",
+       "The decision is justified, but only on large projects",
+       "The decision is justified, because projects are carried out in partial ignorance and the safety factor covers the uncertainty"
       ],
       "correct": 3,
-      "why": "المحاضرة بتحط التشابه الأول: التنفيذ في جهل جزئي مع عدم يقين في التصميم والمواد والإجهادات، وبتقول إن موهبة المهندس في الإنجاز الآمن بمعرفة جزئية، و«Importance of safety factor».",
-      "ref": "محاضرة 3-1 — شريحة 6"
+      "why": "The first resemblance in the lecture is working in partial ignorance, with uncertainty about design, materials and loads, and it notes the importance of the safety factor.",
+      "ref": "Lecture 3-1 — slide 6"
      },
      {
       "id": "l3aq4",
-      "stem": "شركة سلّمت معدات لمستشفى، وبعد التركيب مفيش أي متابعة لطريقة استخدام الطقم الطبي ولا لأي أعطال متكررة. على أساس التشابه التالت، إيه اللي ناقص؟",
+      "stem": "A company delivers equipment to a hospital and, after installation, follows neither how the medical set is used nor any repeated failures. Judged by the third resemblance, what is missing?",
       "options": [
-       "متابعة الاستخدام عند العميل، لأن المشروع محتاج مراقبة وتغذية راجعة مش داخل الشركة بس",
-       "متابعة أسعار قطع الغيار",
-       "مفيش ناقص، المسؤولية انتهت بالتسليم",
-       "إعلان تسويقي للمعدات"
+       "Monitoring client use, because a project needs monitoring and feedback beyond the firm itself",
+       "Tracking spare part prices",
+       "Nothing is missing; responsibility ended at delivery",
+       "Advertising the equipment"
       ],
       "correct": 0,
-      "why": "التشابه التالت في المحاضرة: المراقبة والتغذية الراجعة، «Not only in-house but also monitoring client use». الشركة بتتابع داخليًا بس، وده جزء من المطلوب.",
-      "ref": "محاضرة 3-1 — شريحة 6"
+      "why": "The third resemblance is monitoring and feedback, \"not only in-house but also monitoring client use\". The company monitors internally only, which is half of what the lecture requires.",
+      "ref": "Lecture 3-1 — slide 6"
      },
      {
       "id": "l3aq5",
-      "stem": "دكتور بيسأل: «ليه المشروع الهندسي بيتشابه مع التجربة في النتائج؟» أنهي إجابة تطابق المحاضرة؟",
+      "stem": "An exam asks why an engineering project resembles an experiment in its outcomes. Which answer matches the lecture?",
       "options": [
-       "لأن المشروع بيطلع نتائج علمية منشورة",
-       "لأن المشروع بيقيس متغيرات في المعمل",
-       "لأن نتائج المشروع غير مؤكدة، زي التجربة",
-       "لأن نتائج المشروع معروفة مقدمًا بالحسابات"
+       "Because the project produces published scientific results",
+       "Because the project measures variables in a laboratory",
+       "Because the project outcomes are uncertain, as in an experiment",
+       "Because the project outcomes are known in advance from the calculations"
       ],
       "correct": 2,
-      "why": "التشابه التاني: «Have uncertain outcomes». واللي بيقول إن المشروع مش معمول لإنتاج معرفة بيخص الاختلاف الرابع، مش التشابه.",
-      "ref": "محاضرة 3-1 — شريحة 6 و15"
+      "why": "The second resemblance is \"Have uncertain outcomes\". The point that a project is not made to produce knowledge belongs to the fourth difference, not to the resemblances.",
+      "ref": "Lecture 3-1 — slides 6 and 15"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "التعلم من الماضي وإدارة المعرفة",
+    "title": "Learning from the past and managing knowledge",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "المهندس لازم يتعلم من نتائج تصميمه وتشغيله السابقة، ومن نتائج مهندسين تانيين: إدارة معرفة، تقارير مراجعة، ودروس مستفادة.",
-       "مش كفاية يعتمد على الهاندبوك وبرامج الكمبيوتر من غير ما يعرف حدود الجداول والخوارزميات اللي جوّاها.",
-       "لازم ينزل الورش ومواقع الإنشاء يتعلم من العمال والمختبرين عن مدى تلبية رغبات العملاء.",
-       "الهندسة عايزة ممارسين فاضلين متيقظين ومطّلعين على كل مرحلة من تاريخ المشروع، وبيتبادلوا أفكار بحرية مع زمايلهم في الإدارات المرتبطة."
+       "The engineer must learn from the results of his own earlier designs and operations, and from those of other engineers: knowledge management, review reports and lessons learned.",
+       "It is not enough to rely on handbooks and computer programs without knowing the limits of the tables and algorithms underneath them.",
+       "He must get out to workshops and construction sites and learn from workers and testers how far client wishes are being met.",
+       "Engineering wants virtuous practitioners who are alert and aware of every stage of the project's history, and who exchange ideas freely with colleagues in related departments."
       ]
      },
      {
       "k": "key",
-      "text": "المهندس المتيقظ محتاج موقف تساؤلي (questioning attitude)، وده مهم للسلامة."
+      "text": "An alert engineer needs a questioning attitude, and that matters for safety."
      }
     ],
     "questions": [
      {
       "id": "l3aq6",
-      "stem": "مهندس بيستخدم برنامج تحليل جاهز، وبيسأله ليه القيمة اللي طلعت كده، فيقول: «البرنامج كده». المشكلة في كلامه إيه على أساس المحاضرة؟",
+      "stem": "An engineer runs a ready-made analysis program and, asked why it produced a certain value, answers: \"That is what the program says.\" What is wrong with that, on the lecture's terms?",
       "options": [
-       "مفيش مشكلة، البرامج أدق من الحساب اليدوي",
-       "مش كفاية تعتمد على الهاندبوك والبرامج من غير معرفة حدود الجداول والخوارزميات اللي تحتها",
-       "المشكلة إنه بيسأل أسئلة كتير",
-       "المشكلة إنه بيستخدم برنامج قديم"
+       "Nothing: programs are more accurate than hand calculation",
+       "It is not enough to rely on handbooks and programs without knowing the limits of the tables and algorithms underneath them",
+       "The problem is that he asks too many questions",
+       "The problem is that he uses old software"
       ],
       "correct": 1,
-      "why": "المحاضرة بتنص: «It is not enough for engineers to rely on handbooks and computer programs without knowing the limits of the tables and algorithms underlying their favorite tools».",
-      "ref": "محاضرة 3-1 — شريحة 7"
+      "why": "The lecture states that it is not enough for engineers to rely on handbooks and computer programs without knowing the limits of the tables and algorithms underlying their favourite tools.",
+      "ref": "Lecture 3-1 — slide 7"
      },
      {
       "id": "l3aq7",
-      "stem": "شركة عندها سجل حافل بمشروعات سابقة، لكن كل مشروع بيبدأ من الصفر، وتقارير الدروس المستفادة بتتكتب وبتتحفظ في درج. أنهي عملية أساسية للتعلم غايبة؟",
+      "stem": "A firm has a long record of past projects, yet every project starts from zero and its lessons-learned reports are written and filed in a drawer. Which basic process of learning is missing?",
       "options": [
-       "إدارة المعرفة (knowledge management)",
-       "السرية",
-       "الموافقة المستنيرة",
-       "معامل الأمان"
+       "Knowledge management",
+       "Confidentiality",
+       "Informed consent",
+       "The safety factor"
       ],
       "correct": 0,
-      "why": "المحاضرة بتربط التعلم من الفشل بإدارة المعرفة: «To learn from failure, we need proper managing of the previous knowledge»، وبتذكر تقارير المراجعة والدروس المستفادة كأدوات.",
-      "ref": "محاضرة 3-1 — شرائح 7 و12"
+      "why": "The lecture ties learning from failure to knowledge management: \"To learn from failure, we need proper managing of the previous knowledge\", and it names review reports and lessons learned as the tools.",
+      "ref": "Lecture 3-1 — slides 7 and 12"
      },
      {
       "id": "l3aq8",
-      "stem": "مهندس تصميم بيفتخر إنه «مبيخرجش من المكتب»، وبيراجع كل حاجة على الورق والبرامج، وبيعتبر إن الورشة مش شغله. إزاي المحاضرة بتقيّم ده؟",
+      "stem": "A design engineer is proud that he \"never leaves the office\", reviews everything on paper and in software, and treats the workshop as none of his business. How does the lecture judge that?",
       "options": [
-       "مقبول، لو معاه تقارير مكتوبة من الموقع",
-       "تقييم إيجابي، لأنه بيحافظ على تركيزه",
-       "تقييم سلبي، لأن المهندس محتاج ينزل الورش والمواقع يتعلم من العمال والمختبرين",
-       "مقبول، لأن المسؤولية على المشرف"
+       "Acceptable, if he has written site reports",
+       "Positively, because he keeps his focus",
+       "Negatively, because the engineer needs to go to workshops and sites and learn from workers and testers",
+       "Acceptable, because responsibility sits with the supervisor"
       ],
       "correct": 2,
-      "why": "المحاضرة بتنص إن المهندسين محتاجين يزوروا الورش ومواقع الإنشاء عشان يتعلموا من العمال والمختبرين مدى تلبية رغبات العملاء، ومحتاجين موقف تساؤلي متيقظ.",
-      "ref": "محاضرة 3-1 — شرائح 8–9"
+      "why": "The lecture says engineers need to visit workshops and construction sites to learn from workers and testers how far client wishes are met, and that they need an alert, questioning attitude.",
+      "ref": "Lecture 3-1 — slides 8-9"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "الأسباب الأساسية للكوارث الهندسية",
+    "title": "The basic causes of engineering disasters",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "العوامل البشرية (human factors): وبتشمل الفشل «الأخلاقي» والحوادث.",
-       "عيوب التصميم: وكثير منها ناتج عن ممارسات غير أخلاقية.",
-       "فشل المواد: «المادة هي ملكة التكنولوجيا».",
-       "ظروف أو بيئات متطرفة: ومحتاجة نمذجة وتوقعات.",
-       "أو تركيبات من الأسباب دي مع بعض."
+       "Human factors, which include ethical failure as well as accidents.",
+       "Design defects, many of which come from unethical practices.",
+       "Material failure: \"materials are the queen of technology\".",
+       "Extreme conditions or environments, which need modelling and prediction.",
+       "Or combinations of these reasons together."
       ]
      },
      {
       "k": "note",
-      "text": "المحاضرة بتأكد إن العوامل البشرية واحدة من الأسباب الرئيسية للفشل، وده اللي بيربط المحاضرة بالمسؤولية الأخلاقية مش بالحسابات بس."
+      "text": "The lecture insists that human factors are one of the main causes of failure, which ties the lecture to moral responsibility rather than to calculations alone."
      }
     ],
     "questions": [
      {
       "id": "l3aq9",
-      "stem": "انهار كوبري في بلد، ولجنة التحقيق طلعت بتلات نتايج: حسابات تصميم ناقصة، وضغط من الإدارة لتسريع التنفيذ، ومادة وصلت مخالفة للمواصفة. إزاي المحاضرة بتصنّف الحالة؟",
+      "stem": "A bridge collapses and the inquiry reports three findings: incomplete design calculations, management pressure to speed up construction, and material that did not meet specification. How does the lecture classify the case?",
       "options": [
-       "ظروف بيئية متطرفة فقط",
-       "سبب واحد بس: فشل المواد",
-       "تركيبة من الأسباب: عيب تصميم وفشل مواد، والعوامل البشرية داخلة فيها",
-       "مفيش تصنيف، كل حادث حالة خاصة"
+       "Extreme environmental conditions only",
+       "One cause only: material failure",
+       "A combination of causes: a design defect and material failure, with human factors inside them",
+       "No classification; every accident is a special case"
       ],
       "correct": 2,
-      "why": "المحاضرة بتحط أربع مجموعات (عوامل بشرية، عيوب تصميم، فشل مواد، ظروف متطرفة) وبتنص على «Combinations of these reasons». الحالة فيها تصميم + مادة + ضغط إداري، فالوصف الأدق تركيبة.",
-      "ref": "محاضرة 3-1 — شريحة 13"
+      "why": "The lecture lists four groups (human factors, design defects, material failure, extreme conditions) and states that combinations occur. This case has design, material and management pressure, so a combination is the accurate description.",
+      "ref": "Lecture 3-1 — slide 13"
      },
      {
       "id": "l3aq10",
-      "stem": "مهندس بيقول: «الكوارث الهندسية سببها حسابات غلط أو مواد غلط، والأخلاق مالها علاقة». إيه اللي المحاضرة بترد بيه؟",
+      "stem": "An engineer says: \"Engineering disasters come from wrong calculations or wrong materials; ethics has nothing to do with it.\" How does the lecture answer?",
       "options": [
-       "إن المواد هي «ملكة التكنولوجيا» وبالتالي السبب دايمًا",
-       "إن العوامل البشرية — بما فيها الفشل الأخلاقي — سبب رئيسي، وكثير من عيوب التصميم ناتجة عن ممارسات غير أخلاقية",
-       "إن الظروف المتطرفة هي التفسير الكافي",
-       "إن الحسابات هي السبب الوحيد"
+       "Materials are \"the queen of technology\" and therefore always the cause",
+       "Human factors, ethical failure among them, are a main cause, and many design defects come from unethical practices",
+       "Extreme conditions are a sufficient explanation",
+       "Calculations are the only cause"
       ],
       "correct": 1,
-      "why": "المحاضرة بتضع العوامل البشرية كسبب أول، وبتحط تحت عيوب التصميم ملاحظة إن كتير منها ناتج عن ممارسات غير أخلاقية، فالربط بين الأخلاق والفشل صريح.",
-      "ref": "محاضرة 3-1 — شريحة 13"
+      "why": "The lecture puts human factors first and notes under design defects that many of them come from unethical practices, so the link between ethics and failure is explicit.",
+      "ref": "Lecture 3-1 — slide 13"
      }
     ]
    },
    {
     "id": "p5",
-    "title": "الاختلافات والموافقة المستنيرة",
+    "title": "The differences, and informed consent",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "(1) الهندسة تجربة طبيعية على مقياس اجتماعي باستخدام أشخاص حقيقيين.",
-       "(2) الهندسة مش تجربة في معمل بشروط مضبوطة.",
-       "(3) الموافقة المستنيرة (informed consent) لازم تكون حجر الأساس في التفاعل بين المهندسين والجمهور غير المتخصص.",
-       "(4) المشروعات الهندسية مش بالضرورة معمولة عشان تنتج معرفة كتير."
+       "(1) Engineering is a natural experiment on a social scale using real people.",
+       "(2) Engineering is not a laboratory experiment under controlled conditions.",
+       "(3) Informed consent must be the cornerstone of the interaction between engineers and the non-specialist public.",
+       "(4) Engineering projects are not necessarily made to produce much knowledge."
       ]
      },
      {
       "k": "p",
-      "text": "شروط الموافقة المستنيرة:"
+      "text": "The conditions for informed consent:"
      },
      {
       "k": "bullets",
       "items": [
-       "الموافقة تكون طوعية.",
-       "مبنية على المعلومات اللي الشخص العاقل عايزها، بالإضافة لأي معلومات يطلبها، ومقدَّمة بشكل مفهوم.",
-       "الموافق قادر على استيعاب المعلومات واتخاذ قرار عاقل.",
-       "المعلومات تكون منتشرة على نطاق واسع.",
-       "موافقة الشخص ممكن تيجي بالإنابة عن طريق جماعة بتمثل عدد كبير من الأشخاص أصحاب المصالح والاهتمامات والتعرض للمخاطر."
+       "Consent is voluntary.",
+       "It rests on the information a reasonable person would want, plus anything further they ask for, given in an understandable form.",
+       "The person consenting is able to absorb the information and reach a reasonable decision.",
+       "The information is widely disseminated.",
+       "Consent may be given by proxy through a group representing a large number of people with the relevant interests and exposure to risk."
       ]
      }
     ],
     "questions": [
      {
       "id": "l3aq11",
-      "stem": "شركة بتبني محطة معالجة جنب منطقة سكنية، ووزّعت منشورًا فيه مصطلحات فنية بالإنجليزي من غير شرح، وقالت: «اللي عنده اعتراض يبعت». إيه الشرط اللي في الموافقة المستنيرة متحققش؟",
+      "stem": "A company building a treatment plant beside a residential area distributes a leaflet full of unexplained technical English and says: \"Anyone who objects should write to us.\" Which condition of informed consent fails?",
       "options": [
-       "إن الموافقة تكون بالإنابة",
-       "إن المشروع ينتج معرفة",
-       "إن المعلومات تكون سرية",
-       "إن المعلومات تُقدَّم بشكل مفهوم لمن هي موجهة له"
+       "That consent may be given by proxy",
+       "That the project produces knowledge",
+       "That the information stays confidential",
+       "That the information is given in an understandable form to the people it addresses"
       ],
       "correct": 3,
-      "why": "من شروط الموافقة المستنيرة إن المعلومات المطلوبة تُقدَّم «in understandable form» لمن هي موجهة له. منشور بمصطلحات غير مشروحة لجمهور غير متخصص بيخالف الشرط ده، حتى لو المعلومات نفسها موجودة.",
-      "ref": "محاضرة 3-1 — شريحة 16"
+      "why": "One condition is that the required information be given in an understandable form to the people it addresses. A leaflet of unexplained technical terms addressed to a non-specialist public fails that condition even when the information is technically present.",
+      "ref": "Lecture 3-1 — slide 16"
      },
      {
       "id": "l3aq12",
-      "stem": "طالب بيكتب إن المشروع الهندسي «تجربة زي أي تجربة معملية، الفرق إن المعمل أكبر». إيه الغلط في الجملة؟",
+      "stem": "A student writes that an engineering project is \"an experiment like any lab experiment, except the lab is bigger\". What is wrong?",
       "options": [
-       "الفرق الوحيد إن التجربة المعملية بتنتج معرفة",
-       "المشروع الهندسي مش تجربة في معمل بشروط مضبوطة، وهو تجربة طبيعية على مقياس اجتماعي بأشخاص حقيقيين",
-       "مفيش غلط",
-       "المشروع الهندسي مش تجربة خالص"
+       "The only difference is that a lab experiment produces knowledge",
+       "An engineering project is not a lab experiment under controlled conditions; it is a natural experiment on a social scale with real people",
+       "Nothing",
+       "An engineering project is not an experiment at all"
       ],
       "correct": 1,
-      "why": "الاختلاف التاني في المحاضرة: الهندسة مش تجربة بتتعمل في معمل تحت شروط مضبوطة، والأول: تجربة طبيعية على مقياس اجتماعي بأشخاص حقيقيين.",
-      "ref": "محاضرة 3-1 — شريحة 15"
+      "why": "The second difference is that engineering is not an experiment run in a laboratory under controlled conditions, and the first is that it is a natural experiment on a social scale with real human subjects.",
+      "ref": "Lecture 3-1 — slide 15"
      },
      {
       "id": "l3aq13",
-      "stem": "في مشروع كبير بيأثر على آلاف السكان، الشركة عايزة توافق مستنير من «الجمهور»، ومستحيل تجمّع توقيع كل واحد. إيه الحل اللي المحاضرة بتسمح بيه؟",
+      "stem": "On a large project affecting thousands of residents, a company wants informed consent from \"the public\", and collecting every signature is impossible. What route does the lecture allow?",
       "options": [
-       "الاكتفاء بإعلان في الجريدة",
-       "الاعتماد على موافقة المهندسين نفسهم",
-       "الاستغناء عن الموافقة لأن المشروع عام",
-       "موافقة بالإنابة عن طريق جماعة بتمثل عدد كبير من أصحاب المصالح والاهتمامات والتعرض للمخاطر"
+       "A newspaper announcement is enough",
+       "Relying on the consent of the engineers themselves",
+       "Dropping consent because the project is public",
+       "Consent by proxy through a group representing a large number of those with the relevant interests and exposure to risk"
       ],
       "correct": 3,
-      "why": "الشرط الأخير في الموافقة المستنيرة: إن موافقة الشخص ممكن تيجي بالإنابة عن طريق جماعة بتمثل جماعة كبيرة من الأشخاص أصحاب المصالح والاهتمامات والتعرض للمخاطر. الإعلان مش موافقة، ولا هو بديل عنها.",
-      "ref": "محاضرة 3-1 — شريحة 16"
+      "why": "The last condition of informed consent allows consent by proxy through a group representing a large number of people with the relevant interests and exposure to risk. An announcement is not consent and does not replace it.",
+      "ref": "Lecture 3-1 — slide 16"
      }
     ]
    },
    {
     "id": "p6",
-    "title": "مين المسؤول؟ والمساءلة والمسارات الآمنة",
+    "title": "Who is responsible, accountability, and safe exits",
     "blocks": [
      {
       "k": "p",
-      "text": "مسؤولية المهندس مشتركة مع الإدارة والجمهور وغيرهم. والأفضل للمهندس إن الجمهور يكون متعلم ومسؤول بما يكفي لمتابعة تأثير المشروعات على المجتمع، والدور ده ممكن تلعبه منظمات غير حكومية متخصصة (NGOs)."
+      "text": "The engineer's responsibility is shared with management, the public and others. It is better for the engineer if the public is educated and responsible enough to follow the effect of projects on society, a role specialised non-governmental organisations can play."
      },
      {
       "k": "bullets",
       "items": [
-       "التزامات المهندس كتجريبي اجتماعي: (1) التزام أساسي بحماية سلامة الأشخاص واحترام حقهم في الموافقة، (2) الوعي بالطبيعة التجريبية للمشروع وتوقع الآثار الجانبية ومراقبتها بجهد معقول، (3) مشاركة شخصية مستقلة في المشروعات، (4) قبول المساءلة عن نتائج المشروعات.",
-       "المهندس يعتبر نفسه وصيًا على المصلحة العامة، واجبه المهني إنه يحافظ على سلامة وصحة ورفاهية المتأثرين بالمشروعات.",
-       "لازم يحصل على كل المعلومات المتاحة ويقيّمها بشكل سليم.",
-       "وهم مريح إنك تفتكر إنك لما بتشتغل عند صاحب عمل فأنت مش مسؤول أخلاقيًا وشخصيًا عن أفعالك."
+       "The engineer's obligations as a social experimenter: (1) a basic commitment to protecting people's safety and respecting their right to consent, (2) awareness of the experimental nature of the project, anticipating side effects and monitoring them with reasonable effort, (3) independent personal involvement in projects, (4) accepting accountability for the outcomes.",
+       "The engineer treats himself as a guardian of the public interest, and his professional duty is to protect the safety, health and well-being of those affected by projects.",
+       "He must obtain all the available information and assess it soundly.",
+       "It is a comfortable illusion to think that working for an employer makes you morally and personally irresponsible for your actions."
       ]
      },
      {
       "k": "key",
-      "text": "Accountable مش معناها «يستحق اللوم» بس. التعريف الأدق: (1) مستعد يخضع أفعاله للفحص الأخلاقي، (2) يكون منفتحًا، (3) مستجيبًا لتقييم الآخرين. والـ safe exits: تصميم وإجراءات تضمن إن المنتج لو فشل يفشل بأمان ويقدر المستخدم يتجنب الضرر."
+      "text": "Being accountable does not only mean deserving blame. The sharper definition: (1) willing to submit your actions to moral scrutiny, (2) open, (3) responsive to the assessment of others. And safe exits are design and procedures ensuring that a product which fails does so safely and that the user can avoid harm."
      },
      {
       "k": "note",
-      "text": "صعوبات المساءلة: تقسيم العمل في المشروعات الكبيرة، وانتشار المسؤولية في المؤسسات الضخمة، والضغط للانتقال لمشروع جديد قبل ما المشروع الحالي يشتغل مدة كافية للمراقبة."
+      "text": "What makes accountability hard: the fragmentation of work on large projects, the diffusion of responsibility in very large organisations, and pressure to move on to a new project before the current one has run long enough to be monitored."
      }
     ],
     "questions": [
      {
       "id": "l3aq14",
-      "stem": "في حادث، المهندس المسؤول بيقول: «أنا نفّذت قرارات الإدارة، فالمسؤولية عليهم». إزاي المحاضرة بتقيّم الموقف؟",
+      "stem": "After an accident, the responsible engineer says: \"I carried out management's decisions, so the responsibility is theirs.\" How does the lecture judge that?",
       "options": [
-       "كلامه غلط، لأن المسؤولية مشتركة مع الإدارة والجمهور، والوهم إن الشغل عند صاحب عمل بيلغي المسؤولية الشخصية وهم مريح",
-       "كلامه صح، لأن المسؤولية على صاحب القرار",
-       "كلامه صح، لأن المسؤولية القانونية فردية",
-       "كلامه غلط، لأن المسؤولية على الجمهور"
+       "He is wrong, because responsibility is shared with management and the public, and the belief that working for an employer cancels personal responsibility is a comfortable illusion",
+       "He is right, because responsibility lies with whoever decides",
+       "He is right, because legal responsibility is individual",
+       "He is wrong, because responsibility lies with the public"
       ],
       "correct": 0,
-      "why": "المحاضرة بتقول إن مسؤولية المهندس مشتركة مع الإدارة والجمهور وغيرهم، وبتحذر من «الوهم المريح» إن العمل عند صاحب عمل بيلغي التعريف الأخلاقي والشخصي بالأفعال.",
-      "ref": "محاضرة 3-1 — شرائح 17 و19"
+      "why": "The lecture says the engineer's responsibility is shared with management, the public and others, and warns against the comfortable illusion that working for an employer removes one's moral and personal identification with one's actions.",
+      "ref": "Lecture 3-1 — slides 17 and 19"
      },
      {
       "id": "l3aq15",
-      "stem": "مهندس في مصنع بيقول: «أنا مستعد إن أي حد يراجع قراراتي، وبشرح أسبابها لأي زميل أو مشرف بيسأل، وبعدّل رأيي لو اتضح إنه غلط». إيه المفهوم اللي بيوصفه؟",
+      "stem": "An engineer says: \"I am ready for anyone to review my decisions, I explain the reasons to any colleague or supervisor who asks, and I change my mind when I turn out to be wrong.\" Which concept is he describing?",
       "options": [
-       "السرية",
-       "الموافقة المستنيرة",
-       "المساءلة (accountability) بالتعريف الأدق: الخضوع للفحص الأخلاقي، والانفتاح، والاستجابة لتقييم الآخرين",
-       "تعارض المصالح"
+       "Confidentiality",
+       "Informed consent",
+       "Accountability in its sharper sense: submitting to moral scrutiny, openness, and responsiveness to the assessment of others",
+       "Conflict of interest"
       ],
       "correct": 2,
-      "why": "التعريف الأدق للمساءلة في المحاضرة: (1) الاستعداد لإخضاع الأفعال للفحص الأخلاقي، (2) الانفتاح، (3) الاستجابة لتقييم الآخرين. المثال بيغطي التلاتة.",
-      "ref": "محاضرة 3-1 — شريحة 20"
+      "why": "The lecture's sharper definition of accountability has three parts: willingness to submit actions to moral scrutiny, openness, and responsiveness to the assessment of others. The example covers all three.",
+      "ref": "Lecture 3-1 — slide 20"
      },
      {
       "id": "l3aq16",
-      "stem": "مصمم معدات طبية عايز يضمن إن الجهاز لو تعطل، يتعطل بطريقة ما تضرش المريض، ويقدر المستخدم يبعده بأمان. المصطلح والمبدأ في المحاضرة إيه؟",
+      "stem": "A designer of medical equipment wants to ensure that if the device fails it fails in a way that does not harm the patient, and that the user can move it aside safely. What is the term and principle in the lecture?",
       "options": [
-       "الموافقة المستنيرة",
-       "إدارة المعرفة",
-       "المسارات الآمنة (safe exits): التصميم والإجراءات اللي تضمن فشلًا آمنًا وتجنب المستخدم للضرر",
-       "معامل الأمان"
+       "Informed consent",
+       "Knowledge management",
+       "Safe exits: design and procedures that ensure safe failure and let the user avoid harm",
+       "The safety factor"
       ],
       "correct": 2,
-      "why": "المحاضرة بتعرّف safe exits كتصميم وإجراءات بتضمن إن المنتج لو فشل يفشل بأمان ويقدر المستخدم يتجنب الضرر، وبتقول إن المهندسين مسؤولين عن تصميم منتج فيه مخرج آمن.",
-      "ref": "محاضرة 3-1 — شريحة 20"
+      "why": "The lecture defines safe exits as design and procedures ensuring that a product which fails does so safely and that the user can avoid harm, and says engineers are responsible for designing a product with a safe exit.",
+      "ref": "Lecture 3-1 — slide 20"
      },
      {
       "id": "l3aq17",
-      "stem": "ليه المساءلة صعبة في المشروعات الكبيرة؟ أنهي مجموعة أسباب تطابق المحاضرة؟",
+      "stem": "Why is accountability hard on large projects? Which set of reasons matches the lecture?",
       "options": [
-       "كثرة القوانين، وضعف العقوبات، وقلة الاهتمام الإعلامي",
-       "تقسيم العمل، وانتشار المسؤولية في المؤسسات الضخمة، والضغط للانتقال لمشروع جديد قبل مراقبة الحالي",
-       "نقص عدد المهندسين، وارتفاع التكاليف، وقلة الأكواد",
-       "صعوبة الحسابات، وقلة البرامج، وضعف التدريب"
+       "Too many laws, weak penalties, and little media interest",
+       "Fragmentation of work, diffusion of accountability in very large organisations, and pressure to move to a new project before the current one has been monitored",
+       "Too few engineers, rising costs, and too few codes",
+       "Hard calculations, scarce software, and weak training"
       ],
       "correct": 1,
-      "why": "المحاضرة بتحط تحت «Difficulties for accountability» التلات أسباب دي بالنص: fragmentation of work، وdiffusion of accountability، والضغط للانتقال لمشروع جديد قبل ما الحالي يشتغل مدة كافية للمراقبة.",
-      "ref": "محاضرة 3-1 — شريحة 20"
+      "why": "The lecture lists exactly these three under the difficulties of accountability: fragmentation of work, diffusion of accountability, and pressure to move on before the current project has run long enough to be monitored.",
+      "ref": "Lecture 3-1 — slide 20"
      }
     ]
    }
@@ -1156,329 +1156,329 @@ export const L1 = [
  },
  {
   "id": "lec3b",
-  "no": "محاضرة 3-2",
-  "title": "المسؤوليات تجاه أصحاب العمل والجمهور",
-  "track": "أخلاقيات",
-  "source": "3-2 Responsibilities towards employers and public.pdf — 24 صفحة",
-  "summary": "المسؤولية المهنية تجاه صاحب العمل بتظهر في حاجتين: تعارض المصالح والسرية. ولما تتعارض المسؤولية تجاه الجمهور مع المسؤولية تجاه صاحب العمل، بيظهر الإبلاغ عن المخالفات (whistleblowing): تعريفه وأنواعه وشروطه ودوافعه وأثره والإجراءات السليمة وحماية المبلغين.",
+  "no": "Lecture 3-2",
+  "title": "Responsibilities towards employers and the public",
+  "track": "ethics",
+  "source": "3-2 Responsibilities towards employers and public.pdf — 24 slides",
+  "summary": "Professional responsibility towards an employer shows up in two places: conflicts of interest and confidentiality. When responsibility to the public collides with responsibility to the employer, whistleblowing appears: what it is, its types, its conditions, its motives, its effects, the right procedure and the protection of those who report.",
   "parts": [
    {
     "id": "p1",
-    "title": "تعارض المصالح",
+    "title": "Conflicts of interest",
     "blocks": [
      {
       "k": "p",
-      "text": "التعريف: موقف يكون فيه للمهني أو الموظف مصلحة، لو سعى وراها، ممكن تمنعه من الوفاء بالتزاماته تجاه صاحب العمل أو العميل."
+      "text": "Definition: a situation in which a professional or employee has an interest which, if he pursues it, could keep him from meeting his obligations to the employer or the client."
      },
      {
       "k": "bullets",
       "items": [
-       "أمثلة: قبول هدايا أو رشاوى أو عمولات (kickbacks)، وجود مصالح كبيرة في شركات منافسة، والعمل في وقت الفراغ لشركة تانية (moonlighting)، واستخدام معلومات داخلية (insider information).",
-       "أسئلة بتساعد تحدد التعارض: إيه مصلحة العميل؟ إيه مصلحتي؟ هل تعظيم مصلحتي هيأثر سلبيًا على مصلحة العميل؟ هل هقدر أحط مصلحة العميل أولًا دايمًا؟ هل فيه احتمال خلاف مع العميل بسبب الموضوع؟",
-       "بعض تعارض المصالح غير قابل للتجنب أو حتى مقبول: زي ما الحكومة بتسمح لموظفي مصنّعي الطيران (Boeing وMcDonnell Douglas) يعملوا مفتشين للحكومة في إدارة الطيران الفدرالية FAA، واللي بتختص بتنظيم المصنّعين وعمل فحص موضوعي للسلامة والجودة. ونفس الكلام في صناعات زي الطاقة النووية."
+       "Examples: accepting gifts, bribes or kickbacks, holding substantial interests in competing firms, moonlighting for another company, and using insider information.",
+       "Questions that help identify a conflict: what is the client's interest? What is my interest? Would promoting my interest harm the client's? Can I always put the client's interest first? Is a disagreement with the client likely over this?",
+       "Some conflicts of interest are unavoidable or even accepted: for instance the government allows employees of aircraft manufacturers (Boeing and McDonnell Douglas) to serve as government inspectors in the Federal Aviation Administration, which regulates those manufacturers and inspects safety and quality objectively. The same holds in industries such as nuclear power."
       ]
      },
      {
       "k": "key",
-      "text": "التصرف الممكن: تكمّل الشغل بعد ما تُبلغ العميل/العملاء وتحصل على موافقتهم. وده غالبًا أبسط وأنجح طريقة للتعامل مع التعارض المحتمل: تتكلم مع كل الأطراف عن الظروف اللي ممكن تخليهم يشكوا في حكم المهندس."
+      "text": "A workable course of action: carry on after disclosing to the client or clients and obtaining their consent. This is often the simplest and most successful way to handle a potential conflict, talking to all the parties about the circumstances that might make them doubt the engineer's judgement."
      }
     ],
     "questions": [
      {
       "id": "l3bq1",
-      "stem": "مهندس مسؤول عن شراء معدات لمشروع، ومورد عرض عليه عمولة 5% على كل عقد، ومفيش في قانون الشركة بند بيمنعها. إزاي المحاضرة بتصنّف الموقف؟",
+      "stem": "An engineer responsible for buying equipment on a project is offered a 5% commission by a supplier on every contract, and no clause in company policy forbids it. How does the lecture classify this?",
       "options": [
-       "مشكلة سرية، لأن العمولة معلومات خاصة",
-       "تعارض مصالح، وقبول العمولات (kickbacks) من أمثلته",
-       "مساءلة (accountability)",
-       "موافقة مستنيرة ناقصة"
+       "A confidentiality problem, because the commission is private information",
+       "A conflict of interest, and accepting kickbacks is one of its examples",
+       "Accountability",
+       "Incomplete informed consent"
       ],
       "correct": 1,
-      "why": "المحاضرة بتحط قبول الهدايا والرشاوى والعمولات كأول مثال لتعارض المصالح، ولأن القرار في الشراء بيخص مصلحة العميل، فالعمولة بتعارض الوفاء بالالتزام.",
-      "ref": "محاضرة 3-2 — شريحة 5"
+      "why": "The lecture lists accepting gifts, bribes and kickbacks as the first example of a conflict of interest. Since the purchasing decision is meant to serve the client, the commission conflicts with meeting that obligation.",
+      "ref": "Lecture 3-2 — slide 5"
      },
      {
       "id": "l3bq2",
-      "stem": "مهندس بيشتغل في شركة استشارات، وفي وقت فراغه بيشتغل على مشروعات مشابهة لشركة تانية في نفس المجال، من غير ما يعرّف حد. ده بيدخل تحت أنهي بند؟",
+      "stem": "An engineer at a consultancy works in his spare time on projects similar to those of another firm in the same field, without telling anyone. Which heading does that fall under?",
       "options": [
-       "السرية بعد ترك العمل",
-       "moonlighting، وهو شكل من تعارض المصالح",
-       "الموافقة بالإنابة",
-       "الإبلاغ عن المخالفات"
+       "Confidentiality after leaving a job",
+       "Moonlighting, which is a form of conflict of interest",
+       "Consent by proxy",
+       "Whistleblowing"
       ],
       "correct": 1,
-      "why": "المحاضرة بتحط «Moonlighting: Working in one’s spare time for another company» تحت أمثلة تعارض المصالح، وبتضيف «وجود مصالح كبيرة في شركات منافسة».",
-      "ref": "محاضرة 3-2 — شريحة 5"
+      "why": "The lecture lists moonlighting, working in one's spare time for another company, among the examples of conflict of interest, alongside holding substantial interests in competing firms.",
+      "ref": "Lecture 3-2 — slide 5"
      },
      {
       "id": "l3bq3",
-      "stem": "مهندس عنده تعارض مصالح محتمل في مشروع، وقرر يكمّل الشغل بعد ما بلّغ العميل بكل الظروف وحصل على موافقته. التصرف ده إزاي بالنسبة للمحاضرة؟",
+      "stem": "An engineer has a potential conflict of interest on a project and decides to carry on after disclosing all the circumstances to the client and obtaining consent. How does the lecture treat that?",
       "options": [
-       "غلط، لأن الإبلاغ بيخلق شك",
-       "غلط، لأن أي تعارض مصالح ممنوع تمامًا",
-       "مقبول، بس بشرط عدم إبلاغ الإدارة",
-       "مقبول، لأنه أبسط وأنجح طريقة للتعامل مع التعارض المحتمل: إبلاغ كل الأطراف والحصول على الموافقة"
+       "Wrong, because disclosure creates suspicion",
+       "Wrong, because any conflict of interest is absolutely forbidden",
+       "Acceptable, provided management is not told",
+       "Acceptable, because it is the simplest and most successful way to handle a potential conflict: inform all parties and obtain consent"
       ],
       "correct": 3,
-      "why": "المحاضرة بتنص على إن التصرف الممكن هو الاستمرار بعد إبلاغ العملاء والحصول على موافقتهم، وبتقول إن ده غالبًا أبسط وأنجح طريقة، مع التحدث لكل الأطراف عن الظروف.",
-      "ref": "محاضرة 3-2 — شريحة 8"
+      "why": "The lecture states that the possible course of action is to continue after disclosing to clients and obtaining their consent, and calls that often the simplest and most successful way, with all parties told about the circumstances.",
+      "ref": "Lecture 3-2 — slide 8"
      },
      {
       "id": "l3bq4",
-      "stem": "ليه المحاضرة بتقول إن بعض تعارض المصالح «غير قابل للتجنب أو حتى مقبول»، وبتضرب مثال مفتشي FAA من موظفي مصنّعي الطيران؟",
+      "stem": "Why does the lecture say some conflicts of interest are \"unavoidable or even acceptable\", and give the example of FAA inspectors drawn from aircraft manufacturers?",
       "options": [
-       "لأن الصناعة الخاصة أدق من الحكومة في كل شيء",
-       "لأن في حالات التنظيم بتعتمد على خبرة من الصناعة نفسها، وده بيخلق تعارضًا محتملًا لازم يُدار بالشفافية والرقابة",
-       "لأن الحكومة مش قادرة توظف مفتشين، فالبديل مرفوض",
-       "لأن القانون يسمح بالرشوة في الطيران"
+       "Because private industry is more accurate than government in everything",
+       "Because regulation sometimes depends on expertise from the industry itself, creating a potential conflict that has to be managed through transparency and oversight",
+       "Because the government cannot afford inspectors, so the alternative is rejected",
+       "Because the law permits bribery in aviation"
       ],
       "correct": 1,
-      "why": "المحاضرة بتعرض المثال كحالة تعارض مصالح مقبولة/غير قابلة للتجنب، لأن المفتش بييجي من نفس الصناعة اللي بيراقبها، فالمطلوب إدارتها مش إنكارها. الخيارات التانية تفسيرات مش موجودة في المحاضرة.",
-      "ref": "محاضرة 3-2 — شريحة 8"
+      "why": "The lecture presents the case as an accepted or unavoidable conflict, since the inspector comes from the very industry he regulates, so the answer is to manage it rather than deny it. The other explanations are not in the lecture.",
+      "ref": "Lecture 3-2 — slide 8"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "السرية",
+    "title": "Confidentiality",
     "blocks": [
      {
       "k": "p",
-      "text": "التعريف: الحفاظ على سرية المعلومات اللي بيحددها صاحب العمل أو العميل عشان ينافس بفاعلية ضد المنافسين، وخصوصًا المعلومات المملوكة للشركة والأسرار التجارية، وكذلك المعلومات الخاصة بالمشروع."
+      "text": "Definition: keeping confidential the information an employer or client designates so as to compete effectively against rivals, above all company-owned information and trade secrets, as well as information specific to the project."
      },
      {
       "k": "bullets",
       "items": [
-       "تعارضات السرية بتحصل عند تغيير العمل.",
-       "سياسات الإدارة ممكن تستخدم لحماية السرية: تقييد تدفق المعلومات أو العمل عند المنافسين، وده بيأثر على الابتكار وعلى الإدارة السليمة للعمل.",
-       "التبرير: احترام استقلالية الأفراد والشركات، وخلق جو من الثقة، والمنفعة العامة (حماية الاستثمار في التطوير وتشجيعه).",
-       "الحدود: لما تُستخدم لإخفاء مخالفات، وساعتها لازم حد يبلّغ؛ ومحتاجين شفافية.",
-       "بنود اتفاقية السرية بتشمل: عمليات العمل، معلومات العملاء، الملكية الفكرية، معلومات الخدمة، معلومات المنتج، عملية الإنتاج، معلومات المحاسبة، معلومات التسويق والتطوير، تكنولوجيا الكمبيوتر، الأكواد المملوكة، وأي معلومة من طرف تالت. وعند الشك: اسأل الأول."
+       "Confidentiality conflicts arise when changing jobs.",
+       "Management policies can be used to protect confidentiality: restricting the flow of information or working for competitors, which affects innovation and the sound management of the business.",
+       "The justification: respecting the autonomy of individuals and firms, creating a climate of trust, and the public good (protecting and encouraging investment in development).",
+       "The limits: when it is used to hide misdeeds, at which point someone has to report; transparency is needed.",
+       "Non-disclosure agreements cover: business processes, client information, intellectual property, service information, product information, the production process, accounting information, marketing and development information, computer technology, proprietary code, and any information from a third party. When in doubt, check first."
       ]
      }
     ],
     "questions": [
      {
       "id": "l3bq5",
-      "stem": "مهندس ساب شركة، وبعد شهرين اشتغل في شركة منافسة، وبدأ يستخدم ملف تصميم اتعلمه في الشركة الأولى، وبيقول: «أنا اتعلمت المهارة، والمهارة بتاعتي». إيه المشكلة؟",
+      "stem": "An engineer leaves a firm and two months later joins a competitor, where he starts using a design file he learned at the first firm, saying: \"I learned the skill and the skill is mine.\" What is wrong?",
       "options": [
-       "مشكلة تعارض مصالح بس",
-       "مفيش مشكلة، لأن الخبرة ملك للشخص",
-       "تعارض سرية، لأن تعارضات السرية بتحصل عند تغيير العمل، والملف معلومات مملوكة أو سرية للمشروع",
-       "مشكلة موافقة مستنيرة"
+       "Only a conflict of interest",
+       "Nothing: experience belongs to the person",
+       "A confidentiality conflict, because confidentiality conflicts arise when changing jobs, and the file is company-owned or project-specific information",
+       "An informed consent problem"
       ],
       "correct": 2,
-      "why": "المحاضرة بتنص إن تعارضات السرية بتحصل عند تغيير العمل، وبتعرّف السرية كحفظ المعلومات المحددة من صاحب العمل أو العميل، بما فيها الأسرار التجارية والمعلومات الخاصة بالمشروع. استخدام ملف التصميم مش «مهارة»، هو استخدام لمعلومات.",
-      "ref": "محاضرة 3-2 — شريحة 10"
+      "why": "The lecture states that confidentiality conflicts arise when changing jobs, and defines confidentiality as keeping information designated by the employer or client, including trade secrets and project-specific information. Using the design file is using information, not exercising a skill.",
+      "ref": "Lecture 3-2 — slide 10"
      },
      {
       "id": "l3bq6",
-      "stem": "شركة بتمنع أي تدفق للمعلومات بين إداراتها، وبتمنع مهندسيها من حضور مؤتمرات مهنية، وبتقول: «إحنا بنحمي السرية». إيه اللي المحاضرة بتنبّه ليه؟",
+      "stem": "A firm blocks any flow of information between its departments and forbids its engineers to attend professional conferences, saying: \"We are protecting confidentiality.\" What does the lecture warn about?",
       "options": [
-       "إن المؤتمرات ممنوعة قانونًا",
-       "إن السرية مالهاش تبرير",
-       "إن سياسات حماية السرية لو زادت بتمنع تدفق المعلومات وتأثر على الابتكار وعلى الإدارة السليمة للعمل",
-       "إن ده مطلوب دايمًا لحماية الأسرار"
+       "That conferences are legally forbidden",
+       "That confidentiality has no justification",
+       "That policies protecting confidentiality, pushed too far, block the flow of information and affect innovation and sound business management",
+       "That this is always required to protect secrets"
       ],
       "correct": 2,
-      "why": "المحاضرة بتقول إن سياسات الإدارة ممكن تُستخدم لحماية السرية عن طريق تقييد تدفق المعلومات أو العمل عند المنافسين، وبتنص إن لذلك أثرًا على الابتكار وعلى الإدارة السليمة للعمل.",
-      "ref": "محاضرة 3-2 — شريحة 10"
+      "why": "The lecture says management policies may be used to protect confidentiality by restricting the flow of information or working for competitors, and states that this affects innovation and the sound management of the business.",
+      "ref": "Lecture 3-2 — slide 10"
      },
      {
       "id": "l3bq7",
-      "stem": "مدير بيقول لمهندس: «السرية بتمنعك إنك تتكلم عن العيب اللي لقيته في المنتج، حتى مع لجنة السلامة». إزاي المحاضرة بترد؟",
+      "stem": "A manager tells an engineer: \"Confidentiality forbids you from mentioning the defect you found in the product, even to a safety committee.\" How does the lecture answer?",
       "options": [
-       "الموضوع بيخص تعارض مصالح مش سرية",
-       "السرية ليها حدود: لما تُستخدم لإخفاء مخالفات، وساعتها الموضوع بيوصل للإبلاغ عن المخالفات",
-       "السرية مالهاش أي قيمة",
-       "السرية مطلقة ومفيش استثناء"
+       "This is a conflict of interest, not confidentiality",
+       "Confidentiality has limits: when it is used to hide misdeeds, the matter becomes one of whistleblowing",
+       "Confidentiality has no value at all",
+       "Confidentiality is absolute and has no exception"
       ],
       "correct": 1,
-      "why": "المحاضرة بتحط تحت «Limits»: لما السرية تُستخدم لإخفاء مخالفات (hide misdeeds)، والسؤال «Where to draw the line?» و«Force employees to whistleblow!» مع الدعوة للشفافية.",
-      "ref": "محاضرة 3-2 — شريحة 11"
+      "why": "The lecture lists under limits: when confidentiality is used to hide misdeeds, and asks where to draw the line and whether employees should be forced to whistleblow, calling for transparency.",
+      "ref": "Lecture 3-2 — slide 11"
      },
      {
       "id": "l3bq8",
-      "stem": "مهندس اتنقل لشركة جديدة، ومش متأكد إذا كان تصميم معين بيدخل تحت اتفاقية السرية ولا لأ. إيه القاعدة اللي المحاضرة بتقولها؟",
+      "stem": "An engineer moves to a new firm and is unsure whether a particular design falls under his non-disclosure agreement. What rule does the lecture give?",
       "options": [
-       "يسأل زميله الجديد",
-       "يفترض إنه مسموح لحد ما حد يعترض",
-       "يستخدمه لو مش مذكور بالاسم في العقد",
-       "عند الشك: يسأل الأول (When in doubt, check first)"
+       "Ask a new colleague",
+       "Assume it is allowed until someone objects",
+       "Use it if it is not named in the contract",
+       "When in doubt, check first"
       ],
       "correct": 3,
-      "why": "المحاضرة بتنص صريح: «When in doubt, Check first!» بعد ما تعدّد بنود اتفاقية السرية الواسعة، واللي بتشمل معلومات المنتج وعملية الإنتاج والأكواد وأي معلومة من طرف تالت.",
-      "ref": "محاضرة 3-2 — شريحة 12"
+      "why": "The lecture says plainly \"When in doubt, check first\", after listing the wide scope of a non-disclosure agreement, which covers product information, the production process, proprietary code and any third-party information.",
+      "ref": "Lecture 3-2 — slide 12"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "الإبلاغ عن المخالفات (Whistleblowing)",
+    "title": "Whistleblowing",
     "blocks": [
      {
       "k": "p",
-      "text": "بيحصل الإبلاغ عن المخالفات لما موظف أو موظف سابق — أو حد قريب من المؤسسة — ينقل معلومات عن مشكلة أخلاقية جوهرية (تهديد لسلامة الجمهور أو الموظفين، سلوك جنائي، سياسات أو ممارسات غير أخلاقية، ظلم للعمال) لشخص أو مؤسسة في وضع يسمح له بالتحرك، وبيعمل ده بره القنوات التنظيمية المعتمدة أو ضد ضغط قوي."
+      "text": "Whistleblowing happens when an employee, a former employee, or someone close to the organisation passes on information about a substantial ethical problem (a threat to public or employee safety, criminal conduct, unethical policies or practices, injustice to workers) to a person or body in a position to act, doing so outside the approved organisational channels or against strong pressure."
      },
      {
       "k": "bullets",
       "items": [
-       "الأنواع: خارجي (المعلومات بتطلع بره المؤسسة) أو داخلي (لحد جوه المؤسسة بس بره القنوات المعتمدة أو ضد ضغط السكوت).",
-       "وأيضًا: علني (الشخص بيكشف هويته) أو مجهول (بيخفي هويته)."
+       "Types: external, where the information leaves the organisation, or internal, where it goes to someone inside the organisation but outside the approved channels or against pressure to stay quiet.",
+       "And also: open, where the person reveals his identity, or anonymous, where he conceals it."
       ]
      },
      {
       "k": "p",
-      "text": "شروط الإبلاغ المسموح:"
+      "text": "Conditions for permissible whistleblowing:"
      },
      {
       "k": "bullets",
       "items": [
-       "1) الضرر الفعلي أو المحتمل اللي بيتم الإبلاغ عنه جسيم.",
-       "2) الضرر موثّق بشكل كافٍ (وسؤال المحاضرة: ولو المعلومات سرية وبيُدّعى إنها لصالح المنافسين؟).",
-       "3) المخاوف اتعرّضت على الرؤساء المباشرين (وسؤال: ولو الرئيس المباشر هو مصدر المشكلة؟).",
-       "4) بعد عدم الحصول على نتيجة من الرؤساء المباشرين، اتستخدمت القنوات المنتظمة جوه المؤسسة لحد أعلى مستويات الإدارة (وسؤال: ولو فيه استعجال شديد؟).",
-       "5) فيه أمل معقول إن الإبلاغ يقدر يمنع الضرر أو يعالجه."
+       "1) The harm actually occurring or likely to occur is serious.",
+       "2) The harm is adequately documented (and the lecture asks: what if the information is confidential and claimed to benefit competitors?).",
+       "3) The concerns have been raised with immediate superiors (and asks: what if the immediate superior is the source of the problem?).",
+       "4) After getting no result from immediate superiors, the regular channels inside the organisation have been used up to the highest levels of management (and asks: what if there is great urgency?).",
+       "5) There is a reasonable hope that reporting can prevent or remedy the harm."
       ]
      },
      {
       "k": "bullets",
       "items": [
-       "الدوافع: المصلحة العامة، المصلحة الشخصية (شهرة أو انتقام)، الالتزام بالمهنة، والالتزام الديني.",
-       "الآثار على المبلّغ: فقدان العمل، التأثير على الأسر، التأثير على حق استكمال المسار المهني، واحتمال الحجب داخل المهنة.",
-       "الإدارة المفروض تسمح بحرية وانفتاح أكبر جوه المؤسسة."
+       "Motives: the public interest, personal interest (fame or revenge), commitment to the profession, and religious commitment.",
+       "Effects on the whistleblower: loss of the job, the effect on his family, the effect on his right to continue his career, and the chance of being blacklisted within the profession.",
+       "Management should allow greater freedom and openness inside the organisation."
       ]
      }
     ],
     "questions": [
      {
       "id": "l3bq9",
-      "stem": "مهندس في مصنع لقى إن نظام التهوية مش مطابق، فبلّغ مدير الإنتاج، ومدير الإنتاج نفسه هو اللي أمر بالتغيير المخالف وسكت الموضوع. المهندس قرر يبعت تقرير للإدارة العليا بره القنوات المعتمدة. إزاي المحاضرة بتصنّف ده؟",
+      "stem": "An engineer finds the ventilation system non-compliant, reports it to the production manager, and that same manager ordered the non-compliant change and buried the matter. The engineer decides to send a report to senior management outside the approved channels. How does the lecture classify that?",
       "options": [
-       "تعارض مصالح",
-       "إبلاغ داخلي، لأنه لسه جوه المؤسسة",
-       "مش إبلاغ خالص، لأن الضرر مش موثق",
-       "إبلاغ خارجي، لأن التقرير طلع بره المؤسسة"
+       "A conflict of interest",
+       "Internal whistleblowing, because it stays inside the organisation",
+       "Not whistleblowing at all, because the harm is not documented",
+       "External whistleblowing, because the report left the organisation"
       ],
       "correct": 1,
-      "why": "التعريف في المحاضرة: الإبلاغ الداخلي هو نقل المعلومات لشخص جوه المؤسسة لكن بره القنوات المعتمدة أو ضد ضغط السكوت. الإدارة العليا جوه المؤسسة، فالنوع داخلي. والخارجي هو لما المعلومة تطلع بره المؤسسة.",
-      "ref": "محاضرة 3-2 — شريحة 15"
+      "why": "The lecture defines internal whistleblowing as passing information to someone inside the organisation but outside the approved channels or against pressure to keep quiet. Senior management is inside, so the type is internal; external is when the information leaves the organisation.",
+      "ref": "Lecture 3-2 — slide 15"
      },
      {
       "id": "l3bq10",
-      "stem": "مهندس عايز يبلّغ عن عيب في منتج، والضرر محتمل وجسيم، وهو معاه تقارير اختبار موثقة، وبلّغ رئيسه المباشر ومحصلش حاجة، واستخدم القنوات لحد أعلى الإدارة، وفيه أمل إن التبليغ يصلّح الوضع. أنهي شرط من شروط الإبلاغ المسموح لسه محتاج تفكير؟",
+      "stem": "An engineer wants to report a product defect: the harm is likely and serious, he holds documented test reports, he told his immediate superior with no result, he used the channels up to the top of management, and there is hope the report will fix things. Which condition of permissible whistleblowing still needs thought?",
       "options": [
-       "شرط الأمل المعقول في منع الضرر أو علاجه",
-       "مفيش شرط ناقص، الشروط الخمسة متحققة",
-       "شرط التوثيق",
-       "شرط جسامة الضرر"
+       "The reasonable hope of preventing or remedying the harm",
+       "None: all five conditions are met",
+       "The documentation",
+       "The seriousness of the harm"
       ],
       "correct": 1,
-      "why": "الشروط الخمسة كلها متحققة في الوصف: ضرر جسيم، توثيق كافٍ، تبليغ الرئيس المباشر، استخدام القنوات لحد أعلى الإدارة، وأمل معقول. المحاضرة بتحط الخمسة مع بعض كشروط للإبلاغ المسموح.",
-      "ref": "محاضرة 3-2 — شرائح 17–18"
+      "why": "All five conditions are met in the description: serious harm, adequate documentation, the immediate superior informed, the channels used up to the top, and a reasonable hope. The lecture holds the five together as the conditions for permissible whistleblowing.",
+      "ref": "Lecture 3-2 — slides 17-18"
      },
      {
       "id": "l3bq11",
-      "stem": "موظف بلّغ عن مخالفة بيئية، وبعد التحقيق اتضح إنه كان عنده خلاف شخصي قديم مع المدير المسؤول، وإنه نشر التفاصيل على السوشيال ميديا بهويته. إيه اللي المحاضرة بتقوله عن الدوافع والأثر؟",
+      "stem": "An employee reports an environmental violation. The investigation shows he had an old personal dispute with the manager responsible, and he published the details on social media under his own name. What does the lecture say about motives and effects?",
       "options": [
-       "الدافع الشخصي بيلغي الإبلاغ دايمًا",
-       "الإبلاغ العلني ممنوع دايمًا",
-       "المحاضرة بتعدّد الدوافع (منها المصلحة الشخصية والانتقام) وبتذكر آثارًا على المبلّغ، وبتوصي إن الإدارة تسمح بانفتاح أكبر",
-       "الدافع مش مهم ومفيش آثار"
+       "A personal motive always cancels the report",
+       "Public reporting is always forbidden",
+       "The lecture lists motives, personal interest and revenge among them, notes the effects on the whistleblower, and recommends that management allow greater openness",
+       "Motives do not matter and there are no effects"
       ],
       "correct": 2,
-      "why": "المحاضرة بتعدّد دوافع الإبلاغ بما فيها المصلحة الشخصية (شهرة، انتقام) والالتزام بالمهنة والدين، وبتذكر الآثار على المبلّغ (فقدان العمل، الأسرة، المسار المهني، الحجب)، وبتوصي الإدارة بحرية وانفتاح أكبر. يعني الدافع جزء من التحليل مش شرط يلغي الفعل.",
-      "ref": "محاضرة 3-2 — شريحة 19"
+      "why": "The lecture lists motives including personal interest (fame, revenge), commitment to the profession and religious commitment, notes the effects on the whistleblower (loss of job, family, career, blacklisting), and recommends management allow greater freedom and openness. The motive is part of the analysis, not a condition that cancels the act.",
+      "ref": "Lecture 3-2 — slide 19"
      },
      {
       "id": "l3bq12",
-      "stem": "شركة عندها سياسة إن أي موظف عنده اعتراض لازم يسكت لحد ما المشروع يخلص، وبعدين يكتب مذكرة. على أساس المحاضرة، إيه المشكلة في السياسة؟",
+      "stem": "A firm's policy says any employee with an objection must stay quiet until the project ends and then write a memo. On the lecture's terms, what is wrong with that policy?",
       "options": [
-       "إن المشروع هيخلص بسرعة",
-       "إن التأخير في التعبير عن الاعتراض بيخلق مظهر إنه بيخطط لمصلحته أو بيحرج رئيسه، والمحاضرة بتوصي بالفورية",
-       "إن المذكرات ممنوعة",
-       "مفيش مشكلة، السياسة متوافقة"
+       "The project will finish too quickly",
+       "Delay in voicing an objection creates the appearance of plotting for your own advantage or trying to embarrass a superior, and the lecture recommends promptness",
+       "Memos are forbidden",
+       "Nothing: the policy is consistent"
       ],
       "correct": 1,
-      "why": "من الإجراءات السليمة: «Be prompt in expressing objections. Waiting too long may create the appearance of plotting for your advantage and seeking to embarrass a superior».",
-      "ref": "محاضرة 3-2 — شريحة 20"
+      "why": "One of the sound procedures: be prompt in expressing objections, since waiting too long may create the appearance of plotting for your advantage and seeking to embarrass a superior.",
+      "ref": "Lecture 3-2 — slide 20"
      },
      {
       "id": "l3bq13",
-      "stem": "مهندس قرر يبلّغ عن مخالفة، فبدأ يسجّل كل حاجة رسميًا، وبيبلّغ مشرفه بخطواته، وبيتكلم بأسلوب هادي ومركّز على الموضوع مش على الأشخاص. ده يتوافق مع المحاضرة إزاي؟",
+      "stem": "An engineer decides to report a violation: he starts keeping formal records, tells his supervisor of his steps, and speaks calmly, focusing on the issue rather than on people. How does that fit the lecture?",
       "options": [
-       "متوافق، لأنه بيطبق إجراءات: الدقة في الملاحظات والاحتفاظ بسجلات، وإبلاغ المشرفين، والأسلوب الهادي المركّز على القضايا",
-       "مخالف، لأن التسجيل بيخالف السرية",
-       "مخالف، لأن المطلوب تصعيد سريع",
-       "متوافق، بس مينفعش يبلّغ المشرف"
+       "It fits, because it applies the procedures: accuracy in notes and keeping records, informing supervisors, and a calm manner focused on the issues",
+       "It conflicts, because record keeping breaches confidentiality",
+       "It conflicts, because escalation must be immediate",
+       "It fits, but he may not inform his supervisor"
       ],
       "correct": 0,
-      "why": "الإجراءات السليمة في المحاضرة بتشمل: الفورية، والأسلوب الهادي المركّز على الموضوع بعيدًا عن النقد الشخصي، وإبلاغ المشرفين، والدقة في الملاحظات والاحتفاظ بسجلات رسمية.",
-      "ref": "محاضرة 3-2 — شرائح 20–22"
+      "why": "The sound procedures include promptness, a calm manner focused on the issue rather than personal criticism, keeping supervisors informed, and accuracy in notes with formal records kept.",
+      "ref": "Lecture 3-2 — slides 20-22"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "الإجراءات السليمة وحماية المبلّغين",
+    "title": "Sound procedures and protecting whistleblowers",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "1) إلا في الحالات القصوى، جرّب القنوات التنظيمية العادية الأول، واعرف القواعد الرسمية وغير المكتوبة للتظلم جوه المؤسسة.",
-       "2) كن فوريًا في التعبير عن الاعتراضات؛ التأخير بيخلق مظهر التخطيط لمصلحتك أو إحراج رئيسك.",
-       "3) اتصرف بأسلوب لبق وهادي، واعي بمشاعر الآخرين، ومركّز على القضايا نفسها وبعيد عن النقد الشخصي اللي بيخلق عداء ويحوّل الانتباه عن الحل.",
-       "4) خلّي المشرفين على علم بأفعالك قدر الإمكان، بالنقاش غير الرسمي والمذكرة الرسمية.",
-       "5) كن دقيقًا في ملاحظاتك وادعاءاتك، واحتفظ بسجلات رسمية بالوقائع.",
-       "6) استشر زمايل موثوقين للنصيحة وتجنب العزلة؛ الإبلاغ مش معناه تبقى شخصية عامة.",
-       "7) قبل الخروج بره المؤسسة، استشر لجنة الأخلاق في جمعيتك المهنية.",
-       "8) استشر محاميًا بخصوص المسؤوليات القانونية المحتملة."
+       "1) Except in extreme cases, try the normal organisational channels first, and learn the formal and unwritten rules for raising a grievance inside the organisation.",
+       "2) Be prompt in expressing objections; delay creates the appearance of plotting for your advantage or embarrassing your superior.",
+       "3) Act with tact and calm, aware of other people's feelings, focused on the issues themselves and away from personal criticism, which creates hostility and turns attention from the remedy.",
+       "4) Keep supervisors informed of your actions as far as possible, through informal discussion and formal memos.",
+       "5) Be accurate in your observations and claims, and keep formal records of the facts.",
+       "6) Consult trusted colleagues for advice and avoid isolation; whistleblowing does not mean becoming a public figure.",
+       "7) Before going outside the organisation, consult the ethics committee of your professional society.",
+       "8) Consult a lawyer about possible legal liabilities."
       ]
      },
      {
       "k": "p",
-      "text": "حماية المبلّغين بتيجي من: القوانين، والجمعيات الهندسية ومجموعات الموظفين، ومشروعات مساءلة الحكومة، والجمهور اللي بيشارك المسؤولية ويطالب بقوانين تحمي المبلّغين."
+      "text": "Protection for whistleblowers comes from the law, engineering associations and employee groups, government accountability projects, and a public that shares the responsibility and calls for laws protecting those who report."
      }
     ],
     "questions": [
      {
       "id": "l3bq14",
-      "stem": "مهندس عايز يبلّغ عن مخالفة، وقرر إنه يخرج للإعلام فورًا من غير ما يجرّب أي قناة جوه الشركة، والحالة مش مستعجلة. إيه اللي المحاضرة بتقوله؟",
+      "stem": "An engineer wants to report a violation and decides to go straight to the press without trying a single channel inside the company, although the case is not urgent. What does the lecture say?",
       "options": [
-       "ده الصح، لأن الإعلام أسرع",
-       "ممنوع يبلّغ بأي شكل",
-       "لازم يستقيل الأول",
-       "المفروض يجرّب القنوات العادية الأول إلا في الحالات القصوى، ويستشير قبل الخروج بره المؤسسة"
+       "That is right, because the press is faster",
+       "He may not report in any form",
+       "He must resign first",
+       "He should try the normal channels first except in extreme cases, and consult before going outside the organisation"
       ],
       "correct": 3,
-      "why": "الإجراء الأول: إلا في الحالات القصوى، جرّب القنوات العادية الأول. والإجراء السابع: قبل الخروج بره المؤسسة استشر لجنة الأخلاق في جمعيتك المهنية.",
-      "ref": "محاضرة 3-2 — شرائح 20–22"
+      "why": "The first procedure: except in extreme cases, try the normal channels first. The seventh: before going outside the organisation, consult the ethics committee of your professional society.",
+      "ref": "Lecture 3-2 — slides 20-22"
      },
      {
       "id": "l3bq15",
-      "stem": "قبل ما يخرج بره المؤسسة، المهندس عايز يعرف موقفه القانوني لو حصلت مشكلة. مين اللي المحاضرة بتقول يستشيره؟",
+      "stem": "Before going outside the organisation, an engineer wants to know where he stands legally if trouble follows. Whom does the lecture say to consult?",
       "options": [
-       "لجنة السلامة بس",
-       "محامي، بخصوص المسؤوليات القانونية المحتملة",
-       "الصحافة",
-       "مدير الموارد البشرية"
+       "The safety committee only",
+       "A lawyer, about possible legal liabilities",
+       "The press",
+       "The HR manager"
       ],
       "correct": 1,
-      "why": "الإجراء الثامن في المحاضرة: «Consult a lawyer concerning potential legal liabilities».",
-      "ref": "محاضرة 3-2 — شريحة 22"
+      "why": "The eighth procedure in the lecture: consult a lawyer concerning potential legal liabilities.",
+      "ref": "Lecture 3-2 — slide 22"
      },
      {
       "id": "l3bq16",
-      "stem": "مين بيحمي المبلّغ عن المخالفات على أساس المحاضرة؟",
+      "stem": "Who protects a whistleblower, on the lecture's account?",
       "options": [
-       "القوانين، والجمعيات الهندسية ومجموعات الموظفين، ومشروعات مساءلة الحكومة، والجمهور",
-       "الإدارة العليا بس",
-       "مفيش حماية خالص",
-       "المنافسين"
+       "The law, engineering associations and employee groups, government accountability projects, and the public",
+       "Senior management only",
+       "Nobody at all",
+       "Competitors"
       ],
       "correct": 0,
-      "why": "الشريحة الأخيرة بتعدّد: Laws، Engineering associations and employee groups، Government accountability project، وPublic (sharing responsibility and calling for laws protecting whistleblowers).",
-      "ref": "محاضرة 3-2 — شريحة 23"
+      "why": "The closing slide lists laws, engineering associations and employee groups, the government accountability project, and the public sharing responsibility and calling for laws protecting whistleblowers.",
+      "ref": "Lecture 3-2 — slide 23"
      }
     ]
    }
@@ -1486,426 +1486,426 @@ export const L1 = [
  },
  {
   "id": "lec4",
-  "no": "محاضرة 4",
-  "title": "السلامة والمخاطر",
-  "track": "أخلاقيات",
-  "source": "4-Safety and risk.pdf — 23 صفحة",
-  "summary": "المحاضرة بتعرّف السلامة والمخاطر، وبتسأل هل فيه سلامة مطلقة، وبتشرح العوامل اللي بتخلي الناس تقبل مخاطر معينة، والتكلفة التانية للمنتج غير الآمن، ومصادر عدم اليقين في التصميم، وفجوات معلومات السلامة، وتحليل المخاطر-المنافع، ومفهوم المخارج الآمنة.",
+  "no": "Lecture 4",
+  "title": "Safety and risk",
+  "track": "ethics",
+  "source": "4-Safety and risk.pdf — 23 slides",
+  "summary": "The lecture defines safety and risk, asks whether absolute safety exists, sets out the factors that make people accept some risks, the secondary costs of an unsafe product, the sources of uncertainty in design, the gaps in safety information, risk-benefit analysis, and the idea of safe exits.",
   "parts": [
    {
     "id": "p1",
-    "title": "مفهوم السلامة",
+    "title": "What safety means",
     "blocks": [
      {
       "k": "p",
-      "text": "تعريف William W. Lowrance: الشيء آمن لو مخاطره محكوم عليها بأنها مقبولة. لكن المشكلة إننا ساعات بنقلل من تقدير مخاطر حاجة، وساعات بنبالغ فيها، وساعات مجموعة كاملة ما بتصدرش أي حكم على قبول المخاطر من عدمه."
+      "text": "William W. Lowrance's definition: a thing is safe if its risks are judged to be acceptable. The trouble is that we sometimes underestimate the risks of a thing, sometimes overestimate them, and sometimes a whole group forms no judgement at all about whether the risks are acceptable."
      },
      {
       "k": "key",
-      "text": "التعريف الأفضل: الشيء آمن لو إن مخاطره، لو كانت معروفة بالكامل، هتُحكم عليها بأنها مقبولة من شخص عاقل في ضوء مبادئ قيمه المستقرة (settled value principles)."
+      "text": "The better definition: a thing is safe if its risks, were they fully known, would be judged acceptable by a reasonable person in the light of that person's settled value principles."
      },
      {
       "k": "p",
-      "text": "ومبادئ القيم المستقرة بتختلف بين المجتمعات: في اليابان أخلاقيات العمل بتتعرف من خلال الولاء لشركاتهم وشبكاتهم التجارية ووطنهم، وفي أمريكا الحرية قيمة أعلى من الولاء، والتقليد الأمريكي في الحقوق بيركّز على المساواة والإنصاف والحرية الفردية. ومثال المحاضرة على أثر الثقافة: إلزام الكمامات في أمريكا الشمالية اتشاف من معارضيه كقيد على حقوق الحرية والديمقراطية، وفي دول شرق آسيا كان الناس أكتر استعدادًا للبس الكمامة في الأماكن العامة لمكافحة الوباء جماعيًا."
+      "text": "Settled value principles differ between societies: in Japan work ethics are understood through loyalty to one's company, business networks and country, while in America liberty ranks above loyalty, and the American rights tradition centres on equality, fairness and individual freedom. The lecture's example of culture at work: mandatory masks in North America were seen by opponents as a curb on the rights of liberty and democracy, whereas in East Asian countries people were more willing to wear masks in public to fight the epidemic collectively."
      }
     ],
     "questions": [
      {
       "id": "l4q1",
-      "stem": "شركة بتقول في تقريرها: «منتجنا آمن لأن مخاطره لا تتجاوز الحدود المسموح بها في الكود، وبالتالي مفيش داعي نناقش قبول الجمهور ليها». إيه أدق تعليق على أساس المحاضرة؟",
+      "stem": "A company writes in its report: \"Our product is safe because its risks stay within the code limits, so there is no need to discuss public acceptance.\" What is the sharpest comment on the lecture's terms?",
       "options": [
-       "المخاطر المقبولة هي اللي بيقبلها المهندس",
-       "التعريف ده كافٍ، لأن الكود بيحدد المقبول",
-       "السلامة مالهاش تعريف",
-       "تعريف السلامة بيربطها بحكم على قبول المخاطر، والتعريف الأدق إنها تُحكم مقبولة من شخص عاقل في ضوء مبادئ قيمه المستقرة لو كانت المخاطر معروفة بالكامل"
+       "Acceptable risks are whatever the engineer accepts",
+       "The definition is enough, because the code sets what is acceptable",
+       "Safety has no definition",
+       "Safety is tied to a judgement about accepting the risks, and the better definition is that they would be judged acceptable by a reasonable person in the light of settled value principles if the risks were fully known"
       ],
       "correct": 3,
-      "why": "المحاضرة بتعرض تعريف Lowrance (آمن لو مخاطره محكوم عليها كمقبولة) وتضيف المشكلة في التقدير، وبعدين تعطي التعريف الأفضل المبني على الحكم العاقل ومبادئ القيم المستقرة. الاكتفاء بالكود مش هو التعريف.",
-      "ref": "محاضرة 4 — شريحة 5"
+      "why": "The lecture gives Lowrance's definition (safe if its risks are judged acceptable), notes the problem of misjudging them, and then gives the better definition resting on a reasonable judgement and settled value principles. Meeting the code is not the definition.",
+      "ref": "Lecture 4 — slide 5"
      },
      {
       "id": "l4q2",
-      "stem": "شركة عالمية بتبني منتجًا وتريد تقييم قبوله في سوقين مختلفين، واحد بيقدّر الحرية الفردية جدًا والتاني بيقدّر الولاء والانتماء الجماعي. إيه اللي المحاضرة بتقوله؟",
+      "stem": "A global company is building a product and wants to judge its acceptance in two markets, one that prizes individual liberty highly and one that prizes loyalty and collective belonging. What does the lecture say?",
       "options": [
-       "الثقافة مالهاش علاقة بالسلامة",
-       "اللجوء للقانون الدولي هو الحل الوحيد",
-       "التقييم واحد لأن المخاطر تقنية",
-       "مبادئ القيم المستقرة بتختلف بين المجتمعات، فالحكم على قبول المخاطر بيتأثر بثقافة المكان"
+       "Culture has nothing to do with safety",
+       "International law is the only answer",
+       "The assessment is the same because risk is technical",
+       "Settled value principles differ between societies, so the judgement about accepting risk is shaped by the culture of the place"
       ],
       "correct": 3,
-      "why": "المحاضرة بتضرب مثل اليابان (الولاء) وأمريكا (الحرية والمساواة)، وبعدها مثل الكمامات في أمريكا الشمالية مقابل شرق آسيا، لتوضيح أثر القيم والثقافة على الحكم على المخاطر.",
-      "ref": "محاضرة 4 — شرائح 6–7"
+      "why": "The lecture contrasts Japan (loyalty) with America (liberty and equality), then the mask example in North America against East Asia, to show how values and culture shape the judgement about risk.",
+      "ref": "Lecture 4 — slides 6-7"
      },
      {
       "id": "l4q3",
-      "stem": "مجموعة من السكان عايشة جنب مصنع، ومحدش فيهم عمل أي تقييم للمخاطر ولا حتى قرأ عنها، وفي نفس الوقت في ناس تانية بتخاف من المصنع أكتر من اللازم. إزاي المحاضرة بتفسر الحالتين؟",
+      "stem": "A group of residents living beside a plant has made no assessment of the risks and has not even read about them, while another group of people fears the plant more than the evidence warrants. How does the lecture explain both?",
       "options": [
-       "إن الخوف مشكلة نفسية مالهاش علاقة بالهندسة",
-       "الحالتين دليل إن السلامة مفهوم موضوعي مش بيتأثر بالحكم",
-       "إن السكان لازم يعتمدوا على الإحصائيات بس",
-       "إن في حالات بنقلل فيها تقدير المخاطر وحالات بنبالغ فيها، وحالات مجموعة ما بتصدرش حكمًا خالص، وده اللي بيخلي التعريف الأول ناقص"
+       "Fear is a psychological problem unrelated to engineering",
+       "Both prove that safety is objective and unaffected by judgement",
+       "Residents should rely on statistics alone",
+       "Sometimes we underestimate risks, sometimes we overestimate them, and sometimes a group forms no judgement at all, which is why the first definition falls short"
       ],
       "correct": 3,
-      "why": "المحاضرة بتحط التلات حالات دي كمشاكل على تعريف Lowrance: تقليل تقدير، مبالغة، وغياب الحكم تمامًا. وده بالظبط سبب الحاجة للتعريف الأفضل.",
-      "ref": "محاضرة 4 — شريحة 5"
+      "why": "The lecture lists those three failures (underestimation, overestimation, no judgement at all) as the problems with Lowrance's definition, and they are exactly why the better definition is needed.",
+      "ref": "Lecture 4 — slide 5"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "هل فيه سلامة مطلقة؟",
+    "title": "Is there absolute safety?",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "إحنا بنطلب منتجات وخدمات آمنة لأننا مش عايزين نتهدد بضرر محتمل، وبنعرف إننا ممكن ندفع تمن السلامة دي.",
-       "لكن خصائص السلامة الأساسية لازم تتحقق حتى لو المنتج رخيص.",
-       "اللي ممكن يكون آمن كفاية لشخص مش بالضرورة آمن لشخص تاني.",
-       "السلامة المطلقة غير قابلة للتحقيق وغير قابلة للتمويل: مفيش أنشطة أو منتجات خالية تمامًا من المخاطر، ومفيش درجة سلامة ترضي كل الأفراد أو المجموعات في كل الظروف."
+       "We ask for safe products and services because we do not want to be exposed to possible harm, and we accept that safety can cost money.",
+       "But basic safety features have to be met even when the product is cheap.",
+       "What is safe enough for one person is not necessarily safe for another.",
+       "Absolute safety cannot be achieved and cannot be financed: no activity or product is entirely free of risk, and no degree of safety satisfies every individual or group in every circumstance."
       ]
      }
     ],
     "questions": [
      {
       "id": "l4q4",
-      "stem": "مدير منتج بيقول: «إحنا بنبيع بسعر رخيص، فمينفعش نطلب مننا خصائص سلامة أساسية». إزاي المحاضرة بترد؟",
+      "stem": "A product manager says: \"We sell cheap, so you cannot expect basic safety features from us.\" How does the lecture answer?",
       "options": [
-       "السلامة مسؤولية العميل",
-       "كلامه مقبول، لأن السلامة بتكلف",
-       "خصائص السلامة الأساسية لازم تتحقق حتى لو المنتج رخيص",
-       "الرخيص معفي من الكود"
+       "Safety is the customer's responsibility",
+       "He is right, because safety costs money",
+       "Basic safety features have to be met even if the product is cheap",
+       "A cheap product is exempt from the code"
       ],
       "correct": 2,
-      "why": "المحاضرة بتنص صريح: «basic safety features need to be fulfilled even if the product is cheap». الاعتراف بأن السلامة بتتكلف مش إذن بإسقاط الأساسيات.",
-      "ref": "محاضرة 4 — شريحة 8"
+      "why": "The lecture states plainly that basic safety features need to be fulfilled even if the product is cheap. Accepting that safety costs money is not permission to drop the basics.",
+      "ref": "Lecture 4 — slide 8"
      },
      {
       "id": "l4q5",
-      "stem": "عميل بيسأل مهندس: «عايز منتج آمن 100%، مفيش فيه أي احتمال ضرر». إيه الرد الصحيح؟",
+      "stem": "A client asks an engineer for \"a product that is 100% safe, with no possibility of harm\". What is the right answer?",
       "options": [
-       "ممكن لو دفعنا أكتر",
-       "السلامة المطلقة غير قابلة للتحقيق ولا للتمويل، والمطلوب درجة سلامة مقبولة",
-       "مستحيل، فمفيش داعي نتكلم عن السلامة",
-       "ممكن لو استخدمنا معامل أمان أكبر من 2"
+       "Possible if we pay more",
+       "Absolute safety can neither be achieved nor financed; what is required is an acceptable degree of safety",
+       "Impossible, so there is no point discussing safety",
+       "Possible if we use a safety factor above 2"
       ],
       "correct": 1,
-      "why": "المحاضرة بتقول إن السلامة المطلقة غير قابلة للتحقيق وغير قابلة للتمويل، لأن مفيش أنشطة خالية تمامًا من المخاطر ولا درجة سلامة ترضي كل الأفراد في كل الظروف. واللي بيساوي السلامة بمعامل أمان رقمي مش في المحاضرة؛ المعامل أداة لتخفيض المخاطر، مش ضمان صفر خطر.",
-      "ref": "محاضرة 4 — شريحة 8"
+      "why": "The lecture says absolute safety cannot be achieved or financed, because no activity is entirely free of risk and no degree of safety satisfies everyone in every circumstance. Reducing safety to a numerical factor is not in the lecture: a factor lowers risk, it does not guarantee zero.",
+      "ref": "Lecture 4 — slide 8"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "المخاطر وقبولها",
+    "title": "Risk and the acceptance of risk",
     "blocks": [
      {
       "k": "p",
-      "text": "التعريف: الخطر هو الاحتمال إن حاجة غير مرغوبة وضارة تحصل. والمخاطر التكنولوجية بتشمل أخطارًا على الجسم، أو خسارة اقتصادية، أو تدهور بيئي. وبتنتج عن: تأخير إنجاز العمل، منتجات أو أنظمة معيبة، وحلول للمشاكل التكنولوجية ضارة اقتصاديًا أو بيئيًا."
+      "text": "Definition: risk is the probability that something unwanted and harmful will happen. Technological risks include hazards to the body, economic loss and environmental damage, and they arise from delayed completion of work, defective products or systems, and solutions to technological problems that damage the economy or the environment."
      },
      {
       "k": "p",
-      "text": "العوامل اللي بتأثر على قبول الخطر:"
+      "text": "Factors that affect the acceptance of a risk:"
      },
      {
       "k": "bullets",
       "items": [
-       "1) هل الخطر مقبول طوعًا؟ الناس أكتر استعدادًا يكونوا موضوعين لتجربتهم هم مش لتجربة حد تاني.",
-       "2) أثر المعرفة على كيفية معرفة أو إدراك احتمالات الضرر أو المنفعة، وكيف بتُعرض معلومات الخطر.",
-       "3) هل المخاطر مرتبطة بالعمل أو فيه ضغوط بتخلي الناس واعية بالخطر أو متجاهلة له؟ وده بيسأل عن دورك كمهندس بتشرف على فنيين، وهل لازم العمال يتعلموا المخاطر في شغلهم.",
-       "4) هل آثار النشاط الخطر فورية وقريبة؟ التوقعات المستقبلية لازم تُخصم باستخدام احتمالات أقل.",
-       "5) هل الضحايا المحتملون ممكن تحديدهم مقدمًا؟ الحاجات المألوفة اللي ما أذتناش قبل كده واللي عندنا سيطرة عليها ما بتمثلش خطرًا حقيقيًا."
+       "1) Is the risk accepted voluntarily? People are more willing to be subjected to their own experiment than to someone else's.",
+       "2) The effect of knowledge on how the probabilities of harm or benefit are known and perceived, and how risk information is presented.",
+       "3) Whether the risks are tied to work, or whether pressures make people aware of the risk or blind to it. This asks about your role as the engineer supervising technicians, and whether workers should be taught the risks of their job.",
+       "4) Are the effects of the risky activity immediate and nearby? Predictions of the future must be discounted by using lower probabilities.",
+       "5) Can the likely victims be identified in advance? Familiar things that have not hurt us before, and that we control, do not count as a real risk."
       ]
      },
      {
       "k": "note",
-      "text": "المحاضرة بتأكد إن توصيل المخاطر (risk communication) مهم زي تقييم المخاطر وإدارتها، وإن الحصول على موافقة مستنيرة بيحتاج توصيل المخاطر للجمهور."
+      "text": "The lecture insists that communicating risk matters as much as assessing and managing it, and that obtaining informed consent requires communicating risk to the public."
      }
     ],
     "questions": [
      {
       "id": "l4q6",
-      "stem": "شركة عايزة تعرض على سكان منطقة مشروعًا فيه خطر، وقالت: «هو خطر زي أي خطر تاني، والاحتمالات مكتوبة في التقرير». أنهي عامل من عوامل قبول الخطر أهملوه؟",
+      "stem": "A company wants to present a project with a risk to the residents of an area and says: \"It is a risk like any other, and the probabilities are written in the report.\" Which factor in accepting risk did they neglect?",
       "options": [
-       "هل الخطر مقبول طوعًا، وهل الناس عارفة ومدركة للمعلومات بشكل مفهوم",
-       "هل الضحايا محددين مقدمًا",
-       "هل الآثار فورية",
-       "هل الخطر مرتبط بالعمل"
+       "Whether the risk is accepted voluntarily, and whether people know and grasp the information in an understandable form",
+       "Whether the victims are identified in advance",
+       "Whether the effects are immediate",
+       "Whether the risk is tied to work"
       ],
       "correct": 0,
-      "why": "العاملان الأول والتاني في المحاضرة: القبول الطوعي، وأثر المعرفة وكيفية عرض معلومات الخطر. مجرد «كتابة الاحتمالات في تقرير» مش توصيل مخاطر، والمحاضرة بتقول إن توصيل المخاطر مهم زي التقييم والإدارة.",
-      "ref": "محاضرة 4 — شرائح 11 و13"
+      "why": "The first two factors in the lecture are voluntary acceptance and the effect of knowledge and how risk information is presented. Writing probabilities in a report is not communicating risk, and the lecture says communication matters as much as assessment and management.",
+      "ref": "Lecture 4 — slides 11 and 13"
      },
      {
       "id": "l4q7",
-      "stem": "مهندس بيشرف على فنيين بيشتغلوا على معدات فيها خطر، ومقرر إنه ما يشرحلهمش المخاطر «عشان ما يخافوش ويشتغلوا أسرع». على أساس العامل التالت، إيه الحكم؟",
+      "stem": "An engineer supervising technicians on hazardous equipment decides not to explain the risks \"so they do not get scared and work faster\". Judged by the third factor, what is the verdict?",
       "options": [
-       "القرار غلط، لأن ضغوط العمل ممكن تخلي العمال يغفلوا عن الخطر، والمحاضرة بتسأل: هل لازم العمال يتعلموا مخاطر شغلهم؟",
-       "القرار مقبول لأنه بيحافظ على الإنتاجية",
-       "القرار غلط لأن القانون بيجبر على تدريب سنوي",
-       "القرار مقبول لو المعدات جديدة"
+       "Wrong, because work pressures can make workers overlook the risk, and the lecture asks whether workers should be taught the risks of their work",
+       "Acceptable, because it protects productivity",
+       "Wrong because the law requires annual training",
+       "Acceptable if the equipment is new"
       ],
       "correct": 0,
-      "why": "العامل التالت بيتكلم عن ارتباط الخطر بالعمل والضغوط اللي بتخلي الناس واعية أو متجاهلة، وبيوجّه سؤالًا مباشرًا للمهندس المشرف: هل لازم العمال يتعلموا المخاطر في شغلهم؟ إخفاء المخاطر بيزود التجاهل.",
-      "ref": "محاضرة 4 — شريحة 11"
+      "why": "The third factor concerns risks tied to work and the pressures that make people aware of or blind to them, and it puts a direct question to the supervising engineer: should workers be taught the risks in their work? Hiding risks increases blindness to them.",
+      "ref": "Lecture 4 — slide 11"
      },
      {
       "id": "l4q8",
-      "stem": "في تقييم مشروع، فريق بيقول: «الضرر المحتمل بعد 30 سنة احتمال ضعيف، فمش هنحسبه». إيه التصحيح اللي المحاضرة بتقوله؟",
+      "stem": "Assessing a project, a team says: \"The possible harm in 30 years is a low probability, so we will leave it out.\" What correction does the lecture give?",
       "options": [
-       "الضرر المستقبلي مالوش قيمة أخلاقية",
-       "يُحسب فقط لو الضحايا محددين",
-       "الحساب مطلوب بنفس احتمالات الحاضر",
-       "التوقعات المستقبلية لازم تُخصم باستخدام احتمالات أقل، يعني الحساب مطلوب لكن بمعامل خصم، مش إسقاط"
+       "Future harm has no moral weight",
+       "It counts only if the victims are identified",
+       "It must be counted at present-day probabilities",
+       "Predictions of the future must be discounted by using lower probabilities, so the calculation is required with a discount, not dropped"
       ],
       "correct": 3,
-      "why": "العامل الرابع في المحاضرة: هل الآثار فورية أو قريبة، و«Predictions for the future must be discounted by using lower probabilities». يعني الخصم أداة حساب، مش إسقاط للضرر.",
-      "ref": "محاضرة 4 — شريحة 11"
+      "why": "The fourth factor in the lecture: whether the effects are immediate or nearby, and predictions for the future must be discounted by using lower probabilities. Discounting is a calculating device, not a reason to drop the harm.",
+      "ref": "Lecture 4 — slide 11"
      },
      {
       "id": "l4q9",
-      "stem": "مجتمع محلي بيعترض على مدفن مخلفات، والشركة بترد: «الخطر إحصائيًا صغير جدًا، والناس بتخاف من المجهول». إيه اللي المحاضرة بتضيفه كعامل خامس؟",
+      "stem": "A local community objects to a waste site and the company answers: \"The risk is statistically tiny; people fear the unknown.\" What fifth factor does the lecture add?",
       "options": [
-       "إن الخطر الإحصائي هو المعيار الوحيد",
-       "إن الشركة ملزمة بالتعويض فقط",
-       "إن المخاوف الشعبية دايمًا غلط",
-       "إن الضحايا المحتملين ممكن يكونوا غير محددين مقدمًا، والحاجات المألوفة اللي ما أذتناش واللي عندنا سيطرة عليها ما بتمثلش خطرًا حقيقيًا من وجهة نظر الناس"
+       "That the statistical risk is the only measure",
+       "That the company need only pay compensation",
+       "That popular fears are always wrong",
+       "That likely victims may not be identifiable in advance, and that familiar things which have not hurt us and which we control do not feel like a real risk to people"
       ],
       "correct": 3,
-      "why": "العامل الخامس: هل الضحايا المحتملون يمكن تحديدهم مقدمًا، وإن الأشياء المألوفة اللي ما أذتناش قبل كده والتي عندنا سيطرة عليها لا تمثل خطرًا حقيقيًا. وده يفسر الفرق بين إدراك الجمهور والخبراء اللي المحاضرة بتشير له.",
-      "ref": "محاضرة 4 — شرائح 11–12"
+      "why": "The fifth factor: whether the likely victims can be identified in advance, and that familiar things which have not hurt us and which we control are not felt as a real risk. That explains the gap between public perception and expert assessment which the lecture points to.",
+      "ref": "Lecture 4 — slides 11-12"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "تكلفة الخطر ومصادر عدم اليقين",
+    "title": "The cost of risk and the sources of uncertainty",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "أي تحسين في السلامة بييجي معاه غالبًا زيادة في تكلفة المنتج.",
-       "المنتجات غير الآمنة بتكلّف المصنّع تكاليف تانية (secondary costs) فوق تكاليف الإنتاج الأساسية: مصاريف الضمان، فقدان عملاء بسبب إصابات من الاستخدام، التقاضي، احتمال توقف الإنتاج، وفقدان الثقة (goodwill).",
-       "الخطر نادرًا ما بيتصمم في المنتج عن قصد؛ بينشأ من حالات عدم يقين كتير عند مهندس التصميم ومهندس التصنيع ومهندس البيع والتطبيقات.",
-       "مصادر عدم اليقين: الغرض من التصميم، والتصنيع (مشاكل المواد)، وتطبيقات المنتج."
+       "Any improvement in safety usually comes with a rise in the cost of the product.",
+       "Unsafe products cost the manufacturer secondary costs on top of basic production costs: warranty expenses, loss of customers through injuries from use, litigation, possible shutdown of production, and loss of goodwill.",
+       "Risk is seldom designed into a product on purpose; it arises from the many uncertainties facing the design engineer, the manufacturing engineer, and the sales and applications engineer.",
+       "Sources of uncertainty: the purpose of the design, manufacturing (materials problems), and the applications of the product."
       ]
      }
     ],
     "questions": [
      {
       "id": "l4q10",
-      "stem": "مدير حسابات بيقول: «لو زوّدنا عامل الأمان هنرفع تكلفة الوحدة 4%، وده مش منطقي». إيه الرد اللي المحاضرة بتقدمه؟",
+      "stem": "A cost accountant says: \"Raising the safety factor adds 4% to unit cost, which makes no sense.\" What answer does the lecture offer?",
       "options": [
-       "المنتجات غير الآمنة بتعمل تكاليف تانية فوق تكلفة الإنتاج: ضمان، فقدان عملاء، تقاضٍ، توقف إنتاج، وفقدان ثقة",
-       "السلامة مالهاش تكلفة",
-       "التكلفة التانية مالهاش علاقة بالسلامة",
-       "كلامه صح، التكلفة هي المعيار"
+       "Unsafe products generate secondary costs above production cost: warranty, loss of customers, litigation, downtime and loss of goodwill",
+       "Safety has no cost",
+       "Secondary costs have nothing to do with safety",
+       "He is right; cost is the measure"
       ],
       "correct": 0,
-      "why": "المحاضرة بتعدّد التكاليف التانية (warranty، loss of customers، litigation، downtime، loss of goodwill) واللي لازم تُحسب مع تكلفة الإنتاج.",
-      "ref": "محاضرة 4 — شريحة 15"
+      "why": "The lecture lists the secondary costs (warranty, loss of customers, litigation, downtime, loss of goodwill), and they have to be counted alongside production cost.",
+      "ref": "Lecture 4 — slide 15"
      },
      {
       "id": "l4q11",
-      "stem": "شركة بتصنع مضخة لنظام تدفئة، واستخدمت مادة في التصنيع غير اللي في التصميم، من غير ما تراجع أداءها في درجات الحرارة المنخفضة. أنهي مصدر من مصادر عدم اليقين اتحرك؟",
+      "stem": "A company making a pump for a heating system substitutes a material in manufacturing for the one in the design, without rechecking performance at low temperatures. Which source of uncertainty has moved?",
       "options": [
-       "التصنيع ومشاكل المواد",
-       "تطبيقات المنتج",
-       "مفيش مصدر اتحرك",
-       "الغرض من التصميم"
+       "Manufacturing and materials problems",
+       "The applications of the product",
+       "No source has moved",
+       "The purpose of the design"
       ],
       "correct": 0,
-      "why": "مصادر عدم اليقين عند المحاضرة: الغرض من التصميم، والتصنيع (مشاكل المواد)، وتطبيقات المنتج. استبدال المادة وعدم مراجعة الأداء هو بند التصنيع/المواد.",
-      "ref": "محاضرة 4 — شريحة 16"
+      "why": "The sources of uncertainty in the lecture are the purpose of the design, manufacturing (materials problems) and the applications of the product. Substituting the material and skipping the recheck belongs to manufacturing and materials.",
+      "ref": "Lecture 4 — slide 16"
      },
      {
       "id": "l4q12",
-      "stem": "مهندس بيقول: «الخطر بيحصل لأن في ناس بتصمم غلط عن قصد». إيه أدق صياغة من المحاضرة؟",
+      "stem": "An engineer says: \"Risk happens because some people design badly on purpose.\" What is the lecture's sharper statement?",
       "options": [
-       "الخطر بيحصل بسبب المواد فقط",
-       "الخطر مسؤولية المستخدم",
-       "الخطر نادرًا ما يُصمم عن قصد، وبينشأ من عدم اليقين عند مهندس التصميم والتصنيع والبيع والتطبيقات",
-       "الخطر دائمًا مقصود"
+       "Risk comes from materials only",
+       "Risk is the user's responsibility",
+       "Risk is seldom intentionally designed into a product; it arises from uncertainty facing the design, manufacturing, and sales and applications engineers",
+       "Risk is always intentional"
       ],
       "correct": 2,
-      "why": "المحاضرة بتنص: «Risk is seldom intentionally designed into a product. It arises because of the many uncertainties» عند التلات أدوار (تصميم، تصنيع، بيع وتطبيقات).",
-      "ref": "محاضرة 4 — شريحة 16"
+      "why": "The lecture says risk is seldom intentionally designed into a product and arises because of the many uncertainties facing the three roles: design, manufacturing, and sales and applications.",
+      "ref": "Lecture 4 — slide 16"
      }
     ]
    },
    {
     "id": "p5",
-    "title": "معلومات السلامة وفجواتها",
+    "title": "Safety information and its gaps",
     "blocks": [
      {
       "k": "p",
-      "text": "الخبرة والبيانات التاريخية ممكن تدّي معلومات كويسة عن سلامة المنتجات القياسية، وده بيحتاج إدارة معرفة. لكن بتفضل فجوات:"
+      "text": "Experience and historical data can give good information about the safety of standard products, and that calls for knowledge management. But gaps remain:"
      },
      {
       "k": "bullets",
       "items": [
-       "1) في صناعات معينة المعلومة مش بتتشارك بحرية، مثلًا لما تكلفة الفشل أقل من تكلفة إصلاح المشكلة.",
-       "2) المشاكل وأسبابها ما بتتكشفش بعد التسوية القانونية بشرط عدم الإفصاح (nondisclosure).",
-       "3) تطبيقات جديدة لتكنولوجيا قديمة، أو استبدال مواد ومكونات، بتخلي المعلومة المتاحة أقل فايدة.",
-       "4) عدم الإبلاغ عن مشاكل السلامة، لأسباب: الصعوبة، والتصنيف، والإحراج، والخوف، وعدم المتابعة."
+       "1) In some industries information is not shared freely, for instance where the cost of failure is lower than the cost of fixing the problem.",
+       "2) Problems and their causes are not revealed after a legal settlement with a nondisclosure condition.",
+       "3) New applications of old technology, or substitution of materials and components, make the available information less useful.",
+       "4) Safety problems go unreported, for reasons of difficulty, classification, embarrassment, fear and lack of follow-up."
       ]
      }
     ],
     "questions": [
      {
       "id": "l4q13",
-      "stem": "شركة أجهزة طبية عملت تسوية قانونية مع مصابين، ودفعت تعويضًا بشرط إن سبب العيب ما يتنشرش. إيه أثر ده على معلومات السلامة؟",
+      "stem": "A medical device company settles a legal case with injured patients and pays compensation on condition that the cause of the defect is not published. What is the effect on safety information?",
       "options": [
-       "بيخلي المنتج آمن تلقائيًا",
-       "بيزود جودة المعلومات",
-       "مفيش أثر، لأن التعويض حلّ المشكلة",
-       "بيسيب فجوة: المشاكل وأسبابها ما بتتكشفش بعد التسوية بشرط عدم الإفصاح، فغيرهم بيتعلمش"
+       "It makes the product safe automatically",
+       "It improves the quality of information",
+       "None, because compensation solved the problem",
+       "It leaves a gap: problems and their causes are not revealed after a settlement with a nondisclosure condition, so others do not learn"
       ],
       "correct": 3,
-      "why": "الفجوة التانية في المحاضرة: «Problems and causes are not revealed after legal settlement with nondisclosure condition». يعني الحل القانوني بيسدّ التعلم المؤسسي.",
-      "ref": "محاضرة 4 — شريحة 17"
+      "why": "The second gap in the lecture: problems and causes are not revealed after a legal settlement with a nondisclosure condition, so the legal fix blocks institutional learning.",
+      "ref": "Lecture 4 — slide 17"
      },
      {
       "id": "l4q14",
-      "stem": "مهندس لقى مشكلة سلامة في منتج، ومبلّغش عنها لأنه «مش عارف يصنفها، ومحرج إنه هو اللي صممها، وخاف من اللوم». إيه الفجوة اللي بيتكلم عنها؟",
+      "stem": "An engineer finds a safety problem in a product and does not report it because he \"cannot classify it, is embarrassed that he designed it, and fears blame\". Which gap is he describing?",
       "options": [
-       "تطبيقات جديدة لتكنولوجيا قديمة",
-       "نقص البيانات التاريخية",
-       "التسوية القانونية",
-       "عدم الإبلاغ عن مشاكل السلامة لأسباب: الصعوبة، والتصنيف، والإحراج، والخوف، وعدم المتابعة"
+       "New applications of old technology",
+       "A shortage of historical data",
+       "A legal settlement",
+       "Safety problems going unreported for reasons of difficulty, classification, embarrassment, fear and lack of follow-up"
       ],
       "correct": 3,
-      "why": "الفجوة الرابعة في المحاضرة بتعدّد أسباب عدم الإبلاغ الخمسة دي بالنص، والمثال بيغطي تلاتة منها (التصنيف، الإحراج، الخوف).",
-      "ref": "محاضرة 4 — شريحة 17"
+      "why": "The fourth gap lists exactly those five reasons for not reporting, and the example covers three of them: classification, embarrassment and fear.",
+      "ref": "Lecture 4 — slide 17"
      },
      {
       "id": "l4q15",
-      "stem": "شركة بتصنع مادة معروفة من 20 سنة، وقرار تستخدمها في تطبيق جديد (خط مياه شرب) على أساس إن «المادة مجربة». إيه التحفظ اللي المحاضرة بتحطه؟",
+      "stem": "A company has made a well-known material for 20 years and decides to use it in a new application, a drinking water line, on the ground that \"the material is proven\". What caution does the lecture raise?",
       "options": [
-       "المادة القديمة دايمًا آمنة",
-       "التطبيقات الجديدة لتكنولوجيا قديمة أو استبدال المواد بيخلي المعلومة المتاحة أقل فايدة",
-       "الخبرة التاريخية كافية دايمًا",
-       "التطبيق الجديد مش محتاج مراجعة"
+       "An old material is always safe",
+       "New applications of old technology, or material substitution, make the available information less useful",
+       "Historical experience is always enough",
+       "A new application needs no review"
       ],
       "correct": 1,
-      "why": "الفجوة التالتة: «New applications of old technologies or material and component substitution that render available information less useful». الخبرة التاريخية مفيدة للمنتجات القياسية بس، وبتفقد فايدتها في التطبيق الجديد.",
-      "ref": "محاضرة 4 — شريحة 17"
+      "why": "The third gap: new applications of old technologies, or material and component substitution, render available information less useful. Historical experience helps with standard products and loses its value in a new application.",
+      "ref": "Lecture 4 — slide 17"
      }
     ]
    },
    {
     "id": "p6",
-    "title": "تحليل المخاطر-المنافع",
+    "title": "Risk-benefit analysis",
     "blocks": [
      {
       "k": "p",
-      "text": "مشروعات كبيرة كتير، خصوصًا الأشغال العامة، بتتبرر على أساس تحليل مخاطر-منافع: دراسة تحدد المخاطر والمنافع وهل المشروع يستحق المخاطر المرتبطة باستخدامه. الأسئلة: هل المنتج يستحق مخاطره؟ إيه المنافع؟ هل بتتفوق على المخاطر؟"
+      "text": "Many large projects, public works above all, are justified by a risk-benefit analysis: a study that identifies the risks and the benefits and asks whether the project is worth the risks attached to using it. The questions are whether the product is worth its risks, what the benefits are, and whether they outweigh the risks."
      },
      {
       "k": "bullets",
       "items": [
-       "تحليل التكلفة-المنفعة (cost-benefit) بيدرس أنهي تصميم له أعلى ميزة، يعني بيهتم بالمنفعة مش بالخطر.",
-       "لو الخطر والمنفعة الاتنين اتعبروا عنهم بوحدات مشتركة (أرواح، دولارات) فتحليل المخاطر-المنافع بيبقى أسهل نسبيًا.",
-       "توزيع المخاطر: تحت أي ظروف يحق لحد في المجتمع إنه يفرض خطرًا على حد تاني بدلًا من منفعة مفترضة لغيره؟"
+       "Cost-benefit analysis studies which design has the greatest advantage, which means it attends to benefit rather than risk.",
+       "If risk and benefit can both be expressed in a common set of units (lives, dollars), a risk-benefit analysis is relatively easy to carry out.",
+       "Risk distribution: under what conditions is someone in society entitled to impose a risk on someone else for an assumed benefit to others?"
       ]
      }
     ],
     "questions": [
      {
       "id": "l4q16",
-      "stem": "فريق بيقيّم بديلين لمحطة، وبيختار البديل اللي تكلفته أقل، من غير ما يحسب المخاطر على السكان. إيه نوع التحليل اللي عملوه، وإيه اللي ناقص؟",
+      "stem": "A team compares two options for a plant and picks the cheaper one without calculating the risk to residents. What kind of analysis did they perform, and what is missing?",
       "options": [
-       "تحليل مخاطر-منافع، وناقص التكلفة",
-       "تحليل توزيع مخاطر، وناقص المنفعة",
-       "تحليل تكلفة-منفعة، وناقص حساب المخاطر، والمطلوب في تقييم الأثر البيئي تحليل مخاطر-منافع",
-       "مفيش تحليل، ده قرار إداري"
+       "Risk-benefit analysis, and cost is missing",
+       "Risk distribution, and the benefit is missing",
+       "Cost-benefit analysis, and the risks are missing, where an environmental impact assessment calls for risk-benefit analysis",
+       "No analysis at all; this is a management decision"
       ],
       "correct": 2,
-      "why": "المحاضرة بتفرّق: تحليل التكلفة-المنفعة بيدرس أنهي تصميم له أعلى ميزة (منفعة) مش الخطر، والمطلوب تطبيق تحليل مخاطر-منافع، خصوصًا في تقييم الأثر البيئي.",
-      "ref": "محاضرة 4 — شريحة 19"
+      "why": "The lecture separates the two: cost-benefit analysis studies which design has the greatest advantage, that is, benefit rather than risk, whereas a risk-benefit analysis is what is needed, particularly in environmental impact assessment.",
+      "ref": "Lecture 4 — slide 19"
      },
      {
       "id": "l4q17",
-      "stem": "في مناقشة مشروع سد، واحد سأل: «مين قال إننا مسموح لنا نفرض خطر الغرق على ناس تحت السد عشان الكهرباء تفيد ناس تانية؟» إيه المفهوم اللي السؤال بيمثله؟",
+      "stem": "In a dam debate someone asks: \"Who said we may impose the risk of drowning on people downstream so that electricity benefits others?\" Which concept is that question expressing?",
       "options": [
-       "توزيع المخاطر (risk distribution)",
-       "تحليل التكلفة-المنفعة",
-       "السلامة المطلقة",
-       "الخطر الطوعي"
+       "Risk distribution",
+       "Cost-benefit analysis",
+       "Absolute safety",
+       "Voluntary risk"
       ],
       "correct": 0,
-      "why": "المحاضرة بتحط السؤال ده تحت «Risk distribution»: تحت أي ظروف يحق لشخص في المجتمع يفرض خطرًا على شخص آخر بدلًا من منفعة مفترضة لآخرين.",
-      "ref": "محاضرة 4 — شريحة 19"
+      "why": "The lecture places that question under risk distribution: under what conditions may someone in society impose a risk on another for an assumed benefit to others.",
+      "ref": "Lecture 4 — slide 19"
      },
      {
       "id": "l4q18",
-      "stem": "إمتى يبقى تحليل المخاطر-المنافع أسهل في التنفيذ؟",
+      "stem": "When is a risk-benefit analysis easier to carry out?",
       "options": [
-       "لما يتم تجاهل المجموعات الصغيرة",
-       "لما يكون المشروع حكومي",
-       "لما تكون المنافع مالية بس",
-       "لما المخاطر والمنافع يتعبّروا عنهم بوحدات مشتركة زي الأرواح أو الدولارات"
+       "When small groups are ignored",
+       "When the project is public",
+       "When the benefits are purely financial",
+       "When risk and benefit can both be expressed in common units such as lives or dollars"
       ],
       "correct": 3,
-      "why": "المحاضرة: «If risk and benefit can both be readily expressed in a common set of units (lives, dollars…), it is relatively easy to carry out a risk-benefit analysis».",
-      "ref": "محاضرة 4 — شريحة 19"
+      "why": "The lecture says that if risk and benefit can both be readily expressed in a common set of units (lives, dollars), it is relatively easy to carry out a risk-benefit analysis.",
+      "ref": "Lecture 4 — slide 19"
      }
     ]
    },
    {
     "id": "p7",
-    "title": "المخارج الآمنة (Safe exits)",
+    "title": "Safe exits",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "أمثلة: قوارب النجاة، سلالم الهروب من الحريق، وخطط إخلاء المرافق الحرجة.",
-       "المطلوب إنه لما المنتج يفشل: يفشل بأمان، أو يمكن التخلي عنه بأمان، أو يقدر المستخدم يهرب منه بأمان. وده اسمه safe exit، وتصميمه مسؤولية مهندس التصميم."
+       "Examples: lifeboats, fire escapes, and evacuation plans for critical facilities.",
+       "What is required is that when the product fails it fails safely, or can be abandoned safely, or that the user can escape from it safely. That is a safe exit, and designing it is the design engineer's responsibility."
       ]
      },
      {
       "k": "p",
-      "text": "متطلبات تطبيق المفهوم: (1) إجراءات صيانة وفحوص سلامة منتظمة، (2) قنوات تسمح للموظفين يبلّغوا بحرية عن ظروف خطرة في التصميم أو التشغيل من غير ما يضطروا للجوء للإبلاغ عن المخالفات، (3) إجراءات طوارئ مبنية على هندسة العوامل البشرية اللي بتراعي كيف يتصرف الناس ويتفاعلوا تحت ضغط."
+      "text": "Requirements for putting the idea into practice: (1) regular maintenance and safety inspections, (2) channels that let employees report dangerous conditions in design or operation freely, without having to resort to whistleblowing, (3) emergency procedures built on human factors engineering, which takes account of how people behave and interact under pressure."
      }
     ],
     "questions": [
      {
       "id": "l4q19",
-      "stem": "مصمم نظام تحكم في مصعد: لو الكهرباء قطعت، الكابينة تتثبت في مكانها وتفتح الأبواب مع إنذار، ويقدر الركاب يخرجوا. إيه المفهوم اللي بيطبقه؟",
+      "stem": "A designer of a lift control system arranges that if power is lost the car stops where it is and the doors open with an alarm, and passengers can get out. Which concept is being applied?",
       "options": [
-       "إدارة المعرفة",
-       "تحليل التكلفة-المنفعة",
-       "الخطر الطوعي",
-       "المخارج الآمنة (safe exits)"
+       "Knowledge management",
+       "Cost-benefit analysis",
+       "Voluntary risk",
+       "Safe exits"
       ],
       "correct": 3,
-      "why": "المحاضرة بتعرّف safe exit بإن المنتج لو فشل يفشل بأمان ويقدر المستخدم يهرب منه بأمان، وبتقول إن تصميمه مسؤولية مهندس التصميم. المثال بيطبق التلات عناصر.",
-      "ref": "محاضرة 4 — شريحة 21"
+      "why": "The lecture defines a safe exit as a product which, if it fails, fails safely and lets the user escape safely, and says designing it is the design engineer's responsibility. The example applies all three parts.",
+      "ref": "Lecture 4 — slide 21"
      },
      {
       "id": "l4q20",
-      "stem": "شركة عندها خطة طوارئ مكتوبة، لكن الخطة مبنية على افتراض إن الناس هتتصرف بهدوء ومنطق وقت الحريق. إيه اللي المحاضرة بتطلبه؟",
+      "stem": "A company has a written emergency plan, but the plan assumes people will behave calmly and logically in a fire. What does the lecture require?",
       "options": [
-       "تدريب مرة واحدة في السنة",
-       "إجراءات طوارئ مبنية على هندسة العوامل البشرية اللي بتراعي كيف يتصرف الناس ويتفاعلوا تحت ضغط",
-       "الاعتماد على الدفاع المدني",
-       "خطة مكتوبة بس"
+       "One training session a year",
+       "Emergency procedures built on human factors engineering that account for how people behave and interact under pressure",
+       "Relying on the civil defence service",
+       "A written plan is enough"
       ],
       "correct": 1,
-      "why": "التطبيق التالت لمفهوم المخارج الآمنة: إجراءات طوارئ مبنية على هندسة العوامل البشرية اللي بتراعي ردود الفعل والتفاعل تحت ظروف الضغط. الافتراض إن الناس هتتصرف بهدوء مخالف للفكرة.",
-      "ref": "محاضرة 4 — شريحة 22"
+      "why": "The third requirement for safe exits is emergency procedures built on human factors engineering, which accounts for reactions and interaction under pressure. Assuming calm behaviour contradicts that.",
+      "ref": "Lecture 4 — slide 22"
      },
      {
       "id": "l4q21",
-      "stem": "ليه المحاضرة بتطلب قناة للعمال يبلّغوا عن ظروف خطرة «من غير ما يضطروا للجوء للإبلاغ عن المخالفات»؟",
+      "stem": "Why does the lecture require a channel for workers to report dangerous conditions \"without having to resort to whistleblowing\"?",
       "options": [
-       "لأن الإبلاغ عن المخالفات ممنوع",
-       "لأن العمال مش مسؤولين",
-       "لأن القناة الداخلية أرخص",
-       "لأن القناة الداخلية بتمنع الحاجة للتصعيد الخارجي، وده جزء من متطلبات المخرج الآمن"
+       "Because whistleblowing is forbidden",
+       "Because workers are not responsible",
+       "Because an internal channel is cheaper",
+       "Because an internal channel removes the need for external escalation, and that is part of the safe exit requirements"
       ],
       "correct": 3,
-      "why": "التطبيق التاني في المحاضرة: قنوات تسمح للموظفين بالإبلاغ الحر عن الظروف الخطرة دون اللجوء إلى whistleblowing، وده مرتبط بمفهوم المخرج الآمن وكمان بحماية المبلّغين في المحاضرة اللي قبلها.",
-      "ref": "محاضرة 4 — شريحة 22"
+      "why": "The second requirement in the lecture is channels letting employees report dangerous conditions freely without resorting to whistleblowing, which connects the safe exit idea to the protection of whistleblowers in the previous lecture.",
+      "ref": "Lecture 4 — slide 22"
      }
     ]
    }
