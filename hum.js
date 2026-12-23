@@ -3,7 +3,7 @@ import { lessons, examsList } from './e0.js';
 const LETTERS = 'ABCD';
 const app = document.getElementById('app');
 
-/* ---------------------------------------------------------------- storage */
+/* ----------------------------------------------------------------- storage */
 
 function load(key, fallback) {
     try {
@@ -26,8 +26,10 @@ function save(key, value) {
 
 const examKey = (id) => `hum.v1.exam.${id}`;
 const lessonKey = (id) => `hum.v1.lesson.${id}`;
+const THEME_KEY = 'hum:theme';
+const QC_KEY = 'hum:qc';
 
-/* ------------------------------------------------------------------ utils */
+/* ------------------------------------------------------------------- utils */
 
 function esc(text) {
     return String(text).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -47,6 +49,78 @@ function pad(str, length, char) {
 
 function lessonCount(lesson) {
     return lesson.parts.reduce((n, part) => n + part.questions.length, 0);
+}
+
+function answeredIn(lesson) {
+    const stored = load(lessonKey(lesson.id), { p: {} });
+    let answered = 0;
+    let correct = 0;
+    lesson.parts.forEach((part) => {
+        const answers = pad((stored.p || {})[part.id], part.questions.length, '-');
+        part.questions.forEach((q, i) => {
+            if (answers[i] !== '-') {
+                answered += 1;
+                if (answers[i] === LETTERS[q.correct]) correct += 1;
+            }
+        });
+    });
+    return { answered, correct, total: lessonCount(lesson) };
+}
+
+function overall() {
+    let answered = 0;
+    let correct = 0;
+    let total = 0;
+    lessons.forEach((lesson) => {
+        const row = answeredIn(lesson);
+        answered += row.answered;
+        correct += row.correct;
+        total += row.total;
+    });
+    return { answered, correct, total };
+}
+
+function examScore(exam) {
+    const state = load(examKey(exam.id), null);
+    if (!state || !state.d) return null;
+    const answers = pad(state.a, exam.questions.length, '-');
+    let correct = 0;
+    exam.questions.forEach((q, i) => {
+        if (answers[i] === LETTERS[q.correct]) correct += 1;
+    });
+    return { correct, total: exam.questions.length, seconds: state.s || 0 };
+}
+
+/* ------------------------------------------------------------------- theme */
+
+function currentTheme() {
+    return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+}
+
+function setTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    save(THEME_KEY, theme);
+    const btn = document.getElementById('theme-btn');
+    if (btn) btn.innerHTML = icon(theme === 'dark' ? 'sun' : 'moon');
+}
+
+/* -------------------------------------------------------------------- icons */
+
+const ICONS = {
+    book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/>',
+    search: '<circle cx="11" cy="11" r="6"/><path d="m20 20-4.2-4.2"/>',
+    moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    chev: '<path d="m9 6 6 6-6 6"/>',
+    check: '<path d="m5 12 5 5 9-10"/>',
+    exam: '<path d="M7 3h10a2 2 0 0 1 2 2v16l-7-3-7 3V5a2 2 0 0 1 2-2z"/>',
+    resume: '<path d="M8 5v14l11-7z"/>',
+    close: '<path d="M6 6l12 12M18 6 6 18"/>',
+};
+
+function icon(name, cls = '') {
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="${cls}" aria-hidden="true">${ICONS[name] || ''}</svg>`;
 }
 
 /* --------------------------------------------------------------- rendering */
@@ -75,20 +149,19 @@ function questionHTML(q, no, total, chosen) {
         .map((option, index) => {
             let state = '';
             if (answered) {
-                if (index === q.correct) state = 'ok';
-                else if (LETTERS[index] === chosen) state = 'bad';
-                else state = 'mute';
+                if (index === q.correct) state = 'right';
+                else if (LETTERS[index] === chosen) state = 'wrong';
+                else state = 'fade';
             }
-            return `<button type="button" class="opt" data-state="${state}" data-pick="${index}" ${
-                answered ? 'disabled' : ''
-            }><span class="letter">${LETTERS[index]}</span><span class="opt-text">${esc(option)}</span></button>`;
+            return `<button type="button" class="opt ${state}" data-pick="${index}" ${answered ? 'disabled' : ''}>
+                <span class="letter">${LETTERS[index]}</span><span class="opt-text">${esc(option)}</span></button>`;
         })
         .join('');
     const tag = answered
-        ? `<span class="tag ${isRight ? 'tag-ok' : 'tag-bad'}">${isRight ? 'Correct' : 'Wrong'}</span>`
+        ? `<span class="tag ${isRight ? 'ok' : 'bad'}">${isRight ? 'Correct' : 'Wrong'}</span>`
         : '<span class="tag">Not answered</span>';
     const feedback = answered
-        ? `<div class="fb ${isRight ? 'fb-ok' : 'fb-bad'}">
+        ? `<div class="fb ${isRight ? 'ok' : 'bad'}">
              <p class="fb-title">${isRight ? 'Correct answer' : `Wrong - the answer is ${LETTERS[q.correct]}`}</p>
              <p class="fb-why">${esc(q.why)}</p>
              <p class="fb-ref">${esc(q.ref)}</p>
@@ -110,76 +183,225 @@ function scoreHTML(title, correct, wrong, unanswered, retryLabel) {
         <p class="score-big">${correct}<span class="score-of"> / ${total}</span></p>
         <p class="score-pct">${pct}% correct</p>
         <div class="stats">
-            <div class="stat"><span class="stat-n stat-ok">${correct}</span><span class="stat-l">Correct</span></div>
-            <div class="stat"><span class="stat-n stat-bad">${wrong}</span><span class="stat-l">Wrong</span></div>
+            <div class="stat ok"><span class="stat-n">${correct}</span><span class="stat-l">Correct</span></div>
+            <div class="stat bad"><span class="stat-n">${wrong}</span><span class="stat-l">Wrong</span></div>
             <div class="stat"><span class="stat-n">${unanswered}</span><span class="stat-l">Unanswered</span></div>
         </div>
-        ${wrong > 0 && retryLabel ? `<button type="button" class="btn btn-primary" data-act="retry">${esc(retryLabel)}</button>` : ''}
+        ${wrong > 0 && retryLabel ? `<button type="button" class="btn primary" data-act="retry">${esc(retryLabel)}</button>` : ''}
       </div>`;
 }
 
-function nav(active) {
+/* --------------------------------------------------------------- chrome */
+
+function topbar(active) {
     const items = [
-        ['#/', 'Home', 'home'],
-        ['#/lessons', 'Lectures', 'lessons'],
+        ['#/', 'Overview', 'home'],
+        ['#/lectures', 'Lectures', 'lectures'],
         ['#/exams', 'Exams', 'exams'],
     ];
-    return `<nav class="nav">${items
-        .map(([href, label, key]) => `<a href="${href}"${active === key ? ' class="active"' : ''}>${label}</a>`)
-        .join('')}</nav>`;
+    return `<header class="topbar">
+        <button type="button" class="iconbtn menu" data-act="drawer" aria-label="Open the lecture list">${icon('menu')}</button>
+        <a class="brand" href="#/">
+            <span class="brandmark">${icon('book', '')}</span>
+            <span class="brandname"><span class="brand-long">Ethics &amp; Business · </span>HUM x71</span>
+        </a>
+        <nav class="topnav">${items
+            .map(([href, label, key]) => `<a href="${href}" class="${active === key ? 'on' : ''}">${label}</a>`)
+            .join('')}</nav>
+        <div class="topsearch">
+            ${icon('search')}
+            <input id="search" type="search" placeholder="Search lectures and exams" aria-label="Search lectures and exams" autocomplete="off">
+        </div>
+        <button type="button" class="iconbtn" id="theme-btn" data-act="theme" aria-label="Switch between light and dark">${icon(currentTheme() === 'dark' ? 'sun' : 'moon')}</button>
+    </header>`;
+}
+
+function sidebarHTML(activeId) {
+    const all = overall();
+    const pct = all.total ? Math.round((all.answered / all.total) * 100) : 0;
+    const next = lessons.find((lesson) => answeredIn(lesson).answered < lessonCount(lesson)) || lessons[0];
+    const rows = lessons
+        .map((lesson, index) => {
+            const row = answeredIn(lesson);
+            const done = row.answered === row.total && row.total > 0;
+            return `<a class="side-item ${lesson.id === activeId ? 'on' : ''} ${done ? 'done' : ''}" href="#/lecture/${lesson.id}">
+                <span class="side-num">${done ? icon('check') : index + 1}</span>
+                <span class="side-title">${esc(lesson.title)}</span>
+                <span class="side-count">${row.answered}/${row.total}</span>
+            </a>`;
+        })
+        .join('');
+    return `<div class="card pad-sm">
+        <div class="side-head">
+            <span class="eyebrow" style="margin:0">Course progress</span>
+            <span class="side-count">${all.answered} of ${all.total}</span>
+        </div>
+        <div class="side-progress"><i style="width:${pct}%"></i></div>
+        <a class="btn primary small side-go" href="#/lecture/${next.id}">${icon('resume')} <span>${all.answered ? 'Resume' : 'Start'} · ${esc(next.no)}</span></a>
+        <div class="side-list" style="margin-top:14px">${rows}</div>
+        <hr class="hr">
+        <a class="side-item" href="#/exams"><span class="side-num">${icon('exam')}</span><span class="side-title">Exams</span><span class="side-count">${examsList.length}</span></a>
+    </div>`;
+}
+
+function quickCheckHTML() {
+    const bank = [];
+    lessons.forEach((lesson) => {
+        lesson.parts.forEach((part) => {
+            part.questions.forEach((q) => bank.push({ lesson, part, q }));
+        });
+    });
+    if (!bank.length) return '';
+    const state = load(QC_KEY, { i: 0, a: '-' });
+    const index = Math.min(Math.max(0, state.i | 0), bank.length - 1);
+    const item = bank[index];
+    const chosen = typeof state.a === 'string' ? state.a : '-';
+    const answered = chosen !== '-';
+    const isRight = answered && chosen === LETTERS[item.q.correct];
+    const options = item.q.options
+        .map((option, i) => {
+            let cls = '';
+            if (answered) {
+                if (i === item.q.correct) cls = 'right';
+                else if (LETTERS[i] === chosen) cls = 'wrong';
+                else cls = 'fade';
+            }
+            return `<button type="button" class="opt ${cls}" data-qc="${i}" ${answered ? 'disabled' : ''}>
+                <span class="letter">${LETTERS[i]}</span><span class="opt-text">${esc(option)}</span></button>`;
+        })
+        .join('');
+    const fb = answered
+        ? `<div class="qc-fb ${isRight ? 'ok' : 'bad'}">
+             <b>${isRight ? 'Correct' : `Wrong - the answer is ${LETTERS[item.q.correct]}`}</b>
+             <p class="fb-why" style="margin-top:5px">${esc(item.q.why)}</p>
+             <a class="qc-src" href="#/lecture/${item.lesson.id}">Open ${esc(item.lesson.no)} · ${esc(item.lesson.title)}</a>
+           </div>`
+        : '';
+    const dots = bank
+        .slice(0, 8)
+        .map((_, i) => `<i class="${i === index % 8 ? 'on' : ''}"></i>`)
+        .join('');
+    return `<div class="card qc">
+        <div class="qc-head">
+            <span class="eyebrow" style="margin:0">Quick check</span>
+            <span class="side-count">${index + 1} / ${bank.length}</span>
+        </div>
+        <p class="qc-note">Practice only, drawn from the lecture question sets. Never from the exams.</p>
+        <p class="qc-stem">${esc(item.q.stem)}</p>
+        <div class="opts">${options}</div>
+        ${fb}
+        <div class="bar">
+            ${answered ? `<button type="button" class="btn small" data-act="qc-next">Next question</button>` : ''}
+            <span class="bar-note">${esc(item.lesson.no)}</span>
+        </div>
+        <div class="qc-dots">${dots}</div>
+    </div>`;
+}
+
+function shell(active, mainHTML, activeId) {
+    return `${topbar(active)}
+    <div class="shell">
+        <aside class="sidebar">${sidebarHTML(activeId)}</aside>
+        <main id="main">${mainHTML}</main>
+        <aside class="qc-col">${quickCheckHTML()}</aside>
+    </div>
+    <div class="scrim" id="scrim" hidden></div>
+    <aside class="drawer" id="drawer" hidden>
+        <div class="drawer-head">
+            <span class="drawer-title">HUM x71</span>
+            <button type="button" class="iconbtn" data-act="drawer-close" aria-label="Close the lecture list">${icon('close')}</button>
+        </div>
+        ${sidebarHTML(activeId)}
+    </aside>`;
 }
 
 /* -------------------------------------------------------------------- home */
 
 function renderHome() {
-    app.onclick = null;
-    const questionTotal = lessons.reduce((n, lesson) => n + lessonCount(lesson), 0);
+    const all = overall();
+    const pct = all.total ? Math.round((all.answered / all.total) * 100) : 0;
     const examTotal = examsList.reduce((n, exam) => n + exam.questions.length, 0);
-    const lessonRows = lessons
-        .map(
-            (lesson) => `<a class="row" href="#/lesson/${lesson.id}">
-                <span class="row-main"><span class="row-title">${esc(lesson.title)}</span>
-                <span class="row-sub">${esc(lesson.no)} · ${lesson.parts.length} parts · ${lessonCount(lesson)} questions</span></span>
-                <span class="row-go">Open</span></a>`
-        )
+    const lectureRows = lessons
+        .map((lesson, index) => {
+            const row = answeredIn(lesson);
+            const done = row.answered === row.total && row.total > 0;
+            const p = row.total ? Math.round((row.answered / row.total) * 100) : 0;
+            return `<a class="lec-card" href="#/lecture/${lesson.id}">
+                <div class="lec-top">
+                    <div>
+                        <p class="eyebrow" style="margin:0 0 4px">${esc(lesson.no)}</p>
+                        <p class="lec-title">${esc(lesson.title)}</p>
+                        <p class="lec-meta">${lesson.parts.length} parts · ${row.total} questions${done ? ' · complete' : ''}</p>
+                    </div>
+                    <span class="medallion">${done ? icon('check') : index + 1}</span>
+                </div>
+                <div class="lec-bar"><i style="width:${p}%"></i></div>
+            </a>`;
+        })
         .join('');
-    const examRows = examsList
-        .map(
-            (exam) => `<a class="row" href="#/exam/${exam.id}">
-                <span class="row-main"><span class="row-title">${esc(exam.title)}</span>
-                <span class="row-sub">${esc(exam.scope)} · ${exam.questions.length} questions</span></span>
-                <span class="row-go">Start</span></a>`
-        )
-        .join('');
-    app.innerHTML = `${nav('home')}
-    <header class="head">
-        <h1>Engineering Law, Ethics and Business Foundations</h1>
-        <p class="fact">HUM x71 · final on Wednesday 30 December</p>
-        <p class="intro">Every lecture is a study page, every part is followed by questions marked on the spot with an explanation, and the exams end with a score. All of it is written from your own course files.</p>
-    </header>
-    <section>
-        <h2>The big picture</h2>
-        <dl class="facts">
-            <div><dt>Exam</dt><dd>Wednesday 30 December, 11:30 to 13:30</dd></div>
-            <div><dt>Question format</dt><dd>Multiple choice (MCQ)</dd></div>
-            <div><dt>Ready now</dt><dd>${lessons.length} lectures · ${examsList.length} exams</dd></div>
-            <div><dt>Lecture questions</dt><dd>${questionTotal} questions</dd></div>
-            <div><dt>Exam questions</dt><dd>${examTotal} questions</dd></div>
-        </dl>
-    </section>
-    <section><h2>Lectures</h2><div class="list">${lessonRows}</div>
-        <p class="p">The order follows the course: the introduction, the themes of ethics, the two parts on responsibilities, safety and risk, moral frameworks, regulating the profession, law and contracts, arbitration and liability, environmental ethics and law, the Egyptian statutes, then the five business lectures.</p>
-    </section>
-    <section><h2>Exams</h2><div class="list">${examRows}</div>
-        <p class="p">Every exam is long scenario questions with traps that feel like a real paper, and each question carries an explanation and its slide reference.</p>
-    </section>
-    <section><h2>Gaps in the source</h2>
-        <div class="warn">
-            <p>The Egyptian laws file is entirely scanned images in Arabic with no text layer, so the text coming out of it is thin. I read it by OCR and its pages cover arbitration, labour, the environment (Law 4 of 1994), intellectual property, the regulation of companies (Law 159 of 1981), contracting by public bodies, and trade unions. The lecture is written at the level of headings and concepts, without article numbers, because OCR distorts numbers.</p>
-            <p>There are no audio or video recordings of the lectures, so the pages are written from the slides. The revision files cover the second midterm only (lectures 6 to 9 and business 4 and 5), so lectures 1 to 5 and business 1 to 3 come from the slides alone.</p>
+    app.innerHTML = shell(
+        'home',
+        `<div class="card">
+            <p class="eyebrow">HUM x71 · final on Wednesday 30 December</p>
+            <h1 class="h1">Engineering Law, Ethics and Business Foundations</h1>
+            <p class="lead">Sixteen lectures as study pages, questions after every part marked on the spot with an explanation, and five exams that end with a score. Everything is written from your own course files.</p>
+            <hr class="hr">
+            <div class="stats">
+                <div class="stat"><span class="stat-n">${lessons.length}</span><span class="stat-l">Lectures</span></div>
+                <div class="stat"><span class="stat-n">${all.total}</span><span class="stat-l">Lecture questions</span></div>
+                <div class="stat"><span class="stat-n">${examTotal}</span><span class="stat-l">Exam questions</span></div>
+            </div>
+            <div class="side-head"><span class="eyebrow" style="margin:0">Your progress</span><span class="side-count">${all.answered} of ${all.total} · ${pct}%</span></div>
+            <div class="side-progress"><i style="width:${pct}%"></i></div>
+            <p class="muted" style="font-size:14px;margin:0">${all.answered ? `${all.correct} correct so far.` : 'Nothing answered yet. Start with Lecture 1 and the questions open as you go.'}</p>
         </div>
-    </section>
-    <p class="closing">Everything here is written from the course files in the Drive folder. Where a source was unreadable, the lecture says so on its own page.</p>`;
+        <h2 class="h2" style="margin:26px 0 12px">Lectures</h2>
+        ${lectureRows}
+        <h2 class="h2" style="margin:26px 0 12px">Exams</h2>
+        ${examsList
+            .map((exam) => {
+                const score = examScore(exam);
+                return `<a class="exam-card" href="#/exam/${exam.id}">
+                    <p class="lec-title">${esc(exam.title)}</p>
+                    <p class="lec-meta">${esc(exam.scope)}</p>
+                    <div class="exam-meta">
+                        <span class="chip">${exam.questions.length} questions</span>
+                        ${score ? `<span class="chip ok">Previous score ${score.correct}/${score.total}</span>` : '<span class="chip amber">Not taken yet</span>'}
+                    </div>
+                </a>`;
+            })
+            .join('')}
+        <div class="card" style="margin-top:20px">
+            <p class="eyebrow">Gaps in the source</p>
+            <p class="p">The Egyptian laws file is entirely scanned images in Arabic with no text layer, so the text coming out of it is thin. I read it by OCR and its pages cover arbitration, labour, the environment (Law 4 of 1994), intellectual property, the regulation of companies (Law 159 of 1981), contracting by public bodies, and trade unions. The lecture is written at the level of headings and concepts, without article numbers, because OCR distorts numbers.</p>
+            <p class="p">There are no audio or video recordings, so the pages are written from the slides. The revision files cover the second midterm only (lectures 6 to 9 and business 4 and 5), so lectures 1 to 5 and business 1 to 3 come from the slides alone.</p>
+        </div>`
+    );
+}
+
+function renderLecturesIndex() {
+    app.innerHTML = shell(
+        'lectures',
+        `<div class="card"><p class="eyebrow">Lectures</p><h1 class="h1">All sixteen, in course order</h1><p class="lead">Each lecture opens as a page with its parts as collapsible sections, and every part carries its own question set.</p></div>
+        ${lessons
+            .map((lesson, index) => {
+                const row = answeredIn(lesson);
+                const done = row.answered === row.total && row.total > 0;
+                const p = row.total ? Math.round((row.answered / row.total) * 100) : 0;
+                return `<a class="lec-card" href="#/lecture/${lesson.id}">
+                    <div class="lec-top">
+                        <div>
+                            <p class="eyebrow" style="margin:0 0 4px">${esc(lesson.no)}</p>
+                            <p class="lec-title">${esc(lesson.title)}</p>
+                            <p class="lec-meta">${lesson.parts.length} parts · ${row.total} questions · ${row.answered} answered${done ? ' · complete' : ''}</p>
+                        </div>
+                        <span class="medallion">${done ? icon('check') : index + 1}</span>
+                    </div>
+                    <div class="lec-bar"><i style="width:${p}%"></i></div>
+                </a>`;
+            })
+            .join('')}`
+    );
 }
 
 /* ------------------------------------------------------------------ lesson */
@@ -187,109 +409,95 @@ function renderHome() {
 const lessonCursor = {};
 
 function renderLesson(id) {
-    app.onclick = null;
     const lesson = lessons.find((item) => item.id === id);
     if (!lesson) return renderMissing();
     const stored = load(lessonKey(id), { p: {} });
     const total = lessonCount(lesson);
+    const row = answeredIn(lesson);
 
     const partsHTML = lesson.parts
         .map((part) => {
-            const answers = pad(stored.p[part.id], part.questions.length, '-');
+            const answers = pad((stored.p || {})[part.id], part.questions.length, '-');
             const cursor = Math.min(lessonCursor[part.id] || 0, part.questions.length - 1);
             const answered = part.questions.filter((q, i) => answers[i] !== '-').length;
             const correct = part.questions.filter((q, i) => answers[i] === LETTERS[q.correct]).length;
             const done = answered === part.questions.length;
-            return `<section class="part" data-part="${part.id}">
-                <h2>${esc(part.title)}</h2>
-                ${blocksHTML(part.blocks)}
-                ${questionHTML(part.questions[cursor], cursor + 1, part.questions.length, answers[cursor] || '-')}
-                <div class="bar">
-                    <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
-                    <button type="button" class="btn" data-act="next" ${
-                        cursor === part.questions.length - 1 ? 'disabled' : ''
-                    }>Next</button>
-                    <span class="bar-note">${answered} of ${part.questions.length} answered</span>
+            const open = done || cursor > 0 || answered > 0 || lesson.parts.indexOf(part) === 0;
+            return `<details class="part" data-part="${part.id}" ${open ? 'open' : ''}>
+                <summary>
+                    ${icon('chev', 'part-chev')}
+                    <span class="part-title">${esc(part.title)}</span>
+                    <span class="part-count">${answered}/${part.questions.length}</span>
+                </summary>
+                <div class="part-body">
+                    ${blocksHTML(part.blocks)}
+                    ${questionHTML(part.questions[cursor], cursor + 1, part.questions.length, answers[cursor] || '-')}
+                    <div class="bar">
+                        <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
+                        <button type="button" class="btn" data-act="next" ${cursor === part.questions.length - 1 ? 'disabled' : ''}>Next</button>
+                        <span class="bar-note">${answered} of ${part.questions.length} answered</span>
+                    </div>
+                    ${done ? scoreHTML('Score for this part', correct, answered - correct, 0, 'Retry the wrong questions') : ''}
                 </div>
-                ${done ? scoreHTML('Score for this part', correct, answered - correct, 0, 'Retry the wrong questions') : ''}
-            </section>`;
+            </details>`;
         })
         .join('');
 
-    const all = lesson.parts.flatMap((part) => {
-        const answers = pad(stored.p[part.id], part.questions.length, '-');
-        return part.questions.map((q, i) => ({ q, a: answers[i] || '-' }));
-    });
-    const answered = all.filter((item) => item.a !== '-').length;
-    const correct = all.filter((item) => item.a === LETTERS[item.q.correct]).length;
-
-    app.innerHTML = `${nav('lessons')}
-    <header class="head">
-        <h1>${esc(lesson.title)}</h1>
-        <p class="fact">${esc(lesson.no)} · ${total} questions</p>
-        <p class="intro">${esc(lesson.summary)}</p>
-    </header>
-    <p class="src">Source: ${esc(lesson.source)}</p>
-    ${lesson.gap ? `<div class="warn"><p class="warn-title">Missing from the source</p><p>${esc(lesson.gap)}</p></div>` : ''}
-    ${partsHTML}
-    <section class="part">
-        <h2>Lecture score</h2>
-        ${
-            answered === total && total > 0
-                ? scoreHTML(`All ${lesson.no} questions answered`, correct, answered - correct, total - answered, '')
-                : `<p class="p">You have answered ${answered} of ${total} questions in this lecture. Each answer locks as you pick it, and your progress is kept if you close the page and come back.</p>
-                   <a class="btn" href="#/lessons">Back to the lecture list</a>`
-        }
-    </section>
-    <p class="closing">Your progress is saved on this device.</p>`;
-
-    app.querySelectorAll('.part').forEach((section) => {
-        const part = lesson.parts.find((item) => item.id === section.dataset.part);
-        if (!part) return;
-        section.addEventListener('click', (event) => {
-            const target = event.target.closest('button');
-            if (!target || target.disabled) return;
-            const current = load(lessonKey(id), { p: {} });
-            const answers = pad(current.p[part.id], part.questions.length, '-').split('');
-            const cursor = Math.min(lessonCursor[part.id] || 0, part.questions.length - 1);
-
-            if (target.dataset.pick !== undefined) {
-                if (answers[cursor] !== '-') return;
-                answers[cursor] = LETTERS[Number(target.dataset.pick)];
-                save(lessonKey(id), { ...current, p: { ...current.p, [part.id]: answers.join('') } });
-                renderLesson(id);
-                return;
-            }
-            if (target.dataset.act === 'next') {
-                lessonCursor[part.id] = Math.min(part.questions.length - 1, cursor + 1);
-                renderLesson(id);
-                return;
-            }
-            if (target.dataset.act === 'prev') {
-                lessonCursor[part.id] = Math.max(0, cursor - 1);
-                renderLesson(id);
-                return;
-            }
-            if (target.dataset.act === 'retry') {
-                const kept = answers.map((a, i) => (a !== '-' && a === LETTERS[part.questions[i].correct] ? a : '-'));
-                save(lessonKey(id), { ...current, p: { ...current.p, [part.id]: kept.join('') } });
-                const first = kept.findIndex((a) => a === '-');
-                lessonCursor[part.id] = first < 0 ? 0 : first;
-                renderLesson(id);
-            }
-        });
-    });
+    const p = total ? Math.round((row.answered / total) * 100) : 0;
+    app.innerHTML = shell(
+        'lectures',
+        `<div class="card">
+            <p class="eyebrow">${esc(lesson.no)}</p>
+            <h1 class="h1">${esc(lesson.title)}</h1>
+            <p class="lead">${esc(lesson.summary)}</p>
+            <hr class="hr">
+            <p class="muted" style="font-size:13px;margin:0 0 10px">Source: ${esc(lesson.source)}</p>
+            <div class="side-head"><span class="side-count">${row.answered} of ${total} questions</span><span class="side-count">${p}%</span></div>
+            <div class="side-progress"><i style="width:${p}%"></i></div>
+        </div>
+        ${lesson.gap ? `<div class="gap-note"><b>Missing from the source</b>${esc(lesson.gap)}</div>` : ''}
+        ${partsHTML}
+        <div class="card">
+            <p class="eyebrow">Lecture score</p>
+            ${row.answered === total && total > 0
+                ? scoreHTML(`All ${esc(lesson.no)} questions answered`, row.correct, row.answered - row.correct, 0, '')
+                : `<p class="p">You have answered ${row.answered} of ${total} questions in this lecture. Each answer locks as you pick it, and your progress is kept if you close the page and come back.</p>
+                   <a class="btn" href="#/lectures">Back to the lecture list</a>`}
+        </div>`,
+        id
+    );
 }
 
 /* -------------------------------------------------------------------- exam */
 
 let examTimer = null;
+let examStart = Date.now();
+let examIndex = 0;
+let showGrid = true;
 
 function examElapsed(state) {
     return state.d ? state.s : state.s + (Date.now() - examStart) / 1000;
 }
 
-let examStart = Date.now();
+function renderExamsIndex() {
+    app.innerHTML = shell(
+        'exams',
+        `<div class="card"><p class="eyebrow">Exams</p><h1 class="h1">Five papers, marked at the end</h1><p class="lead">Each exam has its own store, separate from the lecture sets. Long scenario questions, a question grid, flags, and a score screen once you finish.</p></div>
+        ${examsList
+            .map((exam) => {
+                const score = examScore(exam);
+                return `<a class="exam-card" href="#/exam/${exam.id}">
+                    <p class="lec-title">${esc(exam.title)}</p>
+                    <p class="lec-meta">${esc(exam.scope)}</p>
+                    <div class="exam-meta">
+                        <span class="chip">${exam.questions.length} questions</span>
+                        ${score ? `<span class="chip ok">Previous score ${score.correct}/${score.total} · ${clock(score.seconds)}</span>` : '<span class="chip amber">Not taken yet</span>'}
+                    </div>
+                </a>`;
+            })
+            .join('')}`
+    );
+}
 
 function renderExam(id) {
     const exam = examsList.find((item) => item.id === id);
@@ -312,8 +520,8 @@ function renderExam(id) {
                     a === '-'
                         ? '<span class="tag">Unanswered</span>'
                         : right
-                        ? '<span class="tag tag-ok">Correct</span>'
-                        : `<span class="tag tag-bad">Wrong - you chose ${a}</span>`;
+                        ? '<span class="tag ok">Correct</span>'
+                        : `<span class="tag bad">Wrong - you chose ${a}</span>`;
                 return `<div class="rev"><div class="q-top"><span class="q-no">Question ${i + 1}</span>${tag}</div>
                     <p class="rev-stem">${esc(q.stem)}</p>
                     <p class="rev-right">Answer ${keys[i]}: ${esc(q.options[q.correct])}</p>
@@ -321,34 +529,22 @@ function renderExam(id) {
                     <p class="fb-ref">${esc(q.ref)}</p></div>`;
             })
             .join('');
-        app.innerHTML = `${nav('exams')}
-        <header class="head"><h1>${esc(exam.title)}</h1><p class="fact">${total} questions · ${clock(state.s)}</p><p class="intro">${esc(exam.scope)}</p></header>
-        <section><h2>Score</h2>
-        ${scoreHTML('Exam score', correct, answered - correct, total - answered, 'Retry only the wrong questions')}
-        ${total - answered > 0 ? `<p class="p">${total - answered} questions are still unanswered. You can go back into the exam and finish them.</p>` : ''}
-        <div class="bar"><button type="button" class="btn" data-act="resume">Back to the exam to finish</button></div>
-        </section>
-        <section><h2>Review every question</h2><div class="review">${review}</div></section>`;
-        app.querySelectorAll('[data-act="resume"]').forEach((button) =>
-            button.addEventListener('click', () => {
-                const next = { ...state, d: 0 };
-                save(examKey(id), next);
-                examStart = Date.now();
-                renderExam(id);
-            })
+        app.innerHTML = shell(
+            'exams',
+            `<div class="card">
+                <p class="eyebrow">${esc(exam.scope)}</p>
+                <h1 class="h1">${esc(exam.title)}</h1>
+                <p class="lead">${total} questions · ${clock(state.s)}</p>
+            </div>
+            <div class="card">
+                ${scoreHTML('Exam score', correct, answered - correct, total - answered, 'Retry only the wrong questions')}
+                ${total - answered > 0 ? `<p class="p" style="margin-top:14px">${total - answered} questions are still unanswered. You can go back into the exam and finish them.</p>` : ''}
+                <div class="bar"><button type="button" class="btn" data-act="resume">Back to the exam to finish</button></div>
+            </div>
+            <h2 class="h2" style="margin:22px 0 12px">Review every question</h2>
+            <div class="review">${review}</div>`
         );
-        app.querySelectorAll('[data-act="retry"]').forEach((button) =>
-            button.addEventListener('click', () => {
-                const kept = answers
-                    .split('')
-                    .map((a, i) => (a !== '-' && a === keys[i] ? a : '-'))
-                    .join('');
-                save(examKey(id), { a: kept, f: flags, s: 0, d: 0 });
-                examStart = Date.now();
-                examIndex = kept.split('').findIndex((a) => a === '-');
-                renderExam(id);
-            })
-        );
+        bindExam(id, total, exam, true);
         return;
     }
 
@@ -357,168 +553,304 @@ function renderExam(id) {
     const grid = exam.questions
         .map((q, i) => {
             const a = answers[i] || '-';
-            const stateName = a === '-' ? 'none' : a === keys[i] ? 'ok' : 'bad';
-            return `<button type="button" class="cell" data-state="${stateName}" data-flag="${
-                flags[i] === '1' ? '1' : '0'
-            }" data-current="${i === cursor ? '1' : '0'}" data-jump="${i}">${i + 1}</button>`;
+            const stateName = a === '-' ? '' : a === keys[i] ? 'ok' : 'bad';
+            const flagged = flags[i] === '1';
+            return `<button type="button" class="gn ${stateName} ${flagged ? 'flag' : ''} ${i === cursor ? 'cur' : ''}" data-jump="${i}">${i + 1}</button>`;
         })
         .join('');
-
-    app.innerHTML = `${nav('exams')}
-    <header class="head"><h1>${esc(exam.title)}</h1><p class="fact">${total} questions</p><p class="intro">${esc(exam.scope)}</p></header>
-    <div class="exam-top">
-        <span class="clock" id="clock">${clock(examElapsed(state))}</span>
-        <span class="exam-count">Answered ${answered} of ${total}</span>
-        <button type="button" class="btn btn-small" data-act="grid">${showGrid ? 'Hide grid' : 'Question grid'}</button>
-    </div>
-    ${
-        showGrid
-            ? `<div class="grid-wrap"><div class="grid-head"><span>Question grid</span><span>${answered} of ${total}</span></div>
-               <div class="grid">${grid}</div>
-               <p class="legend"><span><i class="dot dot-ok"></i> Correct</span><span><i class="dot dot-bad"></i> Wrong</span><span><i class="dot dot-flag"></i> Flagged</span><span><i class="dot"></i> Left</span></p></div>`
-            : ''
-    }
-    <div id="q-slot">${questionHTML(exam.questions[cursor], cursor + 1, total, answers[cursor] || '-')}</div>
-    <div class="bar">
-        <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
-        <button type="button" class="btn" data-act="next" ${cursor === total - 1 ? 'disabled' : ''}>Next</button>
-        <button type="button" class="btn" data-act="skip">Skip</button>
-        <button type="button" class="btn" data-flag="${flags[cursor] === '1' ? '1' : '0'}" data-act="flag">${
-        flags[cursor] === '1' ? 'Clear flag' : 'Flag for review'
-    }</button>
-        <button type="button" class="btn btn-primary" data-act="finish">Finish exam</button>
-    </div>
-    <p class="foot">An answer locks as soon as you pick it, and right and wrong show immediately with an explanation. The clock counts up with no limit and closes nothing. Your progress saves itself.</p>`;
-
+    app.innerHTML = shell(
+        'exams',
+        `<div class="card">
+            <p class="eyebrow">${esc(exam.scope)}</p>
+            <h1 class="h1">${esc(exam.title)}</h1>
+            <p class="lead">${total} questions</p>
+        </div>
+        <div class="exam-top">
+            <span class="clock" id="clock">${clock(examElapsed(state))}</span>
+            <span class="exam-count">Answered ${answered} of ${total}</span>
+            <button type="button" class="btn small" data-act="grid">${showGrid ? 'Hide grid' : 'Question grid'}</button>
+        </div>
+        ${showGrid
+            ? `<div class="grid-wrap">
+                 <div class="grid-head"><span>Question grid</span><span>${answered} of ${total}</span></div>
+                 <div class="grid">${grid}</div>
+                 <p class="legend"><span><i class="dot ok"></i> Correct</span><span><i class="dot bad"></i> Wrong</span><span><i class="dot flag"></i> Flagged</span><span><i class="dot"></i> Left</span></p>
+               </div>`
+            : ''}
+        <div id="q-slot">${questionHTML(exam.questions[cursor], cursor + 1, total, answers[cursor] || '-')}</div>
+        <div class="bar">
+            <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
+            <button type="button" class="btn" data-act="next" ${cursor === total - 1 ? 'disabled' : ''}>Next</button>
+            <button type="button" class="btn" data-act="skip">Skip</button>
+            <button type="button" class="btn ${flags[cursor] === '1' ? 'on' : ''}" data-act="flag">${flags[cursor] === '1' ? 'Clear flag' : 'Flag for review'}</button>
+            <button type="button" class="btn primary" data-act="finish">Finish exam</button>
+        </div>
+        <p class="muted" style="font-size:13px;margin-top:14px">An answer locks as soon as you pick it, and right and wrong show immediately with an explanation. The clock counts up with no limit and closes nothing. Your progress saves itself.</p>`
+    );
+    bindExam(id, total, exam, false);
     if (examTimer) clearInterval(examTimer);
     examTimer = setInterval(() => {
         const node = document.getElementById('clock');
         if (node) node.textContent = clock(examElapsed(state));
     }, 1000);
+}
 
-    app.onclick = (event) => {
+function bindExam(id, total, exam, done) {
+    const main = document.getElementById('main');
+    if (!main) return;
+    main.onclick = (event) => {
         const target = event.target.closest('button');
         if (!target || target.disabled) return;
-        const fresh = load(examKey(id), state);
-        const currentAnswers = pad(fresh.a, total, '-');
-        const currentFlags = pad(fresh.f, total, '0');
-        const elapsed = examElapsed(fresh);
+        const state = load(examKey(id), { a: '-'.repeat(total), f: '0'.repeat(total), s: 0, d: 0 });
+        const answers = pad(state.a, total, '-');
+        const flags = pad(state.f, total, '0');
+        const elapsed = examElapsed(state);
+        const keys = exam.questions.map((q) => LETTERS[q.correct]);
+        const cursor = Math.min(examIndex, total - 1);
 
         if (target.dataset.jump !== undefined) {
             examIndex = Number(target.dataset.jump);
-            renderExam(id);
-            return;
+            return renderExam(id);
         }
+        if (target.dataset.act === 'resume') {
+            save(examKey(id), { ...state, d: 0 });
+            examStart = Date.now();
+            return renderExam(id);
+        }
+        if (target.dataset.act === 'retry') {
+            const kept = answers
+                .split('')
+                .map((a, i) => (a !== '-' && a === keys[i] ? a : '-'))
+                .join('');
+            save(examKey(id), { a: kept, f: flags, s: 0, d: 0 });
+            examStart = Date.now();
+            examIndex = kept.split('').findIndex((a) => a === '-');
+            return renderExam(id);
+        }
+        if (done) return;
         if (target.dataset.pick !== undefined) {
-            if (currentAnswers[cursor] !== '-') return;
-            const next = currentAnswers.split('');
+            if (answers[cursor] !== '-') return;
+            const next = answers.split('');
             next[cursor] = LETTERS[Number(target.dataset.pick)];
-            save(examKey(id), { a: next.join(''), f: currentFlags, s: elapsed, d: 0 });
-            renderExam(id);
-            return;
+            save(examKey(id), { a: next.join(''), f: flags, s: elapsed, d: 0 });
+            return renderExam(id);
         }
         if (target.dataset.act === 'next') {
             examIndex = Math.min(total - 1, cursor + 1);
-            renderExam(id);
-            return;
+            return renderExam(id);
         }
         if (target.dataset.act === 'prev') {
             examIndex = Math.max(0, cursor - 1);
-            renderExam(id);
-            return;
+            return renderExam(id);
         }
         if (target.dataset.act === 'skip') {
             for (let step = 1; step <= total; step += 1) {
                 const next = (cursor + step) % total;
-                if (currentAnswers[next] === '-') {
+                if (answers[next] === '-') {
                     examIndex = next;
-                    renderExam(id);
-                    return;
+                    return renderExam(id);
                 }
             }
             examIndex = (cursor + 1) % total;
-            renderExam(id);
-            return;
+            return renderExam(id);
         }
         if (target.dataset.act === 'flag') {
-            const next = currentFlags.split('');
+            const next = flags.split('');
             next[cursor] = next[cursor] === '1' ? '0' : '1';
-            save(examKey(id), { a: currentAnswers, f: next.join(''), s: elapsed, d: 0 });
-            renderExam(id);
-            return;
+            save(examKey(id), { a: answers, f: next.join(''), s: elapsed, d: 0 });
+            return renderExam(id);
         }
         if (target.dataset.act === 'grid') {
             showGrid = !showGrid;
-            renderExam(id);
-            return;
+            return renderExam(id);
         }
         if (target.dataset.act === 'finish') {
-            save(examKey(id), { a: currentAnswers, f: currentFlags, s: elapsed, d: 1 });
+            save(examKey(id), { a: answers, f: flags, s: elapsed, d: 1 });
             if (examTimer) clearInterval(examTimer);
-            renderExam(id);
+            return renderExam(id);
         }
     };
 }
 
-let examIndex = 0;
-let showGrid = true;
+/* ------------------------------------------------------------ lesson clicks */
+
+function bindLesson(id) {
+    const main = document.getElementById('main');
+    const lesson = lessons.find((item) => item.id === id);
+    if (!main || !lesson) return;
+    main.onclick = (event) => {
+        const target = event.target.closest('button');
+        if (!target || target.disabled) return;
+        const section = target.closest('.part');
+        if (!section) return;
+        const part = lesson.parts.find((item) => item.id === section.dataset.part);
+        if (!part) return;
+        const current = load(lessonKey(id), { p: {} });
+        const answers = pad((current.p || {})[part.id], part.questions.length, '-').split('');
+        const cursor = Math.min(lessonCursor[part.id] || 0, part.questions.length - 1);
+
+        if (target.dataset.pick !== undefined) {
+            if (answers[cursor] !== '-') return;
+            answers[cursor] = LETTERS[Number(target.dataset.pick)];
+            save(lessonKey(id), { ...current, p: { ...(current.p || {}), [part.id]: answers.join('') } });
+            return renderLesson(id);
+        }
+        if (target.dataset.act === 'next') {
+            lessonCursor[part.id] = Math.min(part.questions.length - 1, cursor + 1);
+            return renderLesson(id);
+        }
+        if (target.dataset.act === 'prev') {
+            lessonCursor[part.id] = Math.max(0, cursor - 1);
+            return renderLesson(id);
+        }
+        if (target.dataset.act === 'retry') {
+            const kept = answers.map((a, i) => (a !== '-' && a === LETTERS[part.questions[i].correct] ? a : '-'));
+            save(lessonKey(id), { ...current, p: { ...(current.p || {}), [part.id]: kept.join('') } });
+            const first = kept.findIndex((a) => a === '-');
+            lessonCursor[part.id] = first < 0 ? 0 : first;
+            return renderLesson(id);
+        }
+    };
+}
+
+/* ------------------------------------------------------------------ search */
+
+function renderSearch(query) {
+    const q = query.trim().toLowerCase();
+    if (!q) return route();
+    const hits = lessons.filter((lesson) => `${lesson.title} ${lesson.no} ${lesson.summary}`.toLowerCase().includes(q));
+    const exams = examsList.filter((exam) => `${exam.title} ${exam.scope}`.toLowerCase().includes(q));
+    app.innerHTML = shell(
+        'home',
+        `<div class="card"><p class="eyebrow">Search</p><h1 class="h1">Results for “${esc(query)}”</h1><p class="lead">${hits.length} lectures and ${exams.length} exams match.</p></div>
+        ${hits
+            .map(
+                (lesson) => `<a class="lec-card" href="#/lecture/${lesson.id}">
+                    <p class="lec-title">${esc(lesson.title)}</p>
+                    <p class="lec-meta">${esc(lesson.no)} · ${lessonCount(lesson)} questions</p>
+                </a>`
+            )
+            .join('')}
+        ${exams
+            .map(
+                (exam) => `<a class="exam-card" href="#/exam/${exam.id}">
+                    <p class="lec-title">${esc(exam.title)}</p>
+                    <p class="lec-meta">${esc(exam.scope)}</p>
+                </a>`
+            )
+            .join('')}`
+    );
+    const input = document.getElementById('search');
+    if (input) {
+        input.value = query;
+        input.focus();
+    }
+}
 
 /* ------------------------------------------------------------------ router */
 
 function renderMissing() {
-    app.onclick = null;
-    app.innerHTML = `${nav('home')}<header class="head"><h1>Page not found</h1>
-    <p class="intro">That link does not match any lecture or exam.</p></header>
-    <a class="btn" href="#/">Back to the home page</a>`;
+    app.innerHTML = shell(
+        'home',
+        `<div class="card"><p class="eyebrow">Not found</p><h1 class="h1">That page does not exist</h1><p class="lead">The link does not match any lecture or exam.</p><a class="btn" href="#/">Back to the overview</a></div>`
+    );
 }
 
-function renderLessonsIndex() {
-    app.onclick = null;
-    app.innerHTML = `${nav('lessons')}
-    <header class="head"><h1>Lectures</h1><p class="fact">${lessons.length} lectures</p></header>
-    <div class="list">${lessons
-        .map(
-            (lesson) => `<a class="row" href="#/lesson/${lesson.id}"><span class="row-main">
-            <span class="row-title">${esc(lesson.title)}</span>
-            <span class="row-sub">${esc(lesson.no)} · ${lessonCount(lesson)} questions</span></span>
-            <span class="row-go">Open</span></a>`
-        )
-        .join('')}</div>`;
+function bindChrome() {
+    document.querySelectorAll('[data-act="theme"]').forEach((btn) => {
+        btn.onclick = () => setTheme(currentTheme() === 'dark' ? 'light' : 'dark');
+    });
+    const input = document.getElementById('search');
+    if (input) {
+        input.oninput = () => {
+            if (input.value.trim()) renderSearch(input.value);
+            else route();
+        };
+    }
+    const drawer = document.getElementById('drawer');
+    const scrim = document.getElementById('scrim');
+    const openDrawer = () => {
+        if (!drawer || !scrim) return;
+        drawer.hidden = false;
+        scrim.hidden = false;
+        requestAnimationFrame(() => {
+            drawer.classList.add('show');
+            scrim.classList.add('show');
+        });
+    };
+    const closeDrawer = () => {
+        if (!drawer || !scrim) return;
+        drawer.classList.remove('show');
+        scrim.classList.remove('show');
+        setTimeout(() => {
+            drawer.hidden = true;
+            scrim.hidden = true;
+        }, 200);
+    };
+    const closeBtn = document.querySelector('[data-act="drawer-close"]');
+    if (closeBtn) closeBtn.onclick = closeDrawer;
+    const menu = document.querySelector('[data-act="drawer"]');
+    if (menu) menu.onclick = openDrawer;
+    if (scrim) scrim.onclick = closeDrawer;
+    document.querySelectorAll('.drawer a').forEach((a) => a.addEventListener('click', closeDrawer));
 }
 
-function renderExamsIndex() {
-    app.onclick = null;
-    app.innerHTML = `${nav('exams')}
-    <header class="head"><h1>Exams</h1><p class="fact">${examsList.length} exams</p></header>
-    <div class="list">${examsList
-        .map(
-            (exam) => `<a class="row" href="#/exam/${exam.id}"><span class="row-main">
-            <span class="row-title">${esc(exam.title)}</span>
-            <span class="row-sub">${esc(exam.scope)} · ${exam.questions.length} questions</span></span>
-            <span class="row-go">Start</span></a>`
-        )
-        .join('')}</div>`;
+function bindQuickCheck() {
+    const panel = document.querySelector('.qc-col');
+    if (!panel) return;
+    panel.onclick = (event) => {
+        const target = event.target.closest('button');
+        if (!target) return;
+        const bank = [];
+        lessons.forEach((lesson) => {
+            lesson.parts.forEach((part) => {
+                part.questions.forEach((q) => bank.push({ lesson, part, q }));
+            });
+        });
+        const state = load(QC_KEY, { i: 0, a: '-' });
+        const index = Math.min(Math.max(0, state.i | 0), bank.length - 1);
+        if (target.dataset.qc !== undefined) {
+            if (state.a && state.a !== '-') return;
+            save(QC_KEY, { i: index, a: LETTERS[Number(target.dataset.qc)] });
+            return route();
+        }
+        if (target.dataset.act === 'qc-next') {
+            save(QC_KEY, { i: (index + 1) % bank.length, a: '-' });
+            return route();
+        }
+    };
 }
 
 function route() {
     if (examTimer) clearInterval(examTimer);
     const hash = location.hash.replace(/^#/, '') || '/';
     const parts = hash.split('/').filter(Boolean);
+    const active = document.activeElement;
+    const keepSearch = active && active.id === 'search';
     window.scrollTo(0, 0);
-    if (parts.length === 0) return renderHome();
-    if (parts[0] === 'lessons') return renderLessonsIndex();
-    if (parts[0] === 'exams') return renderExamsIndex();
-    if (parts[0] === 'lesson' && parts[1]) {
-        examIndex = 0;
-        return renderLesson(parts[1]);
-    }
-    if (parts[0] === 'exam' && parts[1]) {
-        examIndex = 0;
+    if (parts.length === 0) renderHome();
+    else if (parts[0] === 'lectures') renderLecturesIndex();
+    else if (parts[0] === 'exams') renderExamsIndex();
+    else if (parts[0] === 'lecture' && parts[1]) {
+        renderLesson(parts[1]);
+        bindLesson(parts[1]);
+    } else if (parts[0] === 'exam' && parts[1]) {
+        examIndex = examIndex || 0;
         examStart = Date.now();
-        return renderExam(parts[1]);
+        renderExam(parts[1]);
+    } else renderMissing();
+    bindChrome();
+    bindQuickCheck();
+    if (keepSearch) {
+        const input = document.getElementById('search');
+        if (input) input.focus();
     }
-    return renderMissing();
 }
 
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => {
+    examIndex = 0;
+    showGrid = true;
+    route();
+});
+setTheme(currentTheme());
 route();
