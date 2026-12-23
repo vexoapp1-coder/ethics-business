@@ -2,373 +2,373 @@
 export const L2 = [
  {
   "id": "lec5",
-  "no": "محاضرة 5",
-  "title": "النظريات الأخلاقية",
-  "track": "أخلاقيات",
-  "source": "5-Moral frameworks.pdf — 26 صفحة",
-  "summary": "المحاضرة بتعرض النظريات الخمسة اللي بتساعد في تحديد الصح أخلاقيًا: النفعية، وحقوق الإنسان، والواجبات، والفضائل، وتحقيق الذات. وبتفاضل بينها، وبتشرح الفرق بين تحليل التكلفة-المنفعة وتحليل المخاطر-المنافع، والدوافع، والالتزام الديني.",
+  "no": "Lecture 5",
+  "title": "Moral frameworks",
+  "track": "ethics",
+  "source": "5-Moral frameworks.pdf — 26 slides",
+  "summary": "The lecture sets out the five theories that help decide what is morally right: utilitarianism, rights ethics, duty ethics, virtue ethics and self-realization ethics. It compares them, and explains the difference between cost-benefit and risk-benefit analysis, motives, and religious commitment.",
   "parts": [
    {
     "id": "p1",
-    "title": "ليه محتاجين نظريات أخلاقية؟",
+    "title": "Why we need moral theories",
     "blocks": [
      {
       "k": "p",
-      "text": "هتفضل تظهر مشاكل أخلاقية جديدة، فمحتاجين إرشادات واستراتيجيات حل مشاكل، يعني نظريات أخلاقية. والنظريات دي محاولات لتقديم وضوح واتساق، وفهم منظم وشامل، وإرشاد عملي مفيد في الأمور الأخلاقية."
+      "text": "New moral problems keep appearing, so we need guidance and strategies for solving them, which means moral theories. These theories are attempts to provide clarity and consistency, organised and comprehensive understanding, and practical guidance that is useful in moral matters."
      },
      {
       "k": "p",
-      "text": "وفي معضلة قديمة: إيه المعايير؟ وهل محتاجينها؟ وهل مرتبطة بالثقافة والدين وعوامل تانية؟ أمثلة المحاضرة: عقوبة الإعدام، وإنهاء حياة مريض، واستخدام المواد الخام ومصادر الطاقة لمصلحة الجيل الحالي بس."
+      "text": "There is also an old dilemma: what are the standards, are they needed, and are they tied to culture, religion and other factors? The lecture's examples: capital punishment, ending a patient's life, and using raw materials and energy sources for the present generation alone."
      }
     ],
     "questions": [
      {
       "id": "l5q1",
-      "stem": "مهندس بيقول: «الأخلاق مسألة رأي شخصي، ومفيش معايير، فكل واحد يعمل اللي يشوفه». إيه الرد اللي المحاضرة بتقدمه؟",
+      "stem": "An engineer says: \"Ethics is personal opinion and there are no standards, so everyone does what he thinks best.\" What answer does the lecture give?",
       "options": [
-       "الأخلاق مسألة دين بس",
-       "المعايير موجودة في القانون بس",
-       "النظريات الأخلاقية محاولات لتقديم وضوح واتساق وفهم منظم وإرشاد عملي في الأمور الأخلاقية",
-       "كلامه صح، مفيش معايير"
+       "Ethics is a matter of religion alone",
+       "Standards exist only in law",
+       "Moral theories are attempts to provide clarity, consistency, organised understanding and practical guidance in moral matters",
+       "He is right, there are no standards"
       ],
       "correct": 2,
-      "why": "المحاضرة بتعرّف النظريات الأخلاقية كأدوات لتقديم الوضوح والاتساق والفهم المنظم والشامل والإرشاد العملي، وده جواب على ادعاء «مفيش معايير خالص».",
-      "ref": "محاضرة 5 — شريحة 3"
+      "why": "The lecture defines moral theories as tools for clarity, consistency, organised and comprehensive understanding, and practical guidance, which answers the claim that there are no standards at all.",
+      "ref": "Lecture 5 — slide 3"
      },
      {
       "id": "l5q2",
-      "stem": "سؤال «إيه المعايير؟ وهل مرتبطة بالثقافة والدين؟» بيظهر في المحاضرة على أنه إيه؟",
+      "stem": "The question \"what are the standards, and are they tied to culture and religion?\" appears in the lecture as what?",
       "options": [
-       "سؤال بيخص القانون فقط",
-       "سؤال محسوم لصالح الثقافة",
-       "سؤال ممنوع في الامتحان",
-       "معضلة قديمة (eternal dilemma) بتتفرع لأسئلة عن المعايير وعلاقتها بالثقافة والدين"
+       "A question that concerns law only",
+       "A settled question in favour of culture",
+       "A question that cannot be examined",
+       "An eternal dilemma that branches into questions about the standards and their relation to culture and religion"
       ],
       "correct": 3,
-      "why": "المحاضرة بتسميه «Eternal dilemma» وبتفرعه لسؤالين: إيه المعايير وهل محتاجينها، وهل مرتبطة بالثقافة والدين وعوامل تانية، وبتضرب أمثلة (الإعدام، إنهاء حياة مريض، استهلاك الموارد للجيل الحالي).",
-      "ref": "محاضرة 5 — شريحة 4"
+      "why": "The lecture calls it an eternal dilemma and branches it into two questions, what the standards are and whether we need them, and whether they are tied to culture, religion and other factors, with examples such as capital punishment, ending a patient's life and using resources for the present generation.",
+      "ref": "Lecture 5 — slide 4"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "النظريات الخمسة في سطر",
+    "title": "The five theories in one line each",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "1) النفعية (Utilitarianism): المفروض نعظّم الخير الإجمالي، مع الأخذ في الاعتبار كل المتأثرين بأفعالنا.",
-       "2) أخلاق الحقوق (Rights ethics): المفروض نحترم حقوق الإنسان.",
-       "3) أخلاق الواجب (Duty ethics): المفروض نحترم استقلالية الأفراد.",
-       "4) أخلاق الفضائل (Virtue ethics): حسن الخلق هو محور الأخلاق.",
-       "5) أخلاق تحقيق الذات (Self-realization ethics): بتؤكد على المعنى الأخلاقي لتحقيق الذات."
+       "1) Utilitarianism: we should maximise the overall good, taking account of everyone affected by our actions.",
+       "2) Rights ethics: we should respect human rights.",
+       "3) Duty ethics: we should respect the autonomy of individuals.",
+       "4) Virtue ethics: good character is the centre of ethics.",
+       "5) Self-realization ethics: it stresses the moral meaning of self-realization."
       ]
      },
      {
       "k": "key",
-      "text": "الحقوق والواجبات صور متطابقة لبعضها (mirror images): لأن لك حق الحياة، فعليّ واجب ألا أقتلك. ولو عليّ واجب ألا أخدعك، فلك حق ألا تُخدع."
+      "text": "Rights and duties are mirror images of each other: because you have a right to life, I have a duty not to kill you. And if I have a duty not to deceive you, you have a right not to be deceived."
      }
     ],
     "questions": [
      {
       "id": "l5q3",
-      "stem": "في سؤال «طابق بين النظرية ومبدأها»، أي زوج ده صح؟",
+      "stem": "In a matching question, which pair is correct?",
       "options": [
-       "النفعية: احترام حقوق الإنسان — الحقوق: تعظيم الخير الإجمالي",
-       "الواجب: تعظيم الخير — الفضائل: احترام الحقوق",
-       "الفضائل: تحقيق الذات — تحقيق الذات: حسن الخلق",
-       "النفعية: تعظيم الخير الإجمالي لكل المتأثرين — الواجب: احترام استقلالية الأفراد"
+       "Utilitarianism: respect human rights; rights: maximise the overall good",
+       "Duty ethics: maximise the good; virtue ethics: respect rights",
+       "Virtue ethics: self-realization; self-realization ethics: good character",
+       "Utilitarianism: maximise the overall good for everyone affected; duty ethics: respect the autonomy of individuals"
       ],
       "correct": 3,
-      "why": "التعريفات في المحاضرة: النفعية تعظيم الخير الإجمالي مع اعتبار كل المتأثرين؛ أخلاق الواجب احترام استقلالية الأفراد؛ الحقوق احترام حقوق الإنسان؛ الفضائل حسن الخلق؛ تحقيق الذات المعنى الأخلاقي لتحقيق الذات.",
-      "ref": "محاضرة 5 — شرائح 5–6"
+      "why": "The lecture's definitions: utilitarianism maximises the overall good while counting everyone affected; duty ethics respects the autonomy of individuals; rights ethics respects human rights; virtue ethics centres on good character; self-realization ethics stresses the moral meaning of self-realization.",
+      "ref": "Lecture 5 — slides 5-6"
      },
      {
       "id": "l5q4",
-      "stem": "عبارة «لك حق الحياة، فعليّ واجب ألا أقتلك» بتوضح إيه في المحاضرة؟",
+      "stem": "What does the sentence \"you have a right to life, so I have a duty not to kill you\" illustrate?",
       "options": [
-       "إن الحقوق والواجبات صور متطابقة لبعضها",
-       "إن الحقوق أهم من الواجبات",
-       "إن الاتنين مالهمش علاقة",
-       "إن الواجبات أهم من الحقوق"
+       "That rights and duties are mirror images of each other",
+       "That rights matter more than duties",
+       "That the two are unrelated",
+       "That duties matter more than rights"
       ],
       "correct": 0,
-      "why": "المحاضرة بتشرح إن النظريتين «mirror images of each other»، وبتضرب المثالين: حق الحياة يقابله واجب عدم القتل، وواجب عدم الخداع يقابله حق ألا تُخدع.",
-      "ref": "محاضرة 5 — شريحة 5"
+      "why": "The lecture explains that the two theories are mirror images of each other and gives both examples: the right to life matched by the duty not to kill, and the duty not to deceive matched by the right not to be deceived.",
+      "ref": "Lecture 5 — slide 5"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "النفعية وتفاضلها مع تحليل التكلفة-المنفعة",
+    "title": "Utilitarianism and how it differs from cost-benefit analysis",
     "blocks": [
      {
       "k": "p",
-      "text": "النفعية: الأفعال الصحيحة هي اللي بتنتج أكبر خير لأكبر عدد، مع اعتبار متساوٍ لكل المتأثرين. وبالنسبة للمهندسين: المهندس يحافظ على سلامة وصحة ورفاهية الجمهور في أداء واجباته المهنية."
+      "text": "Utilitarianism: right actions are those producing the greatest good for the greatest number, with equal consideration for everyone affected. For engineers: the engineer protects the safety, health and well-being of the public in carrying out his professional duties."
      },
      {
       "k": "bullets",
       "items": [
-       "تحليل التكلفة-المنفعة بيحدد النتائج الجيدة والسيئة لفعل أو سياسة، عادة بالدولار. لكن: خير وسوء مين اللي بيتعزز؟ (مش الكل)، وإزاي بيتقاسوا؟",
-       "النفعية بتعتبر التكاليف والمنافع لكل المتأثرين، وبتوزن مصالح كل شخص بالتساوي من غير تفضيل لأعضاء شركة، وبتاخد نظرة طويلة المدى، وعادةً ما بتحوّلش الخير والشر لدولارات.",
-       "عشان نطبق النفعية محتاجين نحدد أصحاب المصلحة، ومحتاجين نطبق تحليل مخاطر-منافع مش تكلفة-منفعة، خصوصًا في تقييم الأثر البيئي.",
-       "نفعية الفعل (Act-utilitarianism): تعظيم الخير الإجمالي لكل فعل في كل موقف، يعني تطبيق النظرية بشكل مختلف حسب الموقف. ونفعية القاعدة (Rule-utilitarianism): العيش وفق مجموعة قواعد بتعظّم الخير الإجمالي، يعني تطبيق النظرية بغض النظر عن الموقف."
+       "Cost-benefit analysis identifies the good and bad consequences of an act or policy, usually in dollars. But whose good and bad are being promoted (not everyone's), and how are they measured?",
+       "Utilitarianism counts the costs and benefits for everyone affected, weighs each person's interests equally without favouring members of a firm, takes a long view, and usually does not convert good and bad into dollars.",
+       "To apply utilitarianism we need to identify the stakeholders, and we need to apply risk-benefit analysis, not cost-benefit analysis, especially in environmental impact.",
+       "Act-utilitarianism: maximise the overall good for each act in each situation, which means applying the theory differently according to the situation. Rule-utilitarianism: live by a set of rules that maximise the overall good, which means applying the theory regardless of the situation."
       ]
      }
     ],
     "questions": [
      {
       "id": "l5q5",
-      "stem": "شركة بتبرر قرارها بقولها: «حسبنا التكلفة والمنفعة بالجنيه، وطلع إن المشروع مربح، فخلاص». إيه الفرق اللي المحاضرة بتوضحه بين ده وبين النفعية؟",
+      "stem": "A company justifies a decision by saying: \"We costed the costs and benefits in pounds, the project is profitable, so that is settled.\" What difference does the lecture draw between that and utilitarianism?",
       "options": [
-       "مفيش فرق",
-       "النفعية بتعتبر التكاليف والمنافع لكل المتأثرين، وبتوزن مصالحهم بالتساوي، وبتاخد نظرة طويلة المدى، وعادةً ما بتحوّلش الخير والشر لدولارات",
-       "النفعية بتخص المنفعة المالية فقط",
-       "النفعية أضيق من تحليل التكلفة-المنفعة"
+       "There is no difference",
+       "Utilitarianism counts costs and benefits for everyone affected, weighs interests equally, takes a long view, and usually does not turn good and bad into dollars",
+       "Utilitarianism concerns financial benefit only",
+       "Utilitarianism is narrower than cost-benefit analysis"
       ],
       "correct": 1,
-      "why": "المحاضرة بتعدّد الفروق: كل المتأثرين، تساوي وزن المصالح بدون تفضيل أعضاء الشركة، النظرة طويلة المدى، وعدم الاختزال للدولارات. كمان تحليل التكلفة-المنفعة بيسأل: خير وسوء مين بيتعزز؟",
-      "ref": "محاضرة 5 — شريحة 8"
+      "why": "The lecture lists the differences: everyone affected, equal weight for interests without favouring the firm's members, the long view, and no reduction to dollars. It also notes that cost-benefit analysis asks whose good and bad are promoted.",
+      "ref": "Lecture 5 — slide 8"
      },
      {
       "id": "l5q6",
-      "stem": "في تقييم الأثر البيئي لمشروع، إيه نوع التحليل اللي المحاضرة بتطلبه؟",
+      "stem": "In an environmental impact assessment, which analysis does the lecture require?",
       "options": [
-       "تحليل تاريخي",
-       "تحليل مخاطر-منافع",
-       "تحليل مالي فقط",
-       "تحليل تكلفة-منفعة"
+       "Historical analysis",
+       "Risk-benefit analysis",
+       "Financial analysis only",
+       "Cost-benefit analysis"
       ],
       "correct": 1,
-      "why": "المحاضرة بتنص: «We also need to apply risk-benefit analysis NOT cost-benefit analysis — Especially when performing environmental impact».",
-      "ref": "محاضرة 5 — شريحة 8"
+      "why": "The lecture states that we also need to apply risk-benefit analysis, not cost-benefit analysis, especially when performing environmental impact.",
+      "ref": "Lecture 5 — slide 8"
      },
      {
       "id": "l5q7",
-      "stem": "شركة قررت إنها «دايمًا تبلغ الجمهور بالمخاطر» كقاعدة ثابتة، بغض النظر عن الموقف. ده يتوافق مع أنهي نوع من النفعية؟",
+      "stem": "A company decides it will \"always inform the public of dangers\" as a fixed rule, whatever the situation. Which kind of utilitarianism is that?",
       "options": [
-       "نفعية القاعدة",
-       "نفعية الفعل",
-       "أخلاق الواجب",
-       "أخلاق الفضائل"
+       "Rule-utilitarianism",
+       "Act-utilitarianism",
+       "Duty ethics",
+       "Virtue ethics"
       ],
       "correct": 0,
-      "why": "نفعية القاعدة هي العيش وفق قواعد بتعظّم الخير الإجمالي وتُطبَّق بغض النظر عن الموقف، والمحاضرة بتضرب المثال نفسه: «Corporations should inform the public of dangers».",
-      "ref": "محاضرة 5 — شريحة 9"
+      "why": "Rule-utilitarianism is living by rules that maximise the overall good, applied regardless of the situation, and the lecture gives the same example: corporations should inform the public of dangers.",
+      "ref": "Lecture 5 — slide 9"
      },
      {
       "id": "l5q8",
-      "stem": "مدير بيقول: «في الحالة دي بس، الأفضل نخبي خطرًا جسيمًا عن الجمهور عشان ما يحصلش ذعر». إيه نوع النفعية اللي بيمثلها القول، وإيه الأسئلة اللي المحاضرة بتحطها؟",
+      "stem": "A manager says: \"In this one case it is better to keep a serious danger from the public so there is no panic.\" Which kind of utilitarianism is that, and what questions does the lecture attach to it?",
       "options": [
-       "نفعية الفعل، والأسئلة: مين اللي له الحق يعمل كده؟ وإزاي نوازن؟ وإيه دور الشفافية لو حصل خطأ؟",
-       "نفعية القاعدة، والأسئلة عن القواعد الثابتة",
-       "أخلاق الحقوق، والأسئلة عن الاستقلالية",
-       "أخلاق الفضائل، والأسئلة عن الشخصية"
+       "Act-utilitarianism, with the questions: who has the right to do that, how is the balance struck, and what becomes of transparency if something goes wrong",
+       "Rule-utilitarianism, with questions about fixed rules",
+       "Rights ethics, with questions about autonomy",
+       "Virtue ethics, with questions about character"
       ],
       "correct": 0,
-      "why": "المحاضرة بتحط المثال تحت نفعية الفعل: «One good is promoted by keeping the public ignorant about serious dangers»، وبعده تلات أسئلة: من له الحق، إزاي التوازن، ودور الشفافية لو حصل خطأ.",
-      "ref": "محاضرة 5 — شريحة 9"
+      "why": "The lecture puts this case under act-utilitarianism (\"one good is promoted by keeping the public ignorant about serious dangers\") and follows it with three questions: who has the right to decide, how the balance is struck, and the role of transparency if something goes wrong.",
+      "ref": "Lecture 5 — slide 9"
      },
      {
       "id": "l5q9",
-      "stem": "ليه المحاضرة بتربط النفعية عند المهندسين بمبدأ «يحافظ على سلامة وصحة ورفاهية الجمهور»؟",
+      "stem": "Why does the lecture tie utilitarianism, for engineers, to the principle of protecting the safety, health and well-being of the public?",
       "options": [
-       "لأن الجمهور بيدفع فلوس",
-       "لأن تعظيم الخير الإجمالي لكل المتأثرين بيتحقق في المقام الأول بحماية الجمهور",
-       "لأن القانون بيطلب كده",
-       "لأن ده واجب تعاقدي"
+       "Because the public pays",
+       "Because maximising the overall good for everyone affected is achieved first of all by protecting the public",
+       "Because the law requires it",
+       "Because it is a contractual duty"
       ],
       "correct": 1,
-      "why": "المحاضرة بتحط المبدأ ده تحت النفعية عند المهندسين، لأنه الترجمة العملية لتعظيم الخير لكل المتأثرين، واللي أهمهم الجمهور المتأثر بالمنتج أو المشروع.",
-      "ref": "محاضرة 5 — شريحة 7"
+      "why": "The lecture places that principle under utilitarianism for engineers, since it is the working form of maximising the good for everyone affected, and the public is the party most affected by a product or project.",
+      "ref": "Lecture 5 — slide 7"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "حقوق الإنسان وأخلاق الواجب",
+    "title": "Human rights and duty ethics",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "حقوق في الهندسة: الحق في الحياة (إنتاج منتجات آمنة)، الحق في الخصوصية، الحق في عدم الإصابة (عدم إنتاج منتجات خطرة)، الحق في الحصول على منافع من خلال تبادلات عادلة وصادقة في سوق حرة، والحق في موافقة مستنيرة عن المخاطر المصاحبة للمنتجات التكنولوجية.",
-       "حقوق الإنسان مقابل الحقوق القانونية (اللي القانون بيسمح به): حقوق الإنسان أعم، وممكن يختلفوا.",
-       "أخلاق الواجب: الأفعال الصحيحة هي اللي بتطلبها مبادئ الواجب لاحترام استقلالية الأفراد (تقرير المصير).",
-       "قائمة الواجبات المقترحة: لا تقتل، لا تسبب ألمًا، لا تُعجز، لا تسلب الحرية، لا تسلب المتعة، لا تخدع، احفظ وعدك، لا تغش، أطع القانون، وأدِّ واجبك (الشغل والأسرة والمسؤوليات الخاصة)."
+       "Rights in engineering: the right to life (producing safe products), the right to privacy, the right not to be injured (not producing hazardous products), the right to benefits through fair and honest exchanges in a free market, and the right to informed consent about the risks that accompany technological products.",
+       "Human rights against legal rights (what the law permits): human rights are wider, and the two can differ.",
+       "Duty ethics: right actions are those required by principles of duty in respecting the autonomy of individuals (self-determination).",
+       "A proposed list of duties: do not kill, do not cause pain, do not disable, do not deprive of freedom, do not deprive of pleasure, do not deceive, keep your promise, do not cheat, obey the law, and do your duty (work, family and special responsibilities)."
       ]
      }
     ],
     "questions": [
      {
       "id": "l5q10",
-      "stem": "مريض بيسأل: «ليه لازم أعرف مخاطر العملية قبل ما أوافق؟» إيه الحق اللي بيغطي السؤال من قائمة حقوق الهندسة في المحاضرة؟",
+      "stem": "A patient asks: \"Why must I know the risks of the operation before I agree?\" Which right from the lecture's list of engineering rights covers that?",
       "options": [
-       "الحق في موافقة مستنيرة عن المخاطر المصاحبة للمنتجات التكنولوجية",
-       "الحق في الحياة فقط",
-       "الحق في السوق الحرة",
-       "الحق في الخصوصية"
+       "The right to informed consent about the risks accompanying technological products",
+       "The right to life only",
+       "The right to a free market",
+       "The right to privacy"
       ],
       "correct": 0,
-      "why": "قائمة الحقوق في المحاضرة بتشمل «Right for informed consent about risks accompanying technological products»، وده نفس المبدأ اللي ظهر في محاضرة الهندسة كتجربة.",
-      "ref": "محاضرة 5 — شريحة 10"
+      "why": "The list of rights includes the right to informed consent about risks accompanying technological products, the same principle that appeared in the lecture on engineering as experimentation.",
+      "ref": "Lecture 5 — slide 10"
      },
      {
       "id": "l5q11",
-      "stem": "مهندس بيقول: «أنا مش مسؤول عن الخصوصية، لأن قانون البلد مش بيمنع جمع بيانات العملاء». إيه اللي المحاضرة بتقوله؟",
+      "stem": "An engineer says: \"Privacy is not my problem, because the law here does not forbid collecting customer data.\" What does the lecture say?",
       "options": [
-       "الخصوصية مسؤولية العميل",
-       "حقوق الإنسان أعم من الحقوق القانونية، وممكن يختلفوا، والحق في الخصوصية من حقوق الهندسة",
-       "كلامه صح، القانون هو المرجع",
-       "الخصوصية مش حق"
+       "Privacy is the customer's responsibility",
+       "Human rights are wider than legal rights and the two can differ, and the right to privacy is one of the engineering rights",
+       "He is right, the law is the reference",
+       "Privacy is not a right"
       ],
       "correct": 1,
-      "why": "المحاضرة بتفرّق بين حقوق الإنسان والحقوق القانونية (اللي القانون بيسمح به)، وبتقول إن حقوق الإنسان أعم، وبتسأل «Can they be different?». والحق في الخصوصية مذكور صريح في حقوق الهندسة.",
-      "ref": "محاضرة 5 — شرائح 10–11"
+      "why": "The lecture distinguishes human rights from legal rights (what the law permits), says human rights are wider, and asks whether the two can differ. The right to privacy is named explicitly among the engineering rights.",
+      "ref": "Lecture 5 — slides 10-11"
      },
      {
       "id": "l5q12",
-      "stem": "مهندس وعد العميل بتسليم تقرير في موعد، وبعدين فكر يلغيه من غير ما يبلغه. أنهي واجب من قائمة الواجبات بيخالفه؟",
+      "stem": "An engineer promises a client a report by a date and then thinks of dropping it without telling him. Which duties from the list does that breach?",
       "options": [
-       "أطع القانون",
-       "لا تقتل",
-       "لا تخدع، واحفظ وعدك",
-       "لا تسلب المتعة"
+       "Obey the law",
+       "Do not kill",
+       "Do not deceive, and keep your promise",
+       "Do not deprive of pleasure"
       ],
       "correct": 2,
-      "why": "القائمة بتشمل «Don't deceive» و«Keep your promise»، والموقف بيخالف الاتنين. باقي الخيارات واجبات موجودة في القائمة لكن مش هي المخالفة هنا.",
-      "ref": "محاضرة 5 — شريحة 13"
+      "why": "The list includes \"don't deceive\" and \"keep your promise\", and the case breaches both. The other options are duties on the list but not the ones breached here.",
+      "ref": "Lecture 5 — slide 13"
      },
      {
       "id": "l5q13",
-      "stem": "أخلاق الواجب بتحترم إيه بالتحديد؟",
+      "stem": "What exactly does duty ethics respect?",
       "options": [
-       "حسن الخلق",
-       "تحقيق الذات",
-       "استقلالية الأفراد (تقرير المصير)",
-       "أعلى منفعة إجمالية"
+       "Good character",
+       "Self-realization",
+       "The autonomy of individuals (self-determination)",
+       "The greatest overall benefit"
       ],
       "correct": 2,
-      "why": "التعريف في المحاضرة: الأفعال الصحيحة هي اللي بتطلبها مبادئ الواجب لاحترام استقلالية (self-determination) الأفراد.",
-      "ref": "محاضرة 5 — شريحة 12"
+      "why": "The lecture defines it: right actions are those required by principles of duty in respecting the autonomy (self-determination) of individuals.",
+      "ref": "Lecture 5 — slide 12"
      }
     ]
    },
    {
     "id": "p5",
-    "title": "الفضائل والدوافع",
+    "title": "Virtues and motives",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "أخلاق الفضائل: المفروض نطوّر ونُظهر حسن الخلق زي ما بتحدده الفضائل، وهي أكتر من الحقوق والقواعد.",
-       "الفضائل: عادات أو نزعات مرغوبة في الفعل والالتزام والدافع والموقف والانفعال وطرق التفكير والتعامل مع الآخرين. أمثلة: الكفاءة، الصدق، الشجاعة، الإنصاف، الولاء، التواضع. والرذائل: عدم الكفاءة، عدم الصدق، الجبن، عدم الإنصاف، عدم الولاء، الغرور.",
-       "فضائل في الهندسة: رفاهية الجمهور (الاهتمام بخير العملاء والجمهور الأوسع)، والممارسات التعاونية (تمكين المهني من العمل بنجاح مع الآخرين) — والاتنين مرتبطين بعلاقة المهندس بالآخرين. والكفاءة المهنية (إتقان المهارات التقنية)، والنزاهة الشخصية (ممارسة المسؤولية الأخلاقية) — والاتنين مرتبطين بالمهندس نفسه.",
-       "كونك شخصًا أخلاقيًا مش معناه إنك فاهم معنى المهندس الأخلاقي؛ محتاج تتعرّف على أخلاقيات الهندسة."
+       "Virtue ethics: we should develop and display good character as the virtues define it, and virtues go beyond rights and rules.",
+       "Virtues are desirable habits or tendencies in action, commitment, motive, attitude, emotion, and ways of thinking and dealing with others. Examples: competence, honesty, courage, fairness, loyalty, humility. The vices: incompetence, dishonesty, cowardice, unfairness, disloyalty, arrogance.",
+       "Virtues in engineering: public well-being (concern for the good of clients and the wider public) and cooperative practices (enabling the professional to work successfully with others), both tied to the engineer's relation with others; professional competence (mastery of technical skills) and personal integrity (practising moral responsibility), both tied to the engineer himself.",
+       "Being an ethical person does not mean you understand what an ethical engineer is; you need to be introduced to engineering ethics."
       ]
      },
      {
       "k": "p",
-      "text": "الدوافع: دوافع الإتقان (التميز في تحقيق المعايير التقنية، وطلبة الهندسة بيتحركوا برغبة في شغل مثير وتحدٍ)، ودوافع التعويض (المكافآت الاجتماعية: فلوس، سلطة، تقدير — ومفيش مشكلة في كده)، والدوافع الأخلاقية (الوفاء بالمسؤولية، احترام حقوق الآخرين، احترام الذات، النزاهة)."
+      "text": "Motives: mastery motives (excellence in meeting technical standards, with engineering students driven by wanting exciting work and challenge), compensation motives (social rewards: money, power, esteem, and there is nothing wrong with that), and moral motives (meeting responsibility, respecting the rights of others, self-respect, integrity)."
      }
     ],
     "questions": [
      {
       "id": "l5q14",
-      "stem": "شركة بتقيّم مهندسًا فبتقول: «شخص محترم ومتعاون وبيشتغل مع الفريق كويس». أنهي فضيلة هندسية من قائمة المحاضرة دي؟",
+      "stem": "Appraising an engineer, a firm says: \"A decent man, cooperative, works well with the team.\" Which engineering virtue from the lecture is that?",
       "options": [
-       "الكفاءة المهنية",
-       "النزاهة الشخصية",
-       "رفاهية الجمهور",
-       "الممارسات التعاونية"
+       "Professional competence",
+       "Personal integrity",
+       "Public well-being",
+       "Cooperative practices"
       ],
       "correct": 3,
-      "why": "الممارسات التعاونية في المحاضرة هي تمكين المهني من العمل بنجاح مع الآخرين، وهي من الفضائل المرتبطة بعلاقة المهندس بالآخرين (مع رفاهية الجمهور).",
-      "ref": "محاضرة 5 — شريحة 15"
+      "why": "Cooperative practices in the lecture are what enable a professional to work successfully with others, one of the virtues tied to the engineer's relation with others, alongside public well-being.",
+      "ref": "Lecture 5 — slide 15"
      },
      {
       "id": "l5q15",
-      "stem": "طالب بيقول: «أنا إنسان أخلاقي، فمش محتاج أذاكر أخلاقيات الهندسة». إيه الرد الموجود في المحاضرة؟",
+      "stem": "A student says: \"I am an ethical person, so I do not need to study engineering ethics.\" What answer is in the lecture?",
       "options": [
-       "أخلاقيات الهندسة مالهاش علاقة بالشخصية",
-       "كونك شخصًا أخلاقيًا مش معناه إنك فاهم معنى المهندس الأخلاقي، ومحتاج تتعرّف على أخلاقيات الهندسة",
-       "الأخلاق الشخصية كافية قانونيًا",
-       "كلامه صح"
+       "Engineering ethics has nothing to do with character",
+       "Being an ethical person does not mean you understand what an ethical engineer is, and you need to be introduced to engineering ethics",
+       "Personal ethics is legally sufficient",
+       "He is right"
       ],
       "correct": 1,
-      "why": "الشريحة بتنص: «Being an ethical person does not mean you understand what ethical engineer means. You need to be introduced to engineering ethics». وده يربط بمحاضرة 1 (الشخص الأخلاقي والمهندس الأخلاقي).",
-      "ref": "محاضرة 5 — شريحة 15"
+      "why": "The slide states that being an ethical person does not mean you understand what an ethical engineer means, and that you need to be introduced to engineering ethics. It connects back to Lecture 1 on the ethical person and the ethical engineer.",
+      "ref": "Lecture 5 — slide 15"
      },
      {
       "id": "l5q16",
-      "stem": "مهندس بيقول: «أنا بشتغل عشان الفلوس والترقية بس». على أساس المحاضرة، إيه التقييم؟",
+      "stem": "An engineer says: \"I work for the money and the promotion, that is all.\" How does the lecture assess that?",
       "options": [
-       "دافع مرفوض تمامًا",
-       "الدوافع مالهاش علاقة بالأخلاق",
-       "الدافع الوحيد المقبول",
-       "دوافع التعويض موجودة ومشيبش فيها حاجة، لكنها مش الدافع الوحيد، وفي دوافع الإتقان والدوافع الأخلاقية"
+       "The motive is wholly unacceptable",
+       "Motives have nothing to do with ethics",
+       "It is the only acceptable motive",
+       "Compensation motives exist and there is nothing wrong with them, but they are not the only motives; mastery motives and moral motives also exist"
       ],
       "correct": 3,
-      "why": "المحاضرة بتعدّد دوافع التعويض (فلوس، سلطة، تقدير) وبتعلق «Nothing wrong with that!»، لكنها بتعرض معاها دوافع الإتقان والدوافع الأخلاقية.",
-      "ref": "محاضرة 5 — شريحة 17"
+      "why": "The lecture lists compensation motives (money, power, esteem) and adds \"nothing wrong with that\", while presenting mastery motives and moral motives alongside them.",
+      "ref": "Lecture 5 — slide 17"
      },
      {
       "id": "l5q17",
-      "stem": "الالتزام الديني بيدعم السلوك المسؤول أخلاقيًا بأربع طرق. أنهي مجموعة تطابق المحاضرة؟",
+      "stem": "Religious commitment supports morally responsible conduct in four ways. Which set matches the lecture?",
       "options": [
-       "منع النقاش، وإلغاء القوانين، وتقييد البحث، وإلغاء المسؤولية",
-       "تقديم عقوبات، وتحديد الأسعار، وتنظيم السوق، وإدارة المشروعات",
-       "توفير دافع مساند، وتحفيز التفكير الأخلاقي وتقديم إرشاد عملي، ووضع معيار أخلاقي أعلى من المعتاد، وفوق كل ده: توفير معايير",
-       "توفير تمويل، وتدريب، وشهادات، وتراخيص"
+       "Blocking discussion, cancelling laws, restricting research, and removing responsibility",
+       "Imposing penalties, setting prices, regulating the market, and managing projects",
+       "Providing a supporting motive, stimulating moral thought and giving practical guidance, setting a higher moral standard than usual, and above all providing standards",
+       "Providing finance, training, certificates and licences"
       ],
       "correct": 2,
-      "why": "الشريحة بتعدّد الأربع: (1) دافع مساند لأن تكون أخلاقيًا، (2) تحفيز التفكير الأخلاقي وإرشاد عملي مع التساؤل الدائم، (3) معيار أخلاقي أعلى من المعتاد، (4) فوق كل ده: توفير معايير.",
-      "ref": "محاضرة 5 — شريحة 20"
+      "why": "The slide lists the four: (1) a supporting motive for being moral, (2) stimulating moral thought and giving practical guidance with constant questioning, (3) a higher moral standard than usual, (4) above all, providing standards.",
+      "ref": "Lecture 5 — slide 20"
      }
     ]
    },
    {
     "id": "p6",
-    "title": "أنهي نظرية أفضل؟",
+    "title": "Which theory is best?",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "مفيش نظرية من الخمسة حصلت على إجماع، وكل واحدة ليها نسخ مختلفة.",
-       "النظريات بتكمل بعضها وتثري بعضها لحد كبير، لأنها عادةً بتتفق على الفعل الصحيح في المواقف المعينة.",
-       "مثال الولاء: الولاء فضيلة مهمة لازم تتحقق، وأخلاق الفضائل بتدي إرشاد هنا. لكن لما ولاءات مختلفة تتعارض (الجمهور، أو الشركة، أو الزملاء)، فالنفعية هي اللي بتدي الإرشاد."
+       "None of the five has won general agreement, and each has different versions.",
+       "The theories largely complement and enrich one another, because they usually agree on the right action in particular situations.",
+       "The example of loyalty: loyalty is an important virtue that has to be met, and virtue ethics gives guidance there. But when different loyalties conflict (the public, the firm, colleagues), utilitarianism gives the guidance."
       ]
      },
      {
       "k": "note",
-      "text": "المحاضرة بتنتهي بتعريف الهندسة من تقرير ABET سنة 1985: المهنة اللي فيها تُطبَّق معرفة العلوم الرياضية والطبيعية المكتسبة بالدراسة والخبرة والممارسة بحكم (judgment) لتطوير طرق لاستخدام مواد وقوى الطبيعة اقتصاديًا لمصلحة البشرية."
+      "text": "The lecture closes with the ABET 1985 definition of engineering: the profession in which knowledge of the mathematical and natural sciences, gained by study, experience and practice, is applied with judgement to develop ways to use, economically, the materials and forces of nature for the benefit of mankind."
      }
     ],
     "questions": [
      {
       "id": "l5q18",
-      "stem": "سؤال «أنهي نظرية أخلاقية هي الأفضل؟» إزاي المحاضرة بتجاوب؟",
+      "stem": "How does the lecture answer the question of which moral theory is best?",
       "options": [
-       "مفيش إجماع على أي نظرية، وكل واحدة ليها نسخ، والنظريات بتكمل بعضها وبتتفق غالبًا على الفعل الصحيح في المواقف المعينة",
-       "النفعية هي الأفضل",
-       "أخلاق الواجب هي الأفضل",
-       "مفيش أي فايدة من النظريات"
+       "There is no agreement on any theory, each has versions, and the theories complement one another and usually agree on the right action in particular situations",
+       "Utilitarianism is best",
+       "Duty ethics is best",
+       "The theories are of no use"
       ],
       "correct": 0,
-      "why": "المحاضرة بتنص: مفيش نظرية حصلت على إجماع، ولكل نظرية نسخ مختلفة، والنظريات بتكمل وتثري بعضها لأنها عادةً بتتفق على الفعل الصحيح في المواقف المعينة.",
-      "ref": "محاضرة 5 — شريحة 24"
+      "why": "The lecture states that no theory has won general agreement, each has different versions, and the theories complement and enrich one another because they usually agree on the right action in particular situations.",
+      "ref": "Lecture 5 — slide 24"
      },
      {
       "id": "l5q19",
-      "stem": "مهندس عنده ولاء متعارض: ولاء لشركته، ولاء للجمهور، وولاء لزملائه. على أساس المثال اللي في المحاضرة، إيه النظرية اللي بتدي إرشاد في التعارض؟",
+      "stem": "An engineer faces conflicting loyalties: to his firm, to the public, and to colleagues. On the lecture's example, which theory gives guidance in the conflict?",
       "options": [
-       "تحقيق الذات",
-       "النفعية، لأنها بتوازن المصالح لما الولاءات تتعارض",
-       "أخلاق الفضائل، لأنها بتغطي الولاء كفضيلة",
-       "أخلاق الحقوق"
+       "Self-realization ethics",
+       "Utilitarianism, because it weighs interests when loyalties conflict",
+       "Virtue ethics, because it covers loyalty as a virtue",
+       "Rights ethics"
       ],
       "correct": 1,
-      "why": "المحاضرة بتقول إن أخلاق الفضائل بتدي إرشاد للولاء كفضيلة، لكن لما ولاءات مختلفة تتعارض (الجمهور، الشركة، الزملاء) فالنفعية هي اللي بتدي الإرشاد. واللي بيقول إن الفضائل بتدي الإرشاد في التعارض نفسه بيخلط بين الحالتين.",
-      "ref": "محاضرة 5 — شريحة 25"
+      "why": "The lecture says virtue ethics gives guidance on loyalty as a virtue, but when different loyalties conflict (the public, the firm, colleagues) it is utilitarianism that gives the guidance. Claiming virtue ethics guides the conflict itself mixes the two cases.",
+      "ref": "Lecture 5 — slide 25"
      }
     ]
    }
@@ -376,343 +376,343 @@ export const L2 = [
  },
  {
   "id": "lec6",
-  "no": "محاضرة 6",
-  "title": "تنظيم المهنة الهندسية والجهات والمواصفات",
-  "track": "أخلاقيات",
-  "source": "6-Regulating the engineering profession.pdf — 33 صفحة",
-  "summary": "المحاضرة تشرح ليه الهندسة نشاط مقيد ومحتاج ترخيص، ومين له حق التوقيع والاعتماد، وإيه اللي بيحصل لو اتخرقت القوانين. وبعدها دور القوانين والجهات التنظيمية، والفرق بين المواصفة والكود، ومشاكل المواصفات، وأمثلة ASME وIEEE.",
+  "no": "Lecture 6",
+  "title": "Regulating the engineering profession, bodies and standards",
+  "track": "ethics",
+  "source": "6-Regulating the engineering profession.pdf — 33 slides",
+  "summary": "The lecture explains why engineering is a restricted activity that requires licensing, who may sign and certify, and what follows when the law is broken. It then covers the role of statutes and regulatory bodies, the difference between a standard and a code, the problems with standards, and the ASME and IEEE examples.",
   "parts": [
    {
     "id": "p1",
-    "title": "الترخيص والمسؤولية القانونية",
+    "title": "Licensing and legal responsibility",
     "blocks": [
      {
       "k": "p",
-      "text": "الهندسة زي مهن وأنشطة كتير، نشاط مقيد (restricted activity). والتنظيم والترخيص في الهندسة اتعملوا في ولايات قضائية مختلفة في العالم لتحديد عملية الترخيص اللي بيبقى بيها المهندس مرخصًا لممارسة الهندسة وتقديم خدمات ومنتجات مهنية للجمهور."
+      "text": "Engineering, like many professions and activities, is a restricted activity. Regulation and licensing in engineering were established in different jurisdictions around the world to define the licensing process by which an engineer becomes licensed to practise engineering and to offer professional services and products to the public."
      },
      {
       "k": "bullets",
       "items": [
-       "المهندس المرخص بياخد مسؤولية قانونية عن العمل أو المنتج أو المشروع الهندسي.",
-       "اللوائح بتطلب إن المهندس المرخص بس هو اللي يوقّع أو يختم أو يعتمد المستندات الفنية زي التقارير والمخططات والرسومات الهندسية والحسابات، أو يعمل تحليل تصميم أو إصلاح أو صيانة أو إشراف.",
-       "لما تكون سلامة الجمهور أو الممتلكات أو الرفاهية على المحك، المهندسون المرخصون محل ثقة الحكومة والجمهور في أداء المهمة بكفاءة.",
-       "في أماكن كتير، المهندس المرخص بيستخدم لقبًا محميًا زي مهندس محترف أو مهندس معتمد أو «مهندس» ببساطة.",
-       "غير قانوني إن المهندس يعرض سلامة الجمهور للخطر بأي شكل، ولازم يلتزم بأعلى مستوى من السلوك الفني والأخلاقي المعقول.",
-       "خرق قانون الهندسة غالبًا سبب كافٍ لإجراءات إنفاذ: إيقاف أو فقدان الترخيص وغرامات مالية، وقد تصل للإيداع في السجن لو ثبت إهمال جسيم أدى لفقدان أرواح.",
-       "والترخيص بيدي الجمهور الطمأنينة إن أشخاصًا مؤهلين هم اللي بيعملوا أو بيشرفوا على العمل الهندسي."
+       "A licensed engineer takes on legal responsibility for the engineering work, product or project.",
+       "Regulations require that only a licensed engineer signs, seals or certifies technical documents such as reports, plans, drawings and calculations, or performs design analysis, repair, maintenance or supervision.",
+       "Where public safety, property or well-being is at stake, licensed engineers are trusted by government and the public to do the job competently.",
+       "In many places the licensed engineer uses a protected title such as professional engineer, chartered engineer, or simply engineer.",
+       "It is unlawful for an engineer to endanger public safety in any way, and he must hold to the highest level of reasonable technical and ethical conduct.",
+       "Breaking the engineering law is usually enough for enforcement: suspension or loss of licence and fines, and possibly imprisonment where gross negligence is proven to have cost lives.",
+       "Licensing gives the public the assurance that qualified people are doing or supervising the engineering work."
       ]
      }
     ],
     "questions": [
      {
       "id": "l6q1",
-      "stem": "مهندس غير مرخص أعدّ حسابًا إنشائيًا لمبنى، ووقّعه واعتمده بدلًا من مهندس مرخص. إيه الخطأ في الموقف؟",
+      "stem": "An unlicensed engineer prepares the structural calculation for a building and signs and certifies it himself instead of a licensed engineer. What is wrong?",
       "options": [
-       "إن الحساب كان لازم يتعمل ببرنامج معتمد",
-       "إن التوقيع والاعتماد من حق المهندس المرخص وحده، والترخيص هو اللي بيدي المسؤولية القانونية والثقة للجمهور",
-       "إن المشكلة في نوع الورق المستخدم",
-       "إن المشكلة في عدد النسخ"
+       "The calculation should have been done in approved software",
+       "Signing and certifying belong to the licensed engineer alone, and licensing is what carries legal responsibility and public trust",
+       "The problem is the kind of paper used",
+       "The problem is the number of copies"
       ],
       "correct": 1,
-      "why": "المحاضرة تنص على أن اللوائح تطلب أن يكون المهندس المرخص وحده هو من يوقّع أو يختم أو يعتمد المستندات الفنية، وأن المهندس المرخص هو من يتحمل المسؤولية القانونية عن العمل.",
-      "ref": "محاضرة 6 — شريحة 5"
+      "why": "The lecture states that regulations require only a licensed engineer to sign, seal or certify technical documents, and that the licensed engineer is the one who bears legal responsibility for the work.",
+      "ref": "Lecture 6 — slide 5"
      },
      {
       "id": "l6q2",
-      "stem": "مهندس مرخص اكتشف أن أحد تصاميمه يهدد سلامة المبنى، واستمر في البيع لأنه لا يوجد قانون يمنع ذلك صراحة. إزاي تقييم الموقف؟",
+      "stem": "A licensed engineer discovers that one of his designs endangers the building and keeps selling it because no statute expressly forbids it. How should that be judged?",
       "options": [
-       "مسموح لأن القانون لم يمنع صراحة",
-       "غير قانوني أن يعرّض سلامة الجمهور للخطر بأي شكل، ولازم يلتزم بأعلى مستوى فني وأخلاقي معقول",
-       "مسموح إذا وقع العميل على إقرار",
-       "مسموح إذا كان التصميم مطابقًا للكود"
+       "Allowed, because the law does not expressly forbid it",
+       "It is unlawful for an engineer to endanger public safety in any way, and he must hold to the highest reasonable technical and ethical standard",
+       "Allowed if the client signs a waiver",
+       "Allowed if the design meets the code"
       ],
       "correct": 1,
-      "why": "المحاضرة تقول صريحًا إنه غير قانوني أن يعرّض المهندس سلامة الجمهور للخطر بأي شكل، وإن عليه الالتزام بأعلى مستوى من السلوك الفني والأخلاقي المعقول.",
-      "ref": "محاضرة 6 — شريحة 6"
+      "why": "The lecture says plainly that it is unlawful for an engineer to endanger public safety in any way, and that he must hold to the highest level of reasonable technical and ethical conduct.",
+      "ref": "Lecture 6 — slide 6"
      },
      {
       "id": "l6q3",
-      "stem": "مهندس أخطأ إهمالًا جسيمًا في تصميم عنتر، وانهار العنتر وتوفي شخص. إيه نطاق العقوبات الذي تذكره المحاضرة؟",
+      "stem": "An engineer is grossly negligent in designing a beam, the beam collapses and a person dies. What range of penalties does the lecture give?",
       "options": [
-       "لا توجد عقوبات على المهندسين",
-       "إيقاف أو فقدان الترخيص وغرامات مالية، وقد يصل الأمر إلى السجن عند ثبوت إهمال جسيم أدى لفقدان أرواح",
-       "غرامة مالية فقط",
-       "إنذار كتابي فقط"
+       "There are no penalties for engineers",
+       "Suspension or loss of licence and fines, possibly imprisonment where gross negligence is proven to have cost lives",
+       "A fine only",
+       "A written warning only"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن خرق قانون الهندسة سبب كافٍ لإجراءات إنفاذ تشمل إيقاف أو فقدان الترخيص وغرامات مالية، وقد تشمل السجن إذا ثبت إهمال جسيم أدى إلى فقدان أرواح.",
-      "ref": "محاضرة 6 — شريحة 6"
+      "why": "The lecture says breaking the engineering law is enough for enforcement including suspension or loss of licence and fines, and may include imprisonment if gross negligence is proven to have cost lives.",
+      "ref": "Lecture 6 — slide 6"
      },
      {
       "id": "l6q4",
-      "stem": "إيه الفايدة الأساسية للجمهور من نظام ترخيص المهندسين؟",
+      "stem": "What is the main benefit of licensing engineers to the public?",
       "options": [
-       "رفع أسعار الخدمات الهندسية",
-       "الطمأنينة بأن أشخاصًا مؤهلين هم من يقومون بالعمل الهندسي أو يشرفون عليه",
-       "منع الشركات الأجنبية من العمل",
-       "تقليل عدد المهندسين في السوق"
+       "Higher prices for engineering services",
+       "The assurance that qualified people are doing or supervising the engineering work",
+       "Keeping foreign firms out",
+       "Fewer engineers in the market"
       ],
       "correct": 1,
-      "why": "المحاضرة تقول إن الترخيص الهندسي يوفر للجمهور الطمأنينة بأن أشخاصًا مؤهلين يقومون بالعمل الهندسي أو يشرفون عليه، مع مسؤولية قانونية للمهندس المرخص.",
-      "ref": "محاضرة 6 — شريحة 6"
+      "why": "The lecture says licensing gives the public the assurance that qualified people are doing or supervising the engineering work, with legal responsibility resting on the licensed engineer.",
+      "ref": "Lecture 6 — slide 6"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "دور القوانين واللوائح",
+    "title": "The role of statutes and regulations",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "اللوائح القانونية اللي بتطبق على الهندسة بقت أكتر عددًا وأكتر تحديدًا.",
-       "القوانين المعقولة مكونات مناسبة للهندسة، ولازم تكون واسعة لكن مكتوبة بحيث تحاسب المهندس على قراراته.",
-       "القوانين بتحدد قواعد الحد الأدنى من الالتزام (minimal compliance)، مش الجوهر الكامل لأخلاقيات الهندسة: مثال المحاضرة إن نسبة ملوثات معينة ما تتجاوزش قيمة محددة في الهواء، من غير ما تحدد إجراءات تحقيق ده.",
-       "الهندسة كتجربة اجتماعية، يعني الأخلاق، هي اللي بتملأ الفراغ ده. وسؤال المحاضرة: هل تقبل بدرجة «D» في نتيجتك، يعني الحد الأدنى؟"
+       "Legal regulations applying to engineering have become more numerous and more specific.",
+       "Reasonable laws are appropriate components of engineering, and they should be broad but written so as to hold the engineer accountable for his decisions.",
+       "Laws set rules of minimal compliance, not the whole substance of engineering ethics: the lecture's example is that a given pollutant may not exceed a stated value in the air, with no procedure for achieving it.",
+       "Engineering as social experimentation, that is ethics, fills that gap. And the lecture's question: would you accept a D in your grade, meaning the minimum?"
       ]
      }
     ],
     "questions": [
      {
       "id": "l6q5",
-      "stem": "شركة التزمت بالحد الأقصى المسموح للملوثات في الهواء بالضبط، وقالت: «إحنا ملتزمون تمامًا». إيه الملاحظة اللي تضيفها المحاضرة؟",
+      "stem": "A company sits exactly at the maximum permitted air pollutant and says: \"We are fully compliant.\" What observation does the lecture add?",
       "options": [
-       "القانون يحدد حدًا أدنى للالتزام، ولا يحدد إجراءات تحقيق المصلحة، وأخلاقيات الهندسة هي التي تملأ هذا الفراغ",
-       "الحد الأقصى للقانون غير ملزم",
-       "المسؤولية الأخلاقية تساوي الالتزام القانوني",
-       "الالتزام بالحد الأقصى هو قمة المسؤولية"
+       "The law sets a minimum of compliance and does not set procedures for achieving the good, and engineering ethics fills that gap",
+       "The legal maximum is not binding",
+       "Moral responsibility equals legal compliance",
+       "Staying at the maximum is the height of responsibility"
       ],
       "correct": 0,
-      "why": "المحاضرة تذكر أن القوانين تحدد قواعد حد أدنى من الالتزام لا جوهر الأخلاقيات، وتضرب مثال الملوثات: قيمة محددة دون تحديد إجراءات، وأن الهندسة كتجربة اجتماعية تملأ الفراغ.",
-      "ref": "محاضرة 6 — شريحة 14"
+      "why": "The lecture says laws set rules of minimal compliance rather than the substance of ethics, and gives the pollutant example: a stated value with no procedure, with engineering as social experimentation filling the gap.",
+      "ref": "Lecture 6 — slide 14"
      },
      {
       "id": "l6q6",
-      "stem": "سؤال: «لو الهندسة زي تجربة، ليه محتاجين قوانين أصلًا؟» إيه الجواب اللي تقترحه المحاضرة؟",
+      "stem": "The question arises: if engineering is like an experiment, why do we need laws at all? What answer does the lecture suggest?",
       "options": [
-       "القوانين غير مناسبة لأن الهندسة تجربة",
-       "القوانين تكفي وحدها",
-       "القوانين تُلغى لو المشروع اجتماعي",
-       "القوانين المعقولة مكونات مناسبة في الهندسة، وتُكتب بشكل يضمن محاسبة المهندس على قراراته، لكنها لا تغني عن المسؤولية الأخلاقية"
+       "Laws are inappropriate because engineering is an experiment",
+       "Laws alone are enough",
+       "Laws are cancelled when a project is social",
+       "Reasonable laws are appropriate components of engineering and are written to hold the engineer accountable for his decisions, but they do not replace moral responsibility"
       ],
       "correct": 3,
-      "why": "المحاضرة تطرح السؤال ثم تجيب بأن القوانين المعقولة مكونات مناسبة للهندسة، وأنها تُكتب واسعة لكن محاسبة، مع بقاء دور أخلاقيات الهندسة في سد النقص.",
-      "ref": "محاضرة 6 — شرائح 13–14"
+      "why": "The lecture raises the question and answers that reasonable laws are appropriate components of engineering, broad yet accountable, while engineering ethics still fills what they leave out.",
+      "ref": "Lecture 6 — slides 13-14"
      },
      {
       "id": "l6q7",
-      "stem": "مدير يقول: «ما دام استلمنا شهادة مطابقة الكود، يبقى شغلنا أخلاقي بالكامل». إيه أنسب تعليق من المحاضرة؟",
+      "stem": "A manager says: \"We hold a certificate of code compliance, so our work is fully ethical.\" What is the sharpest comment from the lecture?",
       "options": [
-       "الأخلاق لا علاقة لها بالكود",
-       "الكود لا قيمة له",
-       "الشهادة تعني الالتزام الأخلاقي الكامل",
-       "الامتثال الحد الأدنى لا يساوي الجوهر الأخلاقي، ومثال المحاضرة: درجة «D» ليست هدفًا"
+       "Ethics has nothing to do with the code",
+       "The code has no value",
+       "The certificate means full ethical compliance",
+       "Minimal compliance is not the moral substance, and the lecture's example is that a D is not the goal"
       ],
       "correct": 3,
-      "why": "المحاضرة تفرق بين الحد الأدنى للالتزام القانوني والجوهر الأخلاقي، وتستخدم تشبيه درجة «D» في النتيجة لتبيان أن الاكتفاء بالحد الأدنى ليس هدفًا مهنيًا.",
-      "ref": "محاضرة 6 — شريحة 14"
+      "why": "The lecture separates minimal legal compliance from the substance of ethics and uses the D-grade comparison to show that resting on the minimum is not a professional goal.",
+      "ref": "Lecture 6 — slide 14"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "الجهات التنظيمية",
+    "title": "Regulatory bodies",
     "blocks": [
      {
       "k": "p",
-      "text": "الجهة التنظيمية (regulatory body) منظمة اتعملت لتنظيم وتعزيز جوانب مختلفة من الحياة الوطنية زي السلامة والمراجعة والمساواة ومعايير الصناعة. بتصدر منشورات زي تقارير سنوية ووثائق سياسات وإرشادات لتحسين الممارسات في مجالاتها، وبتفرض متطلبات وقيودًا وشروطًا."
+      "text": "A regulatory body is an organisation set up to regulate and promote different aspects of national life such as safety, auditing, equality and industry standards. It issues publications such as annual reports, policy documents and guidance to improve practice in its fields, and it imposes requirements, restrictions and conditions."
      },
      {
       "k": "bullets",
       "items": [
-       "لازم تكون سلطة مستقلة، ومستقلة عن فروع أو أذرع الحكومة التانية (والسؤال: ليه؟).",
-       "وظيفتها التنظيمية: حماية الجمهور، ودعم ثقة الجمهور.",
-       "مثال مصري: جهاز شئون البيئة (EEAA) بيعمل تحت إشراف وزارة البيئة، واتعمل إعادة هيكلته وفق قانون حماية البيئة 4 لسنة 1994، وعلى المستوى المركزي بيمثل الذراع التنفيذي للوزارة.",
-       "ومثال تاني: هيئة الرقابة النووية والإشعاعية."
+       "It must be an independent authority, independent of other branches or arms of government (and the lecture asks why).",
+       "Its regulatory function: protecting the public and supporting public trust.",
+       "An Egyptian example: the Egyptian Environmental Affairs Agency (EEAA) works under the Ministry of Environment, was restructured under the Environment Protection Law 4 of 1994, and at central level is the ministry's executive arm.",
+       "Another example: the Nuclear and Radiological Regulatory Authority."
       ]
      }
     ],
     "questions": [
      {
       "id": "l6q8",
-      "stem": "ليه المحاضرة تشترط أن تكون الجهة التنظيمية مستقلة عن أذرع الحكومة التانية؟",
+      "stem": "Why does the lecture require a regulatory body to be independent of other arms of government?",
       "options": [
-       "لأن الاستقلال يسرّع الإصدار",
-       "لأن القانون الدولي يطلب ذلك فقط",
-       "لأن الاستقلال يقلل التكاليف",
-       "لأن استقلالها يحمي قراراتها التنظيمية من التأثير السياسي أو الإداري، فتقدر تحمي الجمهور وتدعم ثقته"
+       "Because independence speeds up issuance",
+       "Because only international law requires it",
+       "Because independence lowers costs",
+       "Because independence protects its regulatory decisions from political or administrative influence, so it can protect the public and support public trust"
       ],
       "correct": 3,
-      "why": "المحاضرة تذكر أن الجهة التنظيمية سلطة مستقلة ويجب أن تكون مستقلة عن فروع الحكومة الأخرى، وتربط ذلك بوظيفتها: حماية الجمهور ودعم ثقة الجمهور.",
-      "ref": "محاضرة 6 — شريحة 15"
+      "why": "The lecture says a regulatory body is an independent authority and must be independent of other government branches, and ties that to its function: protecting the public and supporting public trust.",
+      "ref": "Lecture 6 — slide 15"
      },
      {
       "id": "l6q9",
-      "stem": "جهاز شئون البيئة المصري (EEAA) بيعمل تحت إشراف مين، ووفق أنهي قانون اتعملت إعادة هيكلته؟",
+      "stem": "Under whose supervision does the Egyptian Environmental Affairs Agency work, and under which law was it restructured?",
       "options": [
-       "تحت إشراف النقابة، ووفق قانون 66 لسنة 1974",
-       "تحت إشراف وزارة البيئة، ووفق قانون حماية البيئة 4 لسنة 1994",
-       "تحت إشراف وزارة الصناعة، ووفق قانون العمل",
-       "تحت إشراف مجلس الوزراء، ووفق قانون الشركات 159 لسنة 1981"
+       "Under the syndicate, under Law 66 of 1974",
+       "Under the Ministry of Environment, restructured under Environment Protection Law 4 of 1994",
+       "Under the Ministry of Industry, under the labour law",
+       "Under the cabinet, under Companies Law 159 of 1981"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن الجهاز يعمل تحت إشراف وزارة البيئة، وأن إعادة هيكلته تمت وفق قانون حماية البيئة 4 لسنة 1994، وأنه يمثل الذراع التنفيذي للوزارة على المستوى المركزي.",
-      "ref": "محاضرة 6 — شريحة 17"
+      "why": "The lecture says the agency works under the Ministry of Environment, that its restructuring followed Environment Protection Law 4 of 1994, and that it is the ministry's executive arm at central level.",
+      "ref": "Lecture 6 — slide 17"
      },
      {
       "id": "l6q10",
-      "stem": "أي وصف يطابق وظيفة الجهة التنظيمية كما تذكرها المحاضرة؟",
+      "stem": "Which description matches the function of a regulatory body as the lecture gives it?",
       "options": [
-       "إصدار تراخيص البناء فقط",
-       "تمثيل المهندسين أمام القضاء",
-       "تنظيم جوانب من الحياة الوطنية، وإصدار منشورات وإرشادات، وفرض متطلبات وقيود وشروط، بهدف حماية الجمهور ودعم ثقته",
-       "تحصيل الضرائب من المهندسين"
+       "Issuing building permits only",
+       "Representing engineers in court",
+       "Regulating aspects of national life, issuing publications and guidance, imposing requirements, restrictions and conditions, in order to protect the public and support trust",
+       "Collecting taxes from engineers"
       ],
       "correct": 2,
-      "why": "المحاضرة تعرّف الجهة التنظيمية بأنها منظمة تُنشأ لتنظيم وتعزيز جوانب مثل السلامة والمراجعة والمساواة ومعايير الصناعة، وتصدر منشورات وإرشادات وتفرض متطلبات وقيودًا وشروطًا، ووظيفتها حماية الجمهور ودعم ثقته.",
-      "ref": "محاضرة 6 — شريحة 15"
+      "why": "The lecture defines a regulatory body as an organisation set up to regulate and promote aspects such as safety, auditing, equality and industry standards, issuing publications and guidance and imposing requirements, with the function of protecting the public and supporting trust.",
+      "ref": "Lecture 6 — slide 15"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "المواصفات والأكواد",
+    "title": "Standards and codes",
     "blocks": [
      {
       "k": "p",
-      "text": "المواصفات (standards) مواصفات صريحة، لو اتبعتت بعناية بتضمن تحقيق معايير محددة للتبادل والجودة. وفوايدها للمصنّع والعميل والجمهور: تسهيل تبادل المكونات، وكونها بدائل جاهزة لمواصفات تصميم طويلة، وتقليل تكاليف الإنتاج."
+      "text": "Standards are explicit specifications which, if followed carefully, ensure that stated criteria for interchangeability and quality are met. Their benefits for manufacturer, client and public: easier interchange of components, ready-made substitutes for long design specifications, and lower production costs."
      },
      {
       "k": "bullets",
       "items": [
-       "المواصفات بتوضعها: أجزاء من القوانين واللوائح الرسمية، وشركات للاستخدام الداخلي، وجمعيات مهنية، وجمعيات تجارية للاستخدام على مستوى الصناعة.",
-       "الفرق بين المواصفة والكود: الكود مواصفة اتسنّت قانونًا من سلطة محلية أو إقليمية أو وطنية مختصة (زي جهة تنظيمية)، فبيبقى المهندس أو المقاول ملزم قانونًا بالامتثال له.",
-       "مشاكل المواصفات: المواصفات الوصفية بتميل لعرقلة الابتكار، والمصالح الخاصة (مصنّعون، نقابات عمال، مصدرون، مستوردون) بتنجح تفرض بنودًا غير ضرورية أو تشيل بنودًا مهمة، والاتنين ضار بالصناعة. وكمان فيه افتراض عام عند الجمهور إن فيه لوائح أشد مما هو موجود فعلًا."
+       "Standards are set by parts of statutes and official regulations, by companies for internal use, by professional societies, and by trade associations for industry-wide use.",
+       "The difference between a standard and a code: a code is a standard enacted into law by a competent local, regional or national authority (a regulatory body, for instance), which makes compliance legally binding on the engineer or contractor.",
+       "Problems with standards: descriptive standards tend to hinder innovation, and special interests (manufacturers, labour unions, exporters, importers) succeed in imposing unnecessary clauses or removing important ones, both of which damage industry. There is also a common public assumption that stricter regulations exist than actually do."
       ]
      }
     ],
     "questions": [
      {
       "id": "l6q11",
-      "stem": "مواصفة فنية معتمدة من جمعية مهنية، لكنها لم تُسنّ كقانون من جهة مختصة. إيه وصفها الأدق؟",
+      "stem": "A technical specification is approved by a professional society but has not been enacted into law by a competent authority. What is the accurate description?",
       "options": [
-       "قانونًا مباشرًا",
-       "مواصفة وليست كودًا، لأن الكود مواصفة أُقرت قانونًا فتصبح ملزمة قانونًا",
-       "لا قيمة لها",
-       "كودًا لأن الجمعية المهنية جهة مختصة"
+       "A law directly",
+       "A standard, not a code, because a code is a standard enacted into law and so becomes legally binding",
+       "Of no value",
+       "A code, because a professional society is a competent authority"
       ],
       "correct": 1,
-      "why": "المحاضرة تفرق: الكود مواصفة أُقرت قانونًا من سلطة مختصة (مثل جهة تنظيمية) فيصبح الامتثال لها ملزمًا قانونًا. الجمعيات المهنية من جهات وضع المواصفات، لكن ذلك لا يجعلها قانونًا.",
-      "ref": "محاضرة 6 — شريحة 25"
+      "why": "The lecture separates them: a code is a standard enacted into law by a competent authority such as a regulatory body, which makes compliance legally binding. Professional societies are among the bodies that set standards, but that does not make them law.",
+      "ref": "Lecture 6 — slide 25"
      },
      {
       "id": "l6q12",
-      "stem": "مصنّع كبير نجح في إزالة بند مهم من مواصفة، وآخر فرض بندًا غير ضروري يخدم مصلحته. إيه القراءة الصحيحة؟",
+      "stem": "A large manufacturer gets an important clause removed from a standard, and another imposes an unnecessary clause that serves its own interest. What is the right reading?",
       "options": [
-       "هذا دليل على مرونة المواصفات",
-       "هذا مطلوب لحماية السوق",
-       "لا يؤثر على الجودة",
-       "هذه من مشاكل المواصفات: المصالح الخاصة تفرض بنودًا غير ضرورية أو تزيل بنودًا مهمة، والاثنان ضاران بالصناعة"
+       "It shows the flexibility of standards",
+       "It is required to protect the market",
+       "It does not affect quality",
+       "These are problems with standards: special interests impose unnecessary clauses or remove important ones, and both damage industry"
       ],
       "correct": 3,
-      "why": "المحاضرة تضع ضمن مشاكل المواصفات أن المصالح الخاصة (مصنّعون، نقابات، مصدرون، مستوردون) تنجح في فرض بنود غير ضرورية أو إزالة بنود مهمة، وتصف ذلك بأنه ضار بالصناعة.",
-      "ref": "محاضرة 6 — شريحة 26"
+      "why": "The lecture lists among the problems with standards that special interests (manufacturers, unions, exporters, importers) succeed in imposing unnecessary clauses or removing important ones, and calls that damaging to industry.",
+      "ref": "Lecture 6 — slide 26"
      },
      {
       "id": "l6q13",
-      "stem": "عميل يقول: «المواصفة الوصفية أدق، فلازم نلتزم بيها حرفيًا في كل تفصيلة». إيه التحفظ الذي تذكره المحاضرة؟",
+      "stem": "A client says: \"Descriptive standards are more precise, so we must follow every detail literally.\" What reservation does the lecture raise?",
       "options": [
-       "المواصفات الوصفية غير قانونية",
-       "المواصفات الوصفية تميل إلى إعاقة الابتكار",
-       "المواصفات الوصفية لا تُستخدم في الصناعة",
-       "المواصفات الوصفية تمنع الجودة"
+       "Descriptive standards are unlawful",
+       "Descriptive standards tend to hinder innovation",
+       "Descriptive standards are not used in industry",
+       "Descriptive standards prevent quality"
       ],
       "correct": 1,
-      "why": "من مشاكل المواصفات في المحاضرة: المواصفات الوصفية (descriptive standards) تميل إلى hindering innovation، أي إعاقة الابتكار.",
-      "ref": "محاضرة 6 — شريحة 26"
+      "why": "Among the problems with standards the lecture notes that descriptive standards tend to hinder innovation.",
+      "ref": "Lecture 6 — slide 26"
      },
      {
       "id": "l6q14",
-      "stem": "إيه الفايدة التي تذكرها المحاضرة للمواصفات من ناحية التصميم والتكلفة؟",
+      "stem": "What benefit of standards does the lecture give in terms of design and cost?",
       "options": [
-       "تمنع استخدام مواد جديدة",
-       "تعمل كبدائل جاهزة لمواصفات التصميم الطويلة وتقلل تكاليف الإنتاج، وتسهل تبادل المكونات",
-       "تلغي الحاجة للمهندس",
-       "ترفع تكلفة الإنتاج لضمان الجودة"
+       "They prevent the use of new materials",
+       "They act as ready-made substitutes for long design specifications and lower production costs, and they ease interchange of components",
+       "They remove the need for the engineer",
+       "They raise production cost to secure quality"
       ],
       "correct": 1,
-      "why": "المحاضرة تعدد فوائد المواصفات: تسهيل تبادل المكونات، وكونها بدائل جاهزة لمواصفات تصميم طويلة، وتقليل تكاليف الإنتاج، لصالح المصنّع والعميل والجمهور.",
-      "ref": "محاضرة 6 — شريحة 22"
+      "why": "The lecture lists the benefits of standards: easier interchange of components, ready-made substitutes for long design specifications, and lower production costs, for manufacturer, client and public.",
+      "ref": "Lecture 6 — slide 22"
      }
     ]
    },
    {
     "id": "p5",
-    "title": "أمثلة: ASME وIEEE",
+    "title": "Examples: ASME and IEEE",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "ASME اتأسست سنة 1880 في نيويورك، وكان موضوعها الأساسي العصر الصناعي الناشئ، واتفق المؤسسون على أن المواصفات الهندسية تضمن السلامة والموثوقية والكفاءة التشغيلية في تصميم الآلات والإنتاج الميكانيكي.",
-       "انفجارا غلايات في مصانع أحذية في ماساتشوستس (بروكتون 1905 ولين 1906) أديا لإصدار الطبعة الأولى من كود الغلايات وأوعية الضغط (BPVC) سنة 1914 ونشرها 1915.",
-       "التقدم في تصنيع الصلب في أواخر القرن التاسع عشر وأوائل العشرين سمح بمبانٍ أعلى، فأُصدرت الطبعة الأولى من مواصفة ASME A17 «الكود الأمريكي لسلامة المصاعد» سنة 1921.",
-       "استخدام الطاقة النووية بدأ في أوائل القرن العشرين، وفي 1963 نشرت ASME الطبعة الأولى من القسم الثالث «أوعية نووية»، واتسع نطاقه بعدها ليغطي معظم مكونات الضغط والتخزين في موقع نووي.",
-       "IEEE: مشروعات المواصفات بتبدأ لما تكون فيه حاجة لتوحيد فكرة أو مفهوم، والفكرة ممكن تكون عامة أو محددة جدًا، ومفيش مواصفة بيتعملها شخص واحد؛ التعاون الجماعي والتوافق مطلوبان."
+       "ASME was founded in 1880 in New York, its main subject being the emerging industrial age, and its founders agreed that engineering standards secure safety, reliability and operating efficiency in machine design and mechanical production.",
+       "Two boiler explosions in shoe factories in Massachusetts (Brockton 1905 and Lynn 1906) led to the first edition of the Boiler and Pressure Vessel Code (BPVC) in 1914, published in 1915.",
+       "Progress in steel manufacture in the late nineteenth and early twentieth centuries allowed taller buildings, and the first edition of ASME A17, the American code for elevator safety, appeared in 1921.",
+       "Nuclear power began in the early twentieth century, and in 1963 ASME published the first edition of Section III, Nuclear Vessels, later widened to cover most pressure and storage components on a nuclear site.",
+       "IEEE: a standards project begins when there is a need to unify an idea or concept, the idea may be general or very specific, and no standard is written by one person; collective cooperation and consensus are required."
       ]
      }
     ],
     "questions": [
      {
       "id": "l6q15",
-      "stem": "إيه الحدثان اللذان أديا لإصدار أول كود BPVC؟",
+      "stem": "Which two events led to the first edition of the BPVC?",
       "options": [
-       "حريق مصنع في نيويورك 1880",
-       "زلزال في كاليفورنيا 1906",
-       "انفجار مفاعل نووي 1963",
-       "انفجارا غلايات في مصانع أحذية في بروكتون 1905 ولين 1906"
+       "A factory fire in New York in 1880",
+       "An earthquake in California in 1906",
+       "A nuclear reactor explosion in 1963",
+       "Boiler explosions in shoe factories in Brockton 1905 and Lynn 1906"
       ],
       "correct": 3,
-      "why": "المحاضرة تذكر انفجاري غلايتين في مصانع أحذية في ماساتشوستس (بروكتون 1905 ولين 1906)، وأدى ذلك لإصدار الطبعة الأولى من كود الغلايات وأوعية الضغط في 1914 ونشره 1915.",
-      "ref": "محاضرة 6 — شريحة 29"
+      "why": "The lecture gives the two boiler explosions in Massachusetts shoe factories (Brockton 1905 and Lynn 1906) as what led to the first edition of the Boiler and Pressure Vessel Code in 1914, published in 1915.",
+      "ref": "Lecture 6 — slide 29"
      },
      {
       "id": "l6q16",
-      "stem": "إيه موضوع مواصفة ASME A17، وإمتى صدرت طبعتها الأولى؟",
+      "stem": "What is the subject of ASME A17, and when did its first edition appear?",
       "options": [
-       "الأوعية النووية، 1963",
-       "الغلايات وأوعية الضغط، 1914",
-       "سلامة المصاعد، 1921",
-       "الأنابيب النفطية، 1930"
+       "Nuclear vessels, 1963",
+       "Boilers and pressure vessels, 1914",
+       "Elevator safety, 1921",
+       "Oil pipelines, 1930"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن التقدم في تصنيع الصلب سمح بمبانٍ أعلى، فأُصدرت الطبعة الأولى من ASME A17 «الكود الأمريكي لسلامة المصاعد» سنة 1921.",
-      "ref": "محاضرة 6 — شريحة 29"
+      "why": "The lecture says progress in steel manufacture allowed taller buildings, and the first edition of ASME A17, the American code for elevator safety, appeared in 1921.",
+      "ref": "Lecture 6 — slide 29"
      },
      {
       "id": "l6q17",
-      "stem": "في دورة حياة مواصفات IEEE، إمتى يبدأ مشروع مواصفة؟",
+      "stem": "In the life cycle of an IEEE standard, when does a standards project begin?",
       "options": [
-       "كل خمس سنوات تلقائيًا",
-       "بعد حدوث حادث كبير فقط",
-       "لما تكون هناك حاجة لتوحيد فكرة أو مفهوم، والفكرة قد تكون عامة أو محددة جدًا",
-       "بقرار من شركة واحدة"
+       "Automatically every five years",
+       "Only after a major accident",
+       "When there is a need to unify an idea or concept, and the idea may be general or very specific",
+       "By decision of a single company"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن مشروعات المواصفات تبدأ عند الحاجة إلى توحيد فكرة أو مفهوم، وأن الفكرة قد تكون عامة أو محددة جدًا، وأن أي مواصفة لا يضعها شخص واحد بل تحتاج تعاونًا جماعيًا وتوافقًا.",
-      "ref": "محاضرة 6 — شريحة 31"
+      "why": "The lecture says standards projects begin when there is a need to unify an idea or concept, that the idea may be general or very specific, and that no standard is written by one person but needs collective cooperation and consensus.",
+      "ref": "Lecture 6 — slide 31"
      },
      {
       "id": "l6q18",
-      "stem": "مهندس يقول: «أنا هكتب مواصفة لشركتي لوحدي وأعتمدها». إيه الملاحظة من محاضرة IEEE؟",
+      "stem": "An engineer says: \"I will write a standard for my company on my own and approve it.\" What is the observation from the IEEE lecture?",
       "options": [
-       "المطلوب شخص واحد سريع القرار",
-       "المواصفات تُطوَّر بواسطة الحكومة فقط",
-       "لا تُطوَّر مواصفة من شخص واحد؛ المطلوب في النهاية تعاون جماعي وتوافق",
-       "المواصفات تُطوَّر بالتصويت السري فقط"
+       "A single fast-deciding person is what is needed",
+       "Standards are developed by government only",
+       "No standard is developed by one person; collective cooperation and consensus are required in the end",
+       "Standards are developed by secret ballot only"
       ],
       "correct": 2,
-      "why": "المحاضرة تنص على أنه لا تُطوَّر أي مواصفة من شخص واحد، وأن التعاون الجماعي والتوافق مطلوبان في النهاية.",
-      "ref": "محاضرة 6 — شريحة 31"
+      "why": "The lecture states that no standard is developed by one person, and that collective cooperation and consensus are required.",
+      "ref": "Lecture 6 — slide 31"
      }
     ]
    }
@@ -720,358 +720,358 @@ export const L2 = [
  },
  {
   "id": "lec7",
-  "no": "محاضرة 7",
-  "title": "القانون في المهنة الهندسية والعقود",
-  "track": "أخلاقيات",
-  "source": "7-Law in engineering profession.pdf — 28 صفحة",
-  "summary": "المحاضرة تشرح ليه المهندس محتاج يعرف القوانين اللي بتحكم مهنته، ونتايج عدم الالتزام، وأنواع القوانين الهندسية، وبعدها تدخل في العقود: وظائفها الأربع، وأنواعها حسب علاقة الإدارة ونموذج السعر وطبيعة العمل، وأخيرًا عقود FIDIC ودفاترها.",
+  "no": "Lecture 7",
+  "title": "Law in the engineering profession, and contracts",
+  "track": "ethics",
+  "source": "7-Law in engineering profession.pdf — 28 slides",
+  "summary": "The lecture explains why an engineer needs to know the laws governing his profession, what follows from non-compliance, and the kinds of engineering law, then turns to contracts: their four functions, their types by management relation, price model and nature of work, and finally FIDIC contracts and their books.",
   "parts": [
    {
     "id": "p1",
-    "title": "ليه المهندس يعرف القانون",
+    "title": "Why an engineer needs to know the law",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "المهندس ومدير الهندسة محتاجان معرفة عملية بالقوانين اللي تأثر على شغلهما عشان يتبعوا اللوائح، ويبقوا ملتزمين بالمراسيم الحكومية، ويعرفوا أنهي تصاريح مطلوبة وفي أي ظروف.",
-       "نتايج عدم الالتزام: غرامات مالية كبيرة ودعاوى مدنية، وفقدان الترخيص، وتشويه سمعة علني.",
-       "النتايج المحتملة بالتحديد: لوم مهني (وقد يشمل تخفيض الدرجة أو فقدان العمل)، وسحب الترخيص من الجهة التنظيمية، وغرامات ثقيلة، ومسؤولية قانونية بدعوى قضائية حسب حجم المخالفة."
+       "The engineer and the engineering manager need practical knowledge of the laws that affect their work, so as to follow the regulations, stay compliant with government decrees, and know which permits are required and under what conditions.",
+       "The consequences of non-compliance: heavy fines and civil suits, loss of licence, and public damage to reputation.",
+       "The specific possible consequences: professional censure (which may include a reduced grade or loss of the job), withdrawal of the licence by the regulatory body, heavy fines, and legal liability in a lawsuit according to the size of the violation."
       ]
      }
     ],
     "questions": [
      {
       "id": "l7q1",
-      "stem": "مهندس بيدير مشروع وبدأ التنفيذ قبل استخراج تصريح إلزامي، لأنه «ما كانش يعرف إن التصريح مطلوب في الحالة دي». إيه الفايدة التي تذكرها المحاضرة من معرفة القوانين؟",
+      "stem": "An engineer running a project starts construction before obtaining a mandatory permit, because he \"did not know a permit was needed in this case\". Which benefit of knowing the law does the lecture give?",
       "options": [
-       "معرفة أسعار المواد",
-       "معرفة أي تصاريح مطلوبة وفي أي ظروف، إلى جانب اتباع اللوائح والالتزام بالمراسيم الحكومية",
-       "معرفة مواعيد الإجازات",
-       "معرفة عدد العمال المطلوب"
+       "Knowing material prices",
+       "Knowing which permits are required and under what conditions, along with following the regulations and complying with government decrees",
+       "Knowing holiday dates",
+       "Knowing how many workers are needed"
       ],
       "correct": 1,
-      "why": "المحاضرة تعدد أسباب حاجة المهندس ومدير الهندسة للمعرفة العملية بالقوانين: اتباع اللوائح، والالتزام بالمراسيم الحكومية، ومعرفة التصاريح المطلوبة وظروفها.",
-      "ref": "محاضرة 7 — شريحة 4"
+      "why": "The lecture lists the reasons the engineer and the engineering manager need practical legal knowledge: following regulations, complying with government decrees, and knowing the required permits and their conditions.",
+      "ref": "Lecture 7 — slide 4"
      },
      {
       "id": "l7q2",
-      "stem": "شركة اكتشفت أن مهندسًا يعمل عندها خالف قانون الهندسة. إيه النتائج التي تذكرها المحاضرة؟",
+      "stem": "A company discovers that one of its engineers has broken the engineering law. What consequences does the lecture give?",
       "options": [
-       "لوم مهني قد يصل لتخفيض الدرجة أو فقدان العمل، وسحب الترخيص، وغرامات ثقيلة، ومسؤولية قانونية بدعوى قضائية",
-       "لا شيء ما دام الضرر لم يقع",
-       "تعويض العميل فقط",
-       "إنذار شفهي فقط"
+       "Professional censure that may reach a reduced grade or loss of the job, withdrawal of the licence, heavy fines, and legal liability in a lawsuit",
+       "Nothing, as long as no harm occurred",
+       "Compensating the client only",
+       "A verbal warning only"
       ],
       "correct": 0,
-      "why": "المحاضرة تعدد النتائج: الغرامات المالية والدعاوى المدنية وفقدان الترخيص وتشويه السمعة، ثم تفصّل: لوم مهني (تخفيض درجة أو فقدان عمل)، سحب الترخيص، غرامات ثقيلة، ومسؤولية قانونية.",
-      "ref": "محاضرة 7 — شريحة 5"
+      "why": "The lecture lists fines, civil suits, loss of licence and public damage to reputation, then breaks them down: professional censure (a reduced grade or loss of the job), withdrawal of the licence, heavy fines, and legal liability.",
+      "ref": "Lecture 7 — slide 5"
      },
      {
       "id": "l7q3",
-      "stem": "أي مجموعة تمثل «أنواع القوانين الهندسية» كما تعرضها المحاضرة؟",
+      "stem": "Which set represents the kinds of engineering law as the lecture presents them?",
       "options": [
-       "عقود، وملكية فكرية، وقوانين مكان العمل (التوظيف والسلامة والصحة والتمييز والإجازة المرضية وحقوق العمال)، ونتائج عدم الالتزام، والضرر (tort)",
-       "لوائح النقابة فقط",
-       "قوانين الأسرة والميراث فقط",
-       "قوانين المرور والضرائب والجنسية"
+       "Contracts, intellectual property, workplace law (employment, safety and health, discrimination, sick leave, workers' rights), the consequences of non-compliance, and tort",
+       "Syndicate bylaws only",
+       "Family and inheritance law only",
+       "Traffic, tax and nationality law"
       ],
       "correct": 0,
-      "why": "المحاضرة تعدد أنواع القوانين الهندسية: العقود، والملكية الفكرية، ومكان العمل (التوظيف، السلامة والصحة، التمييز، الإجازة المرضية، حقوق العمال)، ونتائج عدم الالتزام، والضرر الناتج عن الإهمال.",
-      "ref": "محاضرة 7 — شرائح 8–9"
+      "why": "The lecture lists the kinds of engineering law: contracts, intellectual property, workplace (employment, safety and health, discrimination, sick leave, workers' rights), the consequences of non-compliance, and tort arising from negligence.",
+      "ref": "Lecture 7 — slides 8-9"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "الضرر والقوانين الداخلية",
+    "title": "Tort and internal rules",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "بعض القوانين تُطبق داخليًا في المؤسسة الهندسية: تعارض المصالح، والسرية، والإبلاغ عن المخالفات، وغيرها.",
-       "الضرر (tort): إصابات مدنية ناتجة عن الإهمال، والمحاكم بتقيس الأضرار الناتجة عنها بمبالغ مالية، يعني مسؤولية (liability)."
+       "Some laws apply internally within an engineering organisation: conflict of interest, confidentiality, whistleblowing and the like.",
+       "Tort: civil injuries arising from negligence, where the courts measure the resulting damages in money, which means liability."
       ]
      }
     ],
     "questions": [
      {
       "id": "l7q4",
-      "stem": "عميل رفع دعوى بسبب إهمال مهندس أدى لتشقق مبنى، والمحكمة قدرت التعويض بمبلغ مالي. إيه التصنيف الأدق من محاضرة القانون؟",
+      "stem": "A client sues because an engineer's negligence cracked a building, and the court assesses compensation in money. What is the accurate classification from the law lecture?",
       "options": [
-       "تعارض مصالح",
-       "مخالفة سرية",
-       "ضرر (tort) ناتج عن الإهمال، ويُقاس بأضرار مالية، أي مسؤولية",
-       "إبلاغ عن مخالفات"
+       "A conflict of interest",
+       "A confidentiality violation",
+       "A tort arising from negligence, measured in money damages, which means liability",
+       "Whistleblowing"
       ],
       "correct": 2,
-      "why": "المحاضرة تعرّف الضرر بأنه إصابات مدنية ناتجة عن الإهمال، وأن المحاكم تقيس الأضرار الناتجة عنها بمبالغ مالية، أي المسؤولية.",
-      "ref": "محاضرة 7 — شريحة 9"
+      "why": "The lecture defines tort as civil injuries arising from negligence, with courts measuring the resulting damages in money, that is, liability.",
+      "ref": "Lecture 7 — slide 9"
      },
      {
       "id": "l7q5",
-      "stem": "أي بند من التالي يُعد من القوانين المطبقة داخليًا في المؤسسة الهندسية كما تذكر المحاضرة؟",
+      "stem": "Which of the following counts as an internally applied rule in an engineering organisation, as the lecture describes?",
       "options": [
-       "قانون العمل المصري",
-       "تعارض المصالح والسرية والإبلاغ عن المخالفات",
-       "قانون البيئة 4 لسنة 1994",
-       "قانون التحكيم"
+       "The Egyptian labour law",
+       "Conflict of interest, confidentiality and whistleblowing",
+       "Environment Law 4 of 1994",
+       "The arbitration law"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن بعض القوانين تُطبق داخليًا مثل تعارض المصالح والسرية والإبلاغ عن المخالفات، بينما القوانين الأخرى (العمل والبيئة والتحكيم) قوانين دولة.",
-      "ref": "محاضرة 7 — شريحة 7"
+      "why": "The lecture says some laws apply internally, such as conflict of interest, confidentiality and whistleblowing, while others (labour, environment, arbitration) are state laws.",
+      "ref": "Lecture 7 — slide 7"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "العقود: ليه ووظائفها",
+    "title": "Contracts: why they matter and what they do",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "شركات الهندسة بتشتغل مع عملاء، والمشروعات اللي بتقدم فيها خدماتها لازم تتضمن شكلًا من أشكال العقد. والعقود أساس شغل المهندس، وهي وثائق ملزمة قانونًا.",
-       "فهم أساسيات قانون العقود ضروري لحماية حقوق المهندس والتزاماته، ويساعد في تجنب الدعاوى بسبب خرق العقد غير المقصود.",
-       "50% من نجاح المشروع بيُعزى للتحضير الدقيق في مفاوضات العقد، و50% التانية بتحددها إدارة تنفيذ عقود المشروع.",
-       "العقد اتفاق بين شخص أو شركة على شروط وأحكام محددة قابلة للتنفيذ قانونًا، وفيه تُحدد المسؤوليات والالتزامات ويوافق عليها الطرفان."
+       "Engineering firms work with clients, and the projects on which they offer their services must involve some form of contract. Contracts are the basis of the engineer's work and are legally binding documents.",
+       "Understanding the basics of contract law is essential to protecting the engineer's rights and obligations and helps avoid suits over unintended breach.",
+       "Fifty per cent of a project's success is attributed to careful preparation in contract negotiation, and the other fifty per cent is determined by managing the execution of the project contracts.",
+       "A contract is an agreement between a person or company on specified terms and conditions that are legally enforceable, in which responsibilities and obligations are defined and agreed by both parties."
       ]
      },
      {
       "k": "p",
-      "text": "وظائف العقد الهندسي الأربع:"
+      "text": "The four functions of an engineering contract:"
      },
      {
       "k": "bullets",
       "items": [
-       "1) نطاق العمل: يوضح ما هو متوقع من المهندس المتعاقد، ويُفصّل كل مهمة وموعدها، ورؤية المشروع والهدف النهائي، والأجزاء التي لا يتولاها المهندس.",
-       "2) فترة الأداء: الإطار الزمني المتوقع وموعد نهائي للإنجاز الكامل. وبما أن الشركات عادة تدفع في البداية، فمن المهم تحديد المواعيد.",
-       "3) الدفع: متى تُستلم المدفوعات، ومن مَن، وبكم، وتعليمات إصدار الفواتير؛ والمشروعات الطويلة تُدفع على أقساط عند مراحل محددة يجب بيانها.",
-       "4) الإنهاء: بنود تحدد كيف ولأي أسباب يمكن للمقاول أو العميل إنهاء الاتفاق، مثل ظروف تمنع التقدم أو الإنجاز، أو الكوارث الطبيعية، أو إخلال أحد الطرفين، مع تحديد كيفية التعامل مع ذلك."
+       "1) Scope of work: it shows what is expected of the contracting engineer, detailing each task and its date, the project vision and final goal, and the parts the engineer does not take on.",
+       "2) Performance period: the expected time frame and the deadline for full completion. Since firms usually pay at the start, fixing dates matters.",
+       "3) Payment: when payments are received, from whom, in what amount, and the instructions for issuing invoices; long projects are paid in instalments at stated milestones.",
+       "4) Termination: clauses setting out how and for what reasons the contractor or client may end the agreement, such as circumstances preventing progress or completion, natural disasters, or breach by one party, with the handling spelled out."
       ]
      }
     ],
     "questions": [
      {
       "id": "l7q6",
-      "stem": "مدير يقول: «العقد مجرد إجراء شكلي، الشغل هو المهم». إيه الملاحظة التي تذكرها المحاضرة؟",
+      "stem": "A manager says: \"The contract is a formality, the work is what matters.\" What observation does the lecture make?",
       "options": [
-       "العقد لا يؤثر على النجاح",
-       "العقد يُكتب بعد التنفيذ",
-       "العقد مهم للعميل فقط",
-       "العقود أساس عمل المهندس ووثائق ملزمة قانونًا، وفهمها يحمي الحقوق والالتزامات ويجنب دعاوى خرق العقد، و50% من نجاح المشروع يعود للتحضير في المفاوضات"
+       "The contract does not affect success",
+       "The contract is written after execution",
+       "The contract matters only to the client",
+       "Contracts are the basis of the engineer's work and legally binding, understanding them protects rights and obligations and avoids breach suits, and half of project success comes from preparation in negotiation"
       ],
       "correct": 3,
-      "why": "المحاضرة تصف العقود بأنها أساس عمل المهندس ووثائق ملزمة قانونًا، وأن فهم أساسياتها ضروري لحماية الحقوق والالتزامات وتجنب الدعاوى، وأن نصف نجاح المشروع يعود للتحضير في المفاوضات والنصف الآخر لإدارة التنفيذ.",
-      "ref": "محاضرة 7 — شريحة 11"
+      "why": "The lecture describes contracts as the basis of the engineer's work and legally binding documents, says understanding them is essential to protecting rights and obligations and avoiding suits, and attributes half of project success to preparation in negotiation and half to managing execution.",
+      "ref": "Lecture 7 — slide 11"
      },
      {
       "id": "l7q7",
-      "stem": "عقد لا يذكر الأجزاء التي لا يتولاها المهندس، ولا مواعيد المهام. أي وظيفة من وظائف العقد ناقصة؟",
+      "stem": "A contract does not say which parts the engineer is not taking on, and gives no dates for the tasks. Which function of the contract is missing?",
       "options": [
-       "الإنهاء فقط",
-       "فترة الأداء فقط",
-       "الدفع فقط",
-       "نطاق العمل"
+       "Termination only",
+       "Performance period only",
+       "Payment only",
+       "Scope of work"
       ],
       "correct": 3,
-      "why": "وظيفة نطاق العمل تشمل بيان كل مهمة ومواعيدها، ورؤية المشروع وهدفه، وتحديد الأجزاء التي لا يتولاها المهندس. غياب ذلك يجعل النطاق غير واضح.",
-      "ref": "محاضرة 7 — شريحة 14"
+      "why": "The scope of work function includes stating each task and its date, the project vision and goal, and the parts the engineer does not take on. Without them the scope is unclear.",
+      "ref": "Lecture 7 — slide 14"
      },
      {
       "id": "l7q8",
-      "stem": "مشروع طويل الأمد، والعقد لا يحدد المراحل التي تُدفع عندها الأقساط. أي وظيفة ناقصة، وما الخطر؟",
+      "stem": "A long project, and the contract does not state the milestones at which instalments fall due. Which function is missing, and what is the risk?",
       "options": [
-       "وظيفة الدفع، والخطر هو غياب تنظيم استلام المدفوعات في مواعيدها ومراحلها",
-       "وظيفة فترة الأداء، والخطر هو التأخير",
-       "وظيفة نطاق العمل، والخطر هو زيادة الأعمال",
-       "وظيفة الإنهاء، والخطر هو توقف المشروع"
+       "Payment, and the risk is losing the organised receipt of payments at their dates and stages",
+       "Performance period, and the risk is delay",
+       "Scope of work, and the risk is extra work",
+       "Termination, and the risk is the project stopping"
       ],
       "correct": 0,
-      "why": "المحاضرة تذكر أن العقد يحدد متى تُستلم المدفوعات ومن مَن وبكم وتعليمات الفواتير، وأن المشروعات الطويلة تُدفع على أقساط عند مراحل محددة يجب أن يوضحها العقد.",
-      "ref": "محاضرة 7 — شريحة 15"
+      "why": "The lecture says the contract sets when payments are received, from whom, in what amount, and the invoicing instructions, and that long projects are paid in instalments at stated milestones the contract must set out.",
+      "ref": "Lecture 7 — slide 15"
      },
      {
       "id": "l7q9",
-      "stem": "أي مجموعة تعتبر أسبابًا صحيحة لإنهاء العقد كما تذكر المحاضرة؟",
+      "stem": "Which set counts as valid reasons to terminate a contract as the lecture gives them?",
       "options": [
-       "تغيير مدير المشروع",
-       "ظروف تمنع تقدم المشروع أو إنجازه، والكوارث الطبيعية، والإخلال بالعقد من أحد الطرفين",
-       "ارتفاع أسعار المواد",
-       "رغبة العميل في تغيير المقاول فقط"
+       "A change of project manager",
+       "Circumstances preventing the project's progress or completion, natural disasters, and breach by one of the parties",
+       "Rising material prices",
+       "The client simply wanting a different contractor"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر ضمن الأسباب الصحيحة للإنهاء: ظروف تمنع تقدم المشروع أو إنجازه، والكوارث الطبيعية، والإخلال أو التخلف من أحد الطرفين مع بيان كيفية التعامل.",
-      "ref": "محاضرة 7 — شريحة 15"
+      "why": "The lecture gives among the valid reasons: circumstances preventing progress or completion, natural disasters, and breach or default by one party, with the handling stated.",
+      "ref": "Lecture 7 — slide 15"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "أنواع العقود",
+    "title": "Types of contract",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "حسب علاقة الإدارة: عقود من الباطن (subcontracts) لأعمال أو بنود متخصصة لا يملك المقاول الرئيسي خبرة كافية فيها، وعقود داخلية (internal contracts) يكون فيها صاحب العمل والمقاول في نفس المؤسسة.",
-       "حسب نموذج السعر: مبلغ مقطوع (lump-sum) بسعر ثابت محدد مقدمًا، مع قابلية مالية للعميل لكنه يحتاج نطاقًا واضحًا ويحمل مخاطرة للمقاول لو تغير النطاق.",
-       "سعر الوحدة (unit price) بسعر لكل وحدة عمل مثل المتر المكعب من الخرسانة، والإجمالي يتحدد بالكميات الفعلية، ويناسب المشروعات التي تكون كمياتها غير مؤكدة في البداية.",
-       "التكلفة زائد (cost-plus): العميل يعوّض كل تكاليف المشروع من عمالة ومواد، زائد أتعاب ثابتة أو نسبة أو متغيرة، وده مرن للنطاقات غير الواضحة لكنه قد يحمل مخاطرة مالية أعلى للعميل.",
-       "الوقت والمواد (T&M): الدفع على أساس الساعات الفعلية وتكلفة المواد، مرن جدًا للأعمال غير المعروفة أو المتغيرة، لكنه يحتاج متابعة ورقابة دقيقة.",
-       "حسب طبيعة العمل: تسليم مفتاح (turnkey) لكل الأعمال من إنشاء وهندسة وشراء معدات وتنفيذ، وهندسة وشراء وتنفيذ (EPC) اللي كثير ما ينتج عقد تسليم مفتاح بمبلغ مقطوع (LSTK)، وبناء وتشغيل وتحويل (BOT) ثم BOOT بنقل الملكية بعد التشغيل، والشراكة بين القطاعين العام والخاص (PPP)."
+       "By management relation: subcontracts for specialised works or items the main contractor lacks the expertise for, and internal contracts where the employer and the contractor sit in the same organisation.",
+       "By price model: lump-sum at a fixed price set in advance, financially convenient for the client but needing a clear scope and carrying risk for the contractor if the scope changes.",
+       "Unit price at a rate per unit of work such as a cubic metre of concrete, with the total set by the actual quantities, suited to projects whose quantities are uncertain at the start.",
+       "Cost-plus: the client reimburses every project cost of labour and materials, plus a fixed, percentage or variable fee, flexible for unclear scopes but carrying higher financial risk for the client.",
+       "Time and materials: payment on actual hours and the cost of materials, very flexible for unknown or changing work, but needing close monitoring and control.",
+       "By nature of work: turnkey for all works from construction, engineering, equipment purchase and execution; engineering, procurement and construction (EPC), which often produces a lump-sum turnkey contract (LSTK); build-operate-transfer (BOT), then BOOT with ownership transferred after operation; and public-private partnership (PPP)."
       ]
      }
     ],
     "questions": [
      {
       "id": "l7q10",
-      "stem": "مقاول رئيسي أسند أعمال التكييف المركزي لشركة متخصصة لأنه لا يملك الخبرة الكافية. إيه نوع العقد؟",
+      "stem": "A main contractor hands the central air-conditioning works to a specialist firm because he lacks the expertise. What kind of contract is that?",
       "options": [
-       "عقد تكلفة زائد",
-       "عقد داخلي",
-       "عقد تسليم مفتاح",
-       "عقد من الباطن (subcontract)، لأنه لأعمال ذات طبيعة متخصصة لا يملك المقاول الرئيسي خبرة كافية فيها"
+       "A cost-plus contract",
+       "An internal contract",
+       "A turnkey contract",
+       "A subcontract, because it covers specialised works the main contractor lacks the expertise for"
       ],
       "correct": 3,
-      "why": "المحاضرة تذكر أن عقود الباطن تُستخدم عادة لأعمال أو بنود ذات طبيعة متخصصة أو خاصة بصناعة معينة لا يملك المقاول الرئيسي خبرة كافية فيها.",
-      "ref": "محاضرة 7 — شريحة 18"
+      "why": "The lecture says subcontracts are usually used for works or items of a specialised nature, or specific to an industry, where the main contractor lacks sufficient expertise.",
+      "ref": "Lecture 7 — slide 18"
      },
      {
       "id": "l7q11",
-      "stem": "مشروع بكميات أعمال غير مؤكدة في البداية، والعميل يريد الدفع على أساس الكميات الفعلية لكل بند. أي نموذج سعر يناسب؟",
+      "stem": "A project whose quantities are uncertain at the start, and the client wants to pay on the actual quantity of each item. Which price model fits?",
       "options": [
-       "التكلفة زائد",
-       "سعر الوحدة (unit price)",
-       "المبلغ المقطوع (lump-sum)",
-       "الوقت والمواد"
+       "Cost-plus",
+       "Unit price",
+       "Lump-sum",
+       "Time and materials"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن عقد سعر الوحدة يحدد سعرًا لكل وحدة عمل، وأن الإجمالي يتحدد بالكميات الفعلية، وأنه مناسب عندما تكون الكميات غير مؤكدة في البداية.",
-      "ref": "محاضرة 7 — شريحة 19"
+      "why": "The lecture says a unit price contract sets a rate per unit of work and the total is set by the actual quantities, which suits cases where quantities are uncertain at the start.",
+      "ref": "Lecture 7 — slide 19"
      },
      {
       "id": "l7q12",
-      "stem": "مشروع نطاقه غير واضح، والعميل وافق أن يتحمل كل التكاليف الفعلية مع أتعاب إضافية للمقاول. إيه النموذج، وإيه مخاطرته الرئيسية؟",
+      "stem": "A project with an unclear scope where the client agrees to bear all actual costs plus a fee for the contractor. What is the model and its main risk?",
       "options": [
-       "عقد التكلفة زائد، ومخاطرته أن العميل قد يتحمل مخاطرة مالية أعلى",
-       "عقد سعر وحدة، ومخاطرته الكميات",
-       "عقد مبلغ مقطوع، ومخاطرته على العميل أن السعر مرتفع",
-       "عقد وقت ومواد، ومخاطرته قلة المرونة"
+       "Cost-plus, and the risk is that the client may carry higher financial risk",
+       "Unit price, and the risk is quantities",
+       "Lump-sum, and the risk to the client is a high price",
+       "Time and materials, and the risk is little flexibility"
       ],
       "correct": 0,
-      "why": "المحاضرة تعرّف عقد التكلفة زائد بأن العميل يعوّض كل تكاليف المشروع زائد أتعاب، وأنه يوفر مرونة للنطاقات غير الواضحة لكنه قد يحمل مخاطرة مالية أعلى للعميل.",
-      "ref": "محاضرة 7 — شريحة 20"
+      "why": "The lecture defines cost-plus as the client reimbursing every project cost plus a fee, flexible for unclear scopes but carrying higher financial risk for the client.",
+      "ref": "Lecture 7 — slide 20"
      },
      {
       "id": "l7q13",
-      "stem": "عقد EPC مع تسليم مفتاح بمبلغ مقطوع (LSTK) معناه إيه؟",
+      "stem": "What does an EPC contract with a lump-sum turnkey (LSTK) delivery mean?",
       "options": [
-       "العميل يدير التصميم والمقاول ينفذ",
-       "المقاول يتولى الهندسة والشراء والتنفيذ ويسلم مشروعًا جاهزًا للتشغيل، بمبلغ مقطوع",
-       "المقاول ينفذ الأعمال المدنية فقط",
-       "المقاول يشغل المشروع 20 سنة ثم ينقل الملكية"
+       "The client manages design and the contractor executes",
+       "The contractor takes on engineering, procurement and construction and hands over a project ready to operate, at a lump sum",
+       "The contractor does the civil works only",
+       "The contractor operates the project for 20 years and then transfers ownership"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن عقد EPC شامل يتولى فيه المقاول كل المراحل من التصميم الهندسي وشراء المواد إلى التنفيذ، وأنه كثيرًا ما ينتج عقد تسليم مفتاح بمبلغ مقطوع (LSTK) يسلم مشروعًا جاهزًا للتشغيل.",
-      "ref": "محاضرة 7 — شريحة 21"
+      "why": "The lecture says an EPC contract has the contractor take on every stage from engineering design and material purchase to execution, and that it often produces a lump-sum turnkey contract delivering a project ready to operate.",
+      "ref": "Lecture 7 — slide 21"
      },
      {
       "id": "l7q14",
-      "stem": "في مشروع BOT، إيه الفرق عن BOOT؟",
+      "stem": "In a BOT project, what is the difference from BOOT?",
       "options": [
-       "BOOT أقصر مدة من BOT دائمًا",
-       "الاتنان لا يتضمنان نقل الملكية",
-       "BOOT يشمل الملكية خلال مرحلة التشغيل، أما BOT فيبني ويشغل ثم ينقل الملكية",
-       "BOT يشمل الملكية وBOOT لا"
+       "BOOT is always shorter than BOT",
+       "Neither includes a transfer of ownership",
+       "BOOT includes ownership during the operating stage, while BOT builds, operates and then transfers ownership",
+       "BOT includes ownership and BOOT does not"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن BOT نموذج تمويل يبني فيه كيان خاص مرفقًا ويشغله مدة محددة ثم ينقل الملكية للحكومة أو القطاع العام، وأن BOOT مشابه لكنه يشمل الملكية خلال مرحلة التشغيل.",
-      "ref": "محاضرة 7 — شريحة 21"
+      "why": "The lecture says BOT is a financing model in which a private entity builds and operates a facility for a set period and then transfers ownership to government or the public sector, and that BOOT is similar but includes ownership during the operating stage.",
+      "ref": "Lecture 7 — slide 21"
      }
     ]
    },
    {
     "id": "p5",
-    "title": "عقود FIDIC",
+    "title": "FIDIC contracts",
     "blocks": [
      {
       "k": "p",
-      "text": "الاتحاد الدولي للمهندسين الاستشاريين (FIDIC) منظمة مواصفات دولية لتكنولوجيا الإنشاء والهندسة الاستشارية، وبتنشر عقودًا دولية ووثائق ممارسات تجارية تُستخدم عالميًا. ونشرت شروط عقد مختلفة حسب ظروف الأعمال."
+      "text": "The International Federation of Consulting Engineers (FIDIC) is an international standards organisation for construction technology and consulting engineering, publishing international contracts and business practice documents used worldwide. It has published different contract conditions to suit different business circumstances."
      },
      {
       "k": "bullets",
       "items": [
-       "الكتاب الأحمر، ويرجع إلى 1957، يغطي أعمال البناء والهندسة التي يصممها صاحب العمل.",
-       "الكتاب الأصفر يغطي حالة التصميم والتنفيذ (design-build) حيث يصمم المقاول الأعمال الميكانيكية والكهربائية والبناء والهندسة.",
-       "الكتاب الفضي يغطي المشروعات التي تتبع أسلوب الهندسة والشراء والتنفيذ (EPC) والتسليم المفتاح.",
-       "الكتاب الأخضر عمل صيغة قصيرة للعقد.",
-       "العقود بتوفر إرشادًا لبنود خاصة بالمشروع تُستخدم فيها الشروط الخاصة (Particular Conditions)، لكن فيه بنود غير خاصة بمشروع معين ولا يجب تعديلها، منها: دور وسلطة المهندس (الإشراف والتفتيش، إصدار الشهادات، تقييم التغييرات، تقييم المطالبات الزمنية والمالية والرد عليها، متابعة برنامج المقاول)، والمسؤولية عن الأخطاء في الرسومات أو المواصفات أو متطلبات صاحب العمل، والمسؤولية عن توفير الوصول للموقع، والمسؤولية عن الحصول على التصاريح والموافقات، والمسؤولية عن الظروف المادية غير المتوقعة، وظروف العمل، والتأخيرات بسبب السلطات، ومسؤولية العيوب بما فيها العيوب الخفية، وإجراءات تسوية المنازعات."
+       "The Red Book, dating from 1957, covers building and engineering works designed by the employer.",
+       "The Yellow Book covers the design-build case where the contractor designs the mechanical, electrical and building and engineering works.",
+       "The Silver Book covers projects following engineering, procurement and construction (EPC) and turnkey.",
+       "The Green Book provides a short form of contract.",
+       "The contracts give guidance on project-specific clauses through Particular Conditions, but some clauses are not project-specific and should not be altered, among them: the role and authority of the engineer (supervision and inspection, issuing certificates, evaluating variations, evaluating and responding to time and money claims, following the contractor's programme); responsibility for errors in drawings, specifications or employer requirements; responsibility for providing access to the site; responsibility for obtaining permits and approvals; responsibility for unforeseeable physical conditions; working conditions; delays caused by authorities; liability for defects including latent defects; and dispute settlement procedures."
       ]
      }
     ],
     "questions": [
      {
       "id": "l7q15",
-      "stem": "مشروع يصمم فيه صاحب العمل الأعمال، والمقاول ينفذ. أي كتاب FIDIC يناسب؟",
+      "stem": "A project where the employer designs the works and the contractor executes them. Which FIDIC book fits?",
       "options": [
-       "الكتاب الأحمر (Red Book)",
-       "الكتاب الأخضر (Green Book)",
-       "الكتاب الفضي (Silver Book)",
-       "الكتاب الأصفر (Yellow Book)"
+       "The Red Book",
+       "The Green Book",
+       "The Silver Book",
+       "The Yellow Book"
       ],
       "correct": 0,
-      "why": "المحاضرة تذكر أن الكتاب الأحمر، الذي يعود إلى 1957، يغطي أعمال البناء والهندسة التي يصممها صاحب العمل. والكتاب الأصفر للتصميم والتنفيذ، والفضي لـ EPC والتسليم المفتاح، والأخضر صيغة قصيرة.",
-      "ref": "محاضرة 7 — شريحة 24"
+      "why": "The lecture says the Red Book, dating from 1957, covers building and engineering works designed by the employer; the Yellow Book is for design-build, the Silver for EPC and turnkey, and the Green is a short form.",
+      "ref": "Lecture 7 — slide 24"
      },
      {
       "id": "l7q16",
-      "stem": "مشروع EPC بتسليم مفتاح. أي كتاب FIDIC يغطيه؟",
+      "stem": "An EPC turnkey project. Which FIDIC book covers it?",
       "options": [
-       "الكتاب الأصفر",
-       "الكتاب الأحمر",
-       "الكتاب الفضي (Silver Book)",
-       "الكتاب الأخضر"
+       "The Yellow Book",
+       "The Red Book",
+       "The Silver Book",
+       "The Green Book"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن الكتاب الفضي يغطي المشروعات التي تتبع أسلوب الهندسة والشراء والتنفيذ (EPC) والتسليم المفتاح.",
-      "ref": "محاضرة 7 — شريحة 24"
+      "why": "The lecture says the Silver Book covers projects following engineering, procurement and construction (EPC) and turnkey.",
+      "ref": "Lecture 7 — slide 24"
      },
      {
       "id": "l7q17",
-      "stem": "مشروع صغير يحتاج صيغة عقد قصيرة. أي كتاب FIDIC؟",
+      "stem": "A small project needs a short form of contract. Which FIDIC book?",
       "options": [
-       "الكتاب الأصفر",
-       "الكتاب الأخضر (Green Book)",
-       "الكتاب الأحمر",
-       "الكتاب الفضي"
+       "The Yellow Book",
+       "The Green Book",
+       "The Red Book",
+       "The Silver Book"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن الكتاب الأخضر عمل صيغة قصيرة للعقد.",
-      "ref": "محاضرة 7 — شريحة 24"
+      "why": "The lecture says the Green Book provides a short form of contract.",
+      "ref": "Lecture 7 — slide 24"
      },
      {
       "id": "l7q18",
-      "stem": "أي بند من التالي يذكره المحاضرة كبند غير خاص بمشروع معين ولا يجب تعديله في عقود FIDIC؟",
+      "stem": "Which of the following does the lecture give as a clause that is not project-specific and should not be altered in FIDIC contracts?",
       "options": [
-       "مدة الضمان للطلمبات فقط",
-       "سعر المتر المكعب من الخرسانة",
-       "اسم المقاول الفرعي",
-       "دور وسلطة المهندس، والمسؤولية عن الظروف المادية غير المتوقعة، ومسؤولية العيوب بما فيها الخفية"
+       "The warranty period for pumps only",
+       "The price per cubic metre of concrete",
+       "The name of the subcontractor",
+       "The role and authority of the engineer, responsibility for unforeseeable physical conditions, and liability for defects including latent ones"
       ],
       "correct": 3,
-      "why": "المحاضرة تعدد البنود غير الخاصة بمشروع معين التي لا يجب تعديلها: دور وسلطة المهندس، والمسؤولية عن الأخطاء في الرسومات، والوصول للموقع، والتصاريح، والظروف المادية غير المتوقعة، وظروف العمل، والتأخيرات بسبب السلطات، ومسؤولية العيوب بما فيها الخفية، وإجراءات تسوية المنازعات.",
-      "ref": "محاضرة 7 — شرائح 25–26"
+      "why": "The lecture lists the non-project-specific clauses that should not be altered: the engineer's role and authority, responsibility for errors in drawings, site access, permits, unforeseeable physical conditions, working conditions, delays by authorities, defect liability including latent defects, and dispute settlement procedures.",
+      "ref": "Lecture 7 — slides 25-26"
      },
      {
       "id": "l7q19",
-      "stem": "في عقد FIDIC، مين اللي بيفحص الأعمال ويصدر الشهادات ويقيّم التغييرات والمطالبات؟",
+      "stem": "In a FIDIC contract, who inspects the works, issues certificates and evaluates variations and claims?",
       "options": [
-       "المورد",
-       "المحكمة",
-       "المقاول",
-       "المهندس، حسب دوره وسلطته في العقد (أو ممثل صاحب العمل حيث لا ينطبق)"
+       "The supplier",
+       "The court",
+       "The contractor",
+       "The engineer, through the role and authority the contract gives him (or the employer's representative where that does not apply)"
       ],
       "correct": 3,
-      "why": "المحاضرة تذكر ضمن دور وسلطة المهندس: الإشراف أو التفتيش على الأعمال، وإصدار الشهادات، وتقييم التغييرات، وتقييم المطالبات الزمنية والمالية والرد عليها، ومتابعة برنامج المقاول.",
-      "ref": "محاضرة 7 — شريحة 25"
+      "why": "The lecture lists under the engineer's role and authority: supervising or inspecting the works, issuing certificates, evaluating variations, evaluating and responding to time and money claims, and following the contractor's programme.",
+      "ref": "Lecture 7 — slide 25"
      }
     ]
    }
@@ -1079,320 +1079,320 @@ export const L2 = [
  },
  {
   "id": "lec8",
-  "no": "محاضرة 8",
-  "title": "التحكيم والتقاضي والمسؤولية",
-  "track": "أخلاقيات",
-  "source": "8-Arbitration, litigation & liability.pdf — 34 صفحة",
-  "summary": "المحاضرة تبدأ بأسباب فشل المشروعات والنزاعات، وطرق حل النزاع (تفاوض، وساطة، تحكيم، تقاضي)، والفرق بين التحكيم والتقاضي، ودور التحقيق الهندسي كدليل فني، وبعدها المسؤولية المدنية والجنائية للمهندس ونطاق كل واحدة.",
+  "no": "Lecture 8",
+  "title": "Arbitration, litigation and liability",
+  "track": "ethics",
+  "source": "8-Arbitration, litigation & liability.pdf — 34 slides",
+  "summary": "The lecture starts from why projects fail and disputes arise, then the ways of resolving a dispute (negotiation, mediation, arbitration, litigation), the difference between arbitration and litigation, the role of the forensic engineering investigation as technical evidence, and finally the engineer's civil and criminal liability and the scope of each.",
   "parts": [
    {
     "id": "p1",
-    "title": "الفشل والنزاعات وطرق حلها",
+    "title": "Failure, disputes and how they are resolved",
     "blocks": [
      {
       "k": "p",
-      "text": "فشل المشروعات الهندسية بينتج من تركيبة عوامل: تواصل ضعيف، وتخطيط غير كافٍ، وتجاوز الميزانية، وأخطاء فنية مثل اختيار المواد وعيوب التصميم ونقص الصيانة. وده ممكن يؤدي لكوارث زي انهيار إنشاءات أو غرق سفن أو كوارث نووية."
+      "text": "Engineering project failure comes from a combination of factors: poor communication, inadequate planning, budget overruns, and technical errors such as material selection, design defects and insufficient maintenance. That can lead to disasters such as structural collapses, ship sinkings or nuclear accidents."
      },
      {
       "k": "p",
-      "text": "النزاعات بتحصل عادة بسبب التأخيرات، ومشاكل الدفع، وتغيير النطاق، ومشاكل التصميم، وبتتفاقم لتكلفة وجدول زمني وعلاقات متضررة. والأسباب الشائعة:"
+      "text": "Disputes usually arise from delays, payment problems, scope changes and design problems, and they escalate into cost, schedule and damaged relationships. The common causes:"
      },
      {
       "k": "bullets",
       "items": [
-       "التأخيرات: موافقات متأخرة، طقس سيئ، مشاكل سلسلة التوريد، تنسيق ضعيف.",
-       "مشاكل الدفع: خلاف على الشروط أو الجداول أو تأخير السداد، خصوصًا مع ارتفاع أسعار المواد.",
-       "النطاق والتغييرات: تغييرات على الاتفاق أو متطلبات التصميم، ونطاق غير واضح.",
-       "مشاكل التصميم: تباين بين التصميم المقصود والتنفيذ، وخلاف على مسؤولية التصميم والأخطاء.",
-       "الجودة والسلامة: خلاف على جودة العمل أو مسؤولية الحوادث والالتزام بإجراءات السلامة.",
-       "مشاكل تعاقدية: عقود سيئة الصياغة وشروط غير واضحة وسوء فهم للالتزامات."
+       "Delays: late approvals, bad weather, supply chain problems, poor coordination.",
+       "Payment problems: disagreement over terms or schedules, or late payment, especially when material prices rise.",
+       "Scope and changes: changes to the agreement or design requirements, and unclear scope.",
+       "Design problems: a gap between the intended design and what is built, and disagreement over design responsibility and errors.",
+       "Quality and safety: disagreement over the quality of work, or over responsibility for accidents and compliance with safety procedures.",
+       "Contractual problems: badly drafted contracts, unclear terms, and misunderstanding of obligations."
       ]
      },
      {
       "k": "bullets",
       "items": [
-       "التفاوض (negotiation): خطوة مباشرة وأولية، الأطراف تتناقش للوصول لاتفاق متبادل.",
-       "الوساطة (mediation): طرف ثالث محايد بيسهّل التواصل ويساعد الأطراف يلاقوا حل بنفسهم.",
-       "التحكيم (arbitration): عملية أكثر رسمية، المحكّم بيعمل زي قاضٍ خاص ويصدر قرارًا ملزمًا.",
-       "التقاضي (litigation): الحل من خلال المحاكم، وعادةً بيبقى الملاذ الأخير بسبب التكلفة والوقت."
+       "Negotiation: a direct first step, where the parties discuss to reach a mutual agreement.",
+       "Mediation: a neutral third party eases communication and helps the parties find their own solution.",
+       "Arbitration: a more formal process, where the arbitrator acts like a private judge and issues a binding decision.",
+       "Litigation: resolution through the courts, usually the last resort because of cost and time."
       ]
      }
     ],
     "questions": [
      {
       "id": "l8q1",
-      "stem": "في مشروع، الطرفان اختلفوا على تأخير في التوريد، وجلسوا مع طرف ثالث محايد ساعدهم يتكلموا ويوصلوا لحل بأنفسهم من غير قرار ملزم. إيه الطريقة؟",
+      "stem": "On a project the parties disagree over a supply delay and sit with a neutral third party who helps them talk and reach a solution themselves, with no binding decision. Which method is that?",
       "options": [
-       "تحقيق هندسي",
-       "تقاضي (litigation)",
-       "تحكيم (arbitration)",
-       "وساطة (mediation)"
+       "A forensic investigation",
+       "Litigation",
+       "Arbitration",
+       "Mediation"
       ],
       "correct": 3,
-      "why": "المحاضرة تعرّف الوساطة بأنها إشراك طرف ثالث محايد يسهّل التواصل ويساعد الأطراف على إيجاد حلهم الخاص، بينما المحكّم يصدر قرارًا ملزمًا، والمحكمة تفصل في التقاضي.",
-      "ref": "محاضرة 8 — شريحة 7"
+      "why": "The lecture defines mediation as involving a neutral third party who eases communication and helps the parties find their own solution, whereas an arbitrator issues a binding decision and the court decides in litigation.",
+      "ref": "Lecture 8 — slide 7"
      },
      {
       "id": "l8q2",
-      "stem": "عقد بين شركتين فيه بند يحيل أي نزاع لمحكّم مستقل متخصص، وقراره نهائي. إيه وصف هذه الطريقة؟",
+      "stem": "A contract between two firms carries a clause sending any dispute to an independent specialist arbitrator whose decision is final. How is that method described?",
       "options": [
-       "تحكيم: عملية قانونية لحل النزاع خارج المحكمة، بقرار نهائي ملزم يُسمى حكم التحكيم",
-       "تقاضي: لأن القرار ملزم",
-       "تفاوض مباشر",
-       "وساطة: لأن الطرفين اختاروا المحكّم"
+       "Arbitration: a legal process for resolving the dispute outside court, with a final binding decision called an award",
+       "Litigation, because the decision is binding",
+       "Direct negotiation",
+       "Mediation, because the parties chose the arbitrator"
       ],
       "correct": 0,
-      "why": "المحاضرة تعرّف التحكيم بأنه عملية قانونية لحل النزاعات خارج المحكمة، هدفها الوصول لقرار نهائي ملزم (award)، وأن الأطراف يتفقون عادة في العقد الأصلي على إحالة النزاع لمحكم أو أكثر مستقل وخبير.",
-      "ref": "محاضرة 8 — شريحة 8"
+      "why": "The lecture defines arbitration as a legal process for resolving disputes outside court, aimed at a final binding decision (an award), with the parties usually agreeing in the original contract to refer disputes to one or more independent, expert arbitrators.",
+      "ref": "Lecture 8 — slide 8"
      },
      {
       "id": "l8q3",
-      "stem": "أي وصف يطابق أسباب النزاعات التي تذكرها المحاضرة؟",
+      "stem": "Which description matches the causes of disputes the lecture gives?",
       "options": [
-       "تغير العملة فقط",
-       "ارتفاع أسعار الطاقة فقط",
-       "التأخيرات، ومشاكل الدفع، وتغيير النطاق، ومشاكل التصميم، والجودة والسلامة، والمشاكل التعاقدية",
-       "الخلافات الشخصية بين المهندسين فقط"
+       "Currency movements only",
+       "Rising energy prices only",
+       "Delays, payment problems, scope changes, design problems, quality and safety, and contractual problems",
+       "Personal disagreements between engineers only"
       ],
       "correct": 2,
-      "why": "المحاضرة تعدد أسباب النزاعات الشائعة: التأخيرات، مشاكل الدفع، النطاق والتغييرات، مشاكل التصميم، الجودة والسلامة، والمشاكل التعاقدية، مع شرح لكل سبب.",
-      "ref": "محاضرة 8 — شريحة 6"
+      "why": "The lecture lists the common causes of disputes: delays, payment problems, scope and changes, design problems, quality and safety, and contractual problems, explaining each.",
+      "ref": "Lecture 8 — slide 6"
      },
      {
       "id": "l8q4",
-      "stem": "أي إجراء استباقي تذكره المحاضرة لتقليل النزاعات؟",
+      "stem": "Which proactive measure does the lecture give for reducing disputes?",
       "options": [
-       "اللجوء للمحاكم من البداية",
-       "عقود واضحة وإدارة مخاطر وتواصل فعّال",
-       "الاعتماد على الاتفاقات الشفهية",
-       "تأجيل التوقيع حتى نهاية المشروع"
+       "Going to court from the start",
+       "Clear contracts, risk management and effective communication",
+       "Relying on verbal agreements",
+       "Postponing signature until the project ends"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن إدارة النزاعات تشمل طرق حل مختلفة، وأن الإجراءات الاستباقية مثل العقود الواضحة وإدارة المخاطر والتواصل الفعّال تساعد في إدارتها.",
-      "ref": "محاضرة 8 — شريحة 5"
+      "why": "The lecture presents dispute management as covering the different resolution methods, and says proactive measures such as clear contracts, risk management and effective communication help manage disputes.",
+      "ref": "Lecture 8 — slide 5"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "التحكيم مقابل التقاضي",
+    "title": "Arbitration against litigation",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "التقاضي إجراء قانوني: النزاع بيتعرض على المحكمة، والطرفان بيعرضوا قضيتهما أمام قاضٍ أو هيئة محلفين، وهي إجراء علني بقواعد إجراءات وقواعد إثبات تحكم سير المحاكمة.",
-       "التحكيم إجراء خاص: الطرفان يتفقان على محكّم محايد يصدر قرارًا ملزمًا، وفي الحالتين فيه محامٍ لكل طرف وحجج وأدلة.",
-       "التحكيم مش ممكن يحصل إلا إذا كان منصوصًا عليه في العقد أو متفقًا عليه من الأطراف، وجلساته سرية وخاصة، وده بيخليه مناسبًا لمن يريد إبعاد أموره عن الجمهور والصحافة.",
-       "السرعة: التقاضي عادة أطول بسبب قواعد الإجراءات والإثبات وتكدس المحاكم، والتحكيم أسرع وغير رسمي.",
-       "المرونة: التحكيم بيسمح بتفصيل الإجراء حسب الحاجة.",
-       "الاستئناف: قرار المحكّم نهائي وملزم ولا يُستأنف إلا في حالات محدودة، أما في التقاضي فيمكن استئناف حكم المحكمة المدنية بناءً على خطأ جوهري.",
-       "اختيار الخبير: في التقاضي القاضي معيّن من المحكمة دون رأي الأطراف، وفي التحكيم الأطراف هي التي تختار المحكّم غالبًا حسب خبرته في المجال."
+       "Litigation is a legal procedure: the dispute goes to court, the parties present their cases before a judge or jury, and it is public, governed by rules of procedure and evidence that control how the trial runs.",
+       "Arbitration is a private procedure: the parties agree on a neutral arbitrator who issues a binding decision, and in both a lawyer represents each side with arguments and evidence.",
+       "Arbitration can only happen if it is stipulated in the contract or agreed by the parties, and its hearings are confidential and private, which suits those who want their affairs kept from the public and the press.",
+       "Speed: litigation is usually longer because of the rules of procedure and evidence and crowded courts, while arbitration is faster and less formal.",
+       "Flexibility: arbitration allows the procedure to be tailored to the need.",
+       "Appeal: the arbitrator's decision is final and binding and is not appealed except in limited cases, whereas in litigation a civil judgment can be appealed on a substantial error.",
+       "Choosing the expert: in litigation the judge is appointed by the court without the parties' say, while in arbitration the parties usually choose the arbitrator for his expertise in the field."
       ]
      }
     ],
     "questions": [
      {
       "id": "l8q5",
-      "stem": "شركة تفضّل طريقة سرية وغير علنية لنزاع تقني، ويهمها اختيار المحكّم بنفسها. أي طريقة تناسبها، وليه؟",
+      "stem": "A company wants a dispute heard in private, away from the press, before someone who knows the technical field, and with no appeal. Which method delivers that, and why?",
       "options": [
-       "التحقيق الهندسي، لأنه يفصل في النزاع",
-       "التحكيم، لأنه إجراء خاص سري وتختار فيه الأطراف المحكّم غالبًا حسب خبرته",
-       "الوساطة، لأنها تصدر قرارًا ملزمًا",
-       "التقاضي، لأن القاضي معيّن من المحكمة"
+       "Negotiation, because it is fastest",
+       "Arbitration, because hearings are confidential and private, the parties choose the arbitrator for his expertise, and the decision is final and binding",
+       "Mediation, because it is informal",
+       "Litigation, because the court is neutral"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن التحكيم إجراء خاص، وأن جلساته سرية، وأن الأطراف تختار المحكّم غالبًا على أساس خبرته، بينما التقاضي علني والقاضي معيّن من المحكمة دون رأي الأطراف.",
-      "ref": "محاضرة 8 — شرائح 18–22"
+      "why": "The lecture gives exactly these three features of arbitration: hearings are confidential and private, the parties choose the arbitrator for his expertise, and the award is final and binding without ordinary appeal.",
+      "ref": "Lecture 8 — slides 18-22"
      },
      {
       "id": "l8q6",
-      "stem": "طرف خسر في تحكيم ويريد الاستئناف. إيه القاعدة التي تذكرها المحاضرة؟",
+      "stem": "A party loses in arbitration and wants to appeal. What rule does the lecture give?",
       "options": [
-       "الاستئناف متاح دائمًا في التحكيم",
-       "الاستئناف متاح فقط إذا وافق المحكّم",
-       "لا يوجد استئناف في أي طريقة",
-       "قرار المحكّم نهائي وملزم ولا يمكن استئنافه إلا في حالات محدودة، بخلاف حكم المحكمة المدنية الذي يمكن استئنافه عند خطأ جوهري"
+       "Appeal is always available in arbitration",
+       "Appeal is available only if the arbitrator agrees",
+       "There is no appeal in either method",
+       "The arbitrator's decision is final and binding and cannot be appealed except in limited cases, unlike a civil court judgment which can be appealed on a substantial error"
       ],
       "correct": 3,
-      "why": "المحاضرة تقول: ما لم يُتفق على غير ذلك، قرار المحكّم نهائي وملزم ولا يُستأنف إلا في حالات محدودة، بينما في التقاضي يجوز لأي طرف استئناف حكم المحكمة المدنية بحجة خطأ جوهري في المحاكمة.",
-      "ref": "محاضرة 8 — شريحة 22"
+      "why": "The lecture says that unless otherwise agreed the arbitrator's decision is final and binding and is not appealed except in limited cases, while in litigation either party may appeal a civil judgment on the ground of a substantial error in the trial.",
+      "ref": "Lecture 8 — slide 22"
      },
      {
       "id": "l8q7",
-      "stem": "إمتى يمكن اللجوء للتحكيم؟",
+      "stem": "When can arbitration be used?",
       "options": [
-       "فقط في النزاعات الجنائية",
-       "فقط بقرار من المحكمة",
-       "في أي وقت بمجرد رغبة طرف واحد",
-       "فقط إذا نص عليه العقد أو اتفق عليه الطرفان"
+       "Only in criminal disputes",
+       "Only by decision of a court",
+       "At any time on the wish of one party",
+       "Only when the contract stipulates it or the parties agree to it"
       ],
       "correct": 3,
-      "why": "المحاضرة تنص على أن التحكيم لا يمكن أن يحدث إلا إذا كان منصوصًا عليه في العقد أو متفقًا عليه من الطرفين.",
-      "ref": "محاضرة 8 — شريحة 19"
+      "why": "The lecture states that arbitration cannot happen unless it is stipulated in the contract or agreed by the parties.",
+      "ref": "Lecture 8 — slide 19"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "التحقيق الهندسي والمسؤولية المدنية",
+    "title": "Forensic investigation and civil liability",
     "blocks": [
      {
       "k": "p",
-      "text": "التحقيق الهندسي عملية مبنية على الأدلة، هدفها إعادة بناء تسلسل الأحداث وتحليل البيانات الفنية وتحديد السبب الجذري لفشل أو تأخير أو مشكلة فنية، مثل انهيار إنشائي أو فشل مادة. وبيشمل جمع مستندات التصميم والتنفيذ وتحليل العقود والتحليل الجنائي الفني، وينتهي بتقرير فني منظم."
+      "text": "A forensic engineering investigation is an evidence-based process that aims to reconstruct the sequence of events, analyse the technical data and identify the root cause of a failure, delay or technical problem, such as a structural collapse or a material failure. It includes collecting design and construction documents, analysing contracts and technical forensic analysis, and ends in an organised technical report."
      },
      {
       "k": "key",
-      "text": "نتايج التحقيق بتُستخدم كدليل فني مهم، وغالبًا يعرضه شاهد خبير لدعم موقف طرف في حل النزاع. والسرية متأصلة في عمل الخبير، لكن النتائج بتبقى دليلًا في الإجراءات."
+      "text": "The findings are used as important technical evidence, usually presented by an expert witness to support a party's position in resolving a dispute. Confidentiality is inherent in the expert's work, but the findings still serve as evidence in the proceedings."
      },
      {
       "k": "p",
-      "text": "المسؤولية الهندسية (المدنية) هي المسؤولية القانونية للمهندس عن عمله، بما يشمل الأخطاء أو الإخفاقات في تصاميمه أو خدماته التي تؤدي لضرر أو أضرار، وقد تنتج عنها دعاوى وغرامات وسحب ترخيص."
+      "text": "Engineering (civil) liability is the engineer's legal responsibility for his work, including errors or failures in his designs or services that cause harm or damage, and it can lead to lawsuits, fines and loss of licence."
      },
      {
       "k": "bullets",
       "items": [
-       "نطاق المسؤولية: عيوب التصميم (تصاميم لا تحقق معايير السلامة أو الوظيفة)، والإهمال (سلوك غير مهني أو غير حذر)، والأخطاء والسهو (أخطاء في الحكم أو المشورة أو التنفيذ)، والتضليل (بيانات غير صحيحة)، وأمور أخرى مثل التشهير والقذف وسوء التعامل مع المستندات المهمة.",
-       "من يُسأل: المهندس الفرد والشركة الهندسية، وغالبًا تُستخدم بوليصة تأمين مسؤولية مهنية لتغطية المطالبات.",
-       "معيار الرعاية (standard of care): المسؤولية تُحدد غالبًا بمدى التزام المهندس بالمعيار المتوقع من مهني حصيف في مجاله.",
-       "الختم على المستندات لا يعفي المهندس من مسؤولية الإهمال، والمحاكم تفحص سلوكه.",
-       "التأمين أداة أساسية لإدارة المخاطر ويغطي تكاليف الدفاع والتسويات حتى لو كانت الادعاءات غير صحيحة، وتكلفته تعتمد على عدد العاملين ونوع المشروع والإيرادات.",
-       "المسؤولية الشخصية: في بعض الحالات يمكن مساءلة المهندس شخصيًا حتى لو كان يعمل عند صاحب عمل.",
-       "تجنب المسؤولية: مراجعات طرف ثالث للمشروعات الكبيرة، وعقود مكتوبة، وسجل مكتوب مفصل للقرارات."
+       "Scope of liability: design defects (designs that fail to meet safety or functional criteria), negligence (unprofessional or careless conduct), errors and omissions (mistakes in judgement, advice or execution), misrepresentation (incorrect statements), and other matters such as defamation, libel and mishandling of important documents.",
+       "Who is answerable: the individual engineer and the engineering firm, and a professional liability insurance policy is usually used to cover claims.",
+       "The standard of care: liability is usually measured by how far the engineer met the standard expected of a prudent professional in his field.",
+       "Sealing documents does not by itself free the engineer from liability for negligence, and the courts examine his conduct.",
+       "Insurance is a basic risk management tool covering defence costs and settlements even where claims are unfounded, and its cost depends on the number of staff, the kind of project and revenue.",
+       "Personal liability: in some cases the engineer can be held personally answerable even when he works for an employer.",
+       "Avoiding liability: third-party reviews on large projects, written contracts, and a detailed written record of decisions."
       ]
      }
     ],
     "questions": [
      {
       "id": "l8q8",
-      "stem": "انهار سقف مبنى، واللجنة جمعت مستندات التصميم والتنفيذ وحللت العقود وأجرت تحليلًا جنائيًا فنيًا وانتهت بتقرير يحدد السبب الجذري. إيه اسم هذا الإجراء ودوره؟",
+      "stem": "A building roof collapses. A committee collects design and construction documents, analyses the contracts, runs a technical forensic analysis and issues a report identifying the root cause. What is this procedure and what is its role?",
       "options": [
-       "تقاضي، ونتيجته حكم محكمة",
-       "وساطة، ونتيجتها اتفاق ملزم",
-       "تحكيم، ونتيجته حكم نهائي",
-       "تحقيق هندسي، ونتائجه دليل فني مهم يعرضه شاهد خبير في حل النزاع"
+       "Litigation, whose result is a court judgment",
+       "Mediation, whose result is a binding agreement",
+       "Arbitration, whose result is a final award",
+       "A forensic engineering investigation, whose findings are important technical evidence presented by an expert witness in resolving the dispute"
       ],
       "correct": 3,
-      "why": "المحاضرة تعرّف التحقيق الهندسي بأنه عملية مبنية على الأدلة لإعادة بناء الأحداث وتحديد السبب الجذري، وتذكر أنه يجمع مستندات التصميم والتنفيذ ويحلل العقود ويجري تحليلًا جنائيًا وينتهي بتقرير، وأن نتائجه دليل فني يعرضه شاهد خبير.",
-      "ref": "محاضرة 8 — شريحة 15"
+      "why": "The lecture defines a forensic engineering investigation as an evidence-based process reconstructing events and identifying the root cause, collecting design and construction documents, analysing contracts and running technical forensic analysis to a report, with findings serving as technical evidence presented by an expert witness.",
+      "ref": "Lecture 8 — slide 15"
      },
      {
       "id": "l8q9",
-      "stem": "مهندس ختم المخططات، وحدثت أضرار بسبب إهمال في التنفيذ. المهندس يقول: «أنا ختمت فخلاص مسؤوليتي انتهت». إيه موقف المحاضرة؟",
+      "stem": "An engineer sealed the drawings and damage followed from negligent execution. The engineer says: \"I sealed it, so my responsibility ended.\" What is the lecture's position?",
       "options": [
-       "الختم يعفي تمامًا من المسؤولية",
-       "الختم ينقل المسؤولية للعميل",
-       "الختم ينقل المسؤولية للمقاول",
-       "الختم لا يعفي بالضرورة من مسؤولية الإهمال، والمحاكم تفحص سلوك المهندس"
+       "Sealing removes liability entirely",
+       "Sealing moves liability to the client",
+       "Sealing moves liability to the contractor",
+       "Sealing does not by itself free him from liability for negligence, and the courts will examine his conduct"
       ],
       "correct": 3,
-      "why": "من الجوانب الأساسية للمسؤولية في المحاضرة: فعل ختم المستند لا يعفي المهندس بالضرورة من مسؤولية الإهمال، وستظل المحاكم تفحص سلوك المهندس.",
-      "ref": "محاضرة 8 — شريحة 26"
+      "why": "One of the basic aspects of liability in the lecture: sealing a document does not necessarily relieve the engineer of liability for negligence, and the courts will still examine the engineer's conduct.",
+      "ref": "Lecture 8 — slide 26"
      },
      {
       "id": "l8q10",
-      "stem": "كيف تُحدد مسؤولية المهندس عادةً؟",
+      "stem": "How is an engineer's liability usually measured?",
       "options": [
-       "بعدد سنوات خبرته فقط",
-       "بمدى تحقيقه معيار الرعاية المتوقع من مهني حصيف في مجاله",
-       "بقيمة العقد فقط",
-       "بقرار صاحب العمل"
+       "By his years of experience alone",
+       "By how far he met the standard of care expected of a prudent professional in his field",
+       "By the value of the contract alone",
+       "By the employer's decision"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن المسؤولية تُحدد غالبًا بمدى تحقيق المهندس «معيار الرعاية» المتوقع من مهني حصيف في مجاله.",
-      "ref": "محاضرة 8 — شريحة 26"
+      "why": "The lecture says liability is usually measured by how far the engineer met the standard of care expected of a prudent professional in his field.",
+      "ref": "Lecture 8 — slide 26"
      },
      {
       "id": "l8q11",
-      "stem": "أي إجراء يذكر في المحاضرة كوسيلة لتقليل المسؤولية؟",
+      "stem": "Which measure does the lecture give for reducing liability?",
       "options": [
-       "تجنب التأمين لتقليل التكاليف",
-       "الاعتماد على الاتفاقات الشفهية",
-       "مراجعات طرف ثالث للمشروعات الكبيرة، وعقود مكتوبة، وسجل مكتوب مفصل للقرارات",
-       "عدم تسجيل القرارات"
+       "Avoiding insurance to cut costs",
+       "Relying on verbal agreements",
+       "Third-party reviews on large projects, written contracts, and a detailed written record of decisions",
+       "Not recording decisions"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن ممارسات مثل الحصول على مراجعات طرف ثالث للمشروعات الكبيرة، والاحتفاظ بعقود مكتوبة، وإنشاء سجل مفصل للقرارات تساعد في تقليل المسؤولية.",
-      "ref": "محاضرة 8 — شريحة 26"
+      "why": "The lecture says practices such as obtaining third-party reviews on large projects, keeping written contracts and creating a detailed record of decisions help reduce liability.",
+      "ref": "Lecture 8 — slide 26"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "المسؤولية الجنائية والفرق عن المدنية",
+    "title": "Criminal liability and how it differs from civil",
     "blocks": [
      {
       "k": "p",
-      "text": "المسؤولية الجنائية تحصل في حالات القصد أو سوء السلوك المعرفي أو التهور أو الإهمال الجسيم اللي يؤدي لضرر بالجمهور أو خسارة مالية كبيرة أو مخالفة قوانين محددة."
+      "text": "Criminal liability arises in cases of intent, knowing misconduct, recklessness or gross negligence that leads to harm to the public, large financial loss, or breach of specific laws."
      },
      {
       "k": "bullets",
       "items": [
-       "المسؤولية المدنية أكثر شيوعًا وتتعامل عادةً مع الإهمال المهني أو خرق العقد، وتركيزها على التعويض المالي عن الأضرار.",
-       "المسؤولية الجنائية تتطلب «نية مذنبة»: أن يكون المهندس تصرف بقصد، أو قصّر عن علم، أو أظهر تجاهلًا متعمدًا للسلامة وحقوق الملكية.",
-       "صاحب العمل قد يعوّض المهندس عن أفعال إهمال في نطاق واجباته في القضايا المدنية، لكن المهندس الذي يوقّع أو يختم المخططات يبقى مسؤولًا شخصيًا وقد يواجه ملاحقة جنائية عن سوء سلوك جسيم."
+       "Civil liability is more common and usually deals with professional negligence or breach of contract, and it focuses on financial compensation for damage.",
+       "Criminal liability requires a guilty mind: the engineer acted with intent, was knowingly negligent, or showed deliberate disregard for safety and property rights.",
+       "An employer may compensate the engineer for negligent acts within his duties in civil cases, but an engineer who signs or seals drawings remains personally answerable and may face criminal prosecution for serious misconduct."
       ]
      },
      {
       "k": "p",
-      "text": "مجالات المسؤولية الجنائية الأساسية: الإهمال الجسيم (أساس رئيسي للاتهامات، كالقتل غير المتعمد عند انهيار إنشائي)، وجرائم ذوي الياقات البيضاء (رشوة وعمولات غير مشروعة، اختلاس، تزوير بيانات المشروع أو تقارير التقدم أو السجلات المالية، فواتير احتيالية، تضليل أو مستندات مزورة)، والجرائم البيئية (خرق لوائح البيئة أو الطرح غير القانوني أو التلويث)، ومخالفات سلامة موقع العمل، ومساعدة غير المرخص لهم على ممارسة الهندسة."
+      "text": "The main areas of criminal liability: gross negligence (a leading basis for charges, such as manslaughter after a structural collapse), white collar crime (bribery and unlawful commissions, embezzlement, falsifying project data, progress reports or financial records, fraudulent invoices, misrepresentation or forged documents), environmental crime (breaching environmental regulations, unlawful dumping or pollution), workplace safety violations, and assisting unlicensed persons to practise engineering."
      },
      {
       "k": "note",
-      "text": "العواقب: السجن، وغرامات وعقوبات، وفقدان أو إيقاف الترخيص، وضرر بالسمعة. والمحاضرة تنهي بسؤال: طالب هندسة يغش في الامتحانات أو يقدّم أعذارًا كاذبة أو لا ينفذ متطلبات التكليف — على الأرجح سيواجه مسؤولية مدنية و/أو جنائية."
+      "text": "The consequences: imprisonment, fines and penalties, loss or suspension of licence, and reputational damage. The lecture ends with a question: an engineering student who cheats in exams, gives false excuses or fails to carry out assignment requirements will most likely face civil and/or criminal liability."
      }
     ],
     "questions": [
      {
       "id": "l8q12",
-      "stem": "مهندس قصّر عن علم في اشتراطات السلامة، وأدى ذلك لوفاة عامل. إيه التصنيف الأدق؟",
+      "stem": "An engineer knowingly falls short of safety requirements and a worker dies. What is the accurate classification?",
       "options": [
-       "مسؤولية جنائية، لأنها تتطلب نية مذنبة أو تقصيرًا عن علم أو تجاهلًا متعمدًا، وقد تشمل اتهامًا كالقتل غير المتعمد",
-       "تعارض مصالح",
-       "مسؤولية مدنية فقط، لأنها أكثر شيوعًا",
-       "خرق عقد فقط"
+       "Criminal liability, because it requires a guilty mind, knowing negligence or deliberate disregard, and may include a charge such as manslaughter",
+       "A conflict of interest",
+       "Civil liability only, because that is more common",
+       "Breach of contract only"
       ],
       "correct": 0,
-      "why": "المحاضرة تذكر أن المسؤولية الجنائية تتطلب نية مذنبة أو تقصيرًا عن علم أو تجاهلًا متعمدًا للسلامة، وأن الإهمال الجسيم أساس رئيسي للاتهامات ويمكن أن يصل إلى القتل غير المتعمد.",
-      "ref": "محاضرة 8 — شرائح 28–30"
+      "why": "The lecture says criminal liability requires a guilty mind, knowing negligence or deliberate disregard for safety, and that gross negligence is a leading basis for charges and can reach manslaughter.",
+      "ref": "Lecture 8 — slides 28-30"
      },
      {
       "id": "l8q13",
-      "stem": "إيه الفرق الجوهري بين المسؤولية المدنية والجنائية كما تعرضه المحاضرة؟",
+      "stem": "What is the essential difference between civil and criminal liability as the lecture presents it?",
       "options": [
-       "المدنية تتطلب نية مذنبة والجنائية لا",
-       "لا فرق بينهما",
-       "المدنية أكثر شيوعًا وتركز على التعويض المالي عن الإهمال المهني أو خرق العقد، والجنائية تتطلب نية مذنبة",
-       "الجنائية تخص الشركات فقط"
+       "Civil requires a guilty mind and criminal does not",
+       "There is no difference",
+       "Civil is more common and focuses on financial compensation for professional negligence or breach of contract, while criminal requires a guilty mind",
+       "Criminal applies to firms only"
       ],
       "correct": 2,
-      "why": "المحاضرة تقول إن المسؤولية المدنية أكثر شيوعًا وتتعامل مع الإهمال المهني أو خرق العقد وتركز على التعويض المالي، بينما الجنائية تتطلب «نية مذنبة» أي قصدًا أو تقصيرًا عن علم أو تجاهلًا متعمدًا.",
-      "ref": "محاضرة 8 — شريحة 29"
+      "why": "The lecture says civil liability is more common, deals with professional negligence or breach of contract, and focuses on financial compensation, while criminal liability requires a guilty mind, meaning intent, knowing negligence or deliberate disregard.",
+      "ref": "Lecture 8 — slide 29"
      },
      {
       "id": "l8q14",
-      "stem": "أي مثال يندرج تحت جرائم ذوي الياقات البيضاء في المجال الهندسي كما تذكر المحاضرة؟",
+      "stem": "Which example falls under white collar crime in engineering as the lecture describes it?",
       "options": [
-       "الطرح غير القانوني للمخلفات فقط",
-       "الرشوة والعمولات غير المشروعة، والاختلاس، وتزوير بيانات المشروع وتقارير التقدم والفواتير",
-       "مخالفات السلامة في الموقع فقط",
-       "الإهمال في التصميم فقط"
+       "Unlawful dumping of waste only",
+       "Bribery and unlawful commissions, embezzlement, and falsifying project data, progress reports and invoices",
+       "Workplace safety violations only",
+       "Negligence in design only"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر تحت جرائم ذوي الياقات البيضاء: الرشوة والعمولات غير المشروعة، والاختلاس، وتزوير بيانات المشروع أو تقارير التقدم أو السجلات المالية، والفواتير الاحتيالية، والتضليل أو المستندات المزورة.",
-      "ref": "محاضرة 8 — شريحة 30"
+      "why": "The lecture lists under white collar crime: bribery and unlawful commissions, embezzlement, falsifying project data, progress reports or financial records, fraudulent invoices, and misrepresentation or forged documents.",
+      "ref": "Lecture 8 — slide 30"
      },
      {
       "id": "l8q15",
-      "stem": "شركة أسندت أعمالًا هندسية لشخص غير مرخص، ووقع ذلك تحت علم المهندس المسؤول. إيه التصنيف؟",
+      "stem": "A firm assigns engineering work to an unlicensed person, and the responsible engineer knows it. How is that classified?",
       "options": [
-       "مساعدة على ممارسة غير قانونية للهندسة، وهي خرق أخلاقي وقد تكون جريمة لأنها تعرض سلامة الجمهور للخطر",
-       "مسؤولية مدنية فقط",
-       "تعارض مصالح",
-       "مخالفة إدارية بسيطة فقط"
+       "Assisting an unlicensed person to practise engineering, which is an ethical breach and may be a crime because it puts public safety at risk",
+       "Civil liability only",
+       "A conflict of interest",
+       "A minor administrative breach only"
       ],
       "correct": 0,
-      "why": "المحاضرة تذكر «مساعدة غير المرخص لهم على ممارسة الهندسة» كمجال من مجالات المسؤولية الجنائية، وتصفه بأنه خرق أخلاقي وربما جريمة لأنه يعرض سلامة الجمهور للخطر.",
-      "ref": "محاضرة 8 — شريحة 31"
+      "why": "The lecture lists assisting unlicensed persons to practise engineering among the areas of criminal liability, describing it as an ethical breach and possibly a crime because it endangers public safety.",
+      "ref": "Lecture 8 — slide 31"
      }
     ]
    }
