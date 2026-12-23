@@ -58,7 +58,7 @@ function blocksHTML(blocks) {
             if (block.k === 'bullets')
                 return `<ul class="bullets">${block.items.map((item) => `<li>${esc(item)}</li>`).join('')}</ul>`;
             if (block.k === 'key') return `<p class="key">${esc(block.text)}</p>`;
-            if (block.k === 'note') return `<div class="note"><span class="note-label">ملاحظة</span><p>${esc(block.text)}</p></div>`;
+            if (block.k === 'note') return `<div class="note"><span class="note-label">Note</span><p>${esc(block.text)}</p></div>`;
             return `<div class="table-wrap"><table class="table"><thead><tr>${block.head
                 .map((cell) => `<th>${esc(cell)}</th>`)
                 .join('')}</tr></thead><tbody>${block.rows
@@ -85,17 +85,17 @@ function questionHTML(q, no, total, chosen) {
         })
         .join('');
     const tag = answered
-        ? `<span class="tag ${isRight ? 'tag-ok' : 'tag-bad'}">${isRight ? 'صح' : 'غلط'}</span>`
-        : '<span class="tag">مش متجاوب</span>';
+        ? `<span class="tag ${isRight ? 'tag-ok' : 'tag-bad'}">${isRight ? 'Correct' : 'Wrong'}</span>`
+        : '<span class="tag">Not answered</span>';
     const feedback = answered
         ? `<div class="fb ${isRight ? 'fb-ok' : 'fb-bad'}">
-             <p class="fb-title">${isRight ? 'إجابة صح' : `إجابة غلط — الصح ${LETTERS[q.correct]}`}</p>
+             <p class="fb-title">${isRight ? 'Correct answer' : `Wrong - the answer is ${LETTERS[q.correct]}`}</p>
              <p class="fb-why">${esc(q.why)}</p>
              <p class="fb-ref">${esc(q.ref)}</p>
            </div>`
         : '';
     return `<div class="q">
-        <div class="q-top"><span class="q-no">سؤال ${no} من ${total}</span>${tag}</div>
+        <div class="q-top"><span class="q-no">Question ${no} of ${total}</span>${tag}</div>
         <p class="q-stem">${esc(q.stem)}</p>
         <div class="opts">${options}</div>
         ${feedback}
@@ -108,11 +108,11 @@ function scoreHTML(title, correct, wrong, unanswered, retryLabel) {
     return `<div class="score">
         <p class="score-label">${esc(title)}</p>
         <p class="score-big">${correct}<span class="score-of"> / ${total}</span></p>
-        <p class="score-pct">${pct}% صح</p>
+        <p class="score-pct">${pct}% correct</p>
         <div class="stats">
-            <div class="stat"><span class="stat-n stat-ok">${correct}</span><span class="stat-l">صح</span></div>
-            <div class="stat"><span class="stat-n stat-bad">${wrong}</span><span class="stat-l">غلط</span></div>
-            <div class="stat"><span class="stat-n">${unanswered}</span><span class="stat-l">بدون إجابة</span></div>
+            <div class="stat"><span class="stat-n stat-ok">${correct}</span><span class="stat-l">Correct</span></div>
+            <div class="stat"><span class="stat-n stat-bad">${wrong}</span><span class="stat-l">Wrong</span></div>
+            <div class="stat"><span class="stat-n">${unanswered}</span><span class="stat-l">Unanswered</span></div>
         </div>
         ${wrong > 0 && retryLabel ? `<button type="button" class="btn btn-primary" data-act="retry">${esc(retryLabel)}</button>` : ''}
       </div>`;
@@ -120,9 +120,9 @@ function scoreHTML(title, correct, wrong, unanswered, retryLabel) {
 
 function nav(active) {
     const items = [
-        ['#/', 'الرئيسية', 'home'],
-        ['#/lessons', 'الدروس', 'lessons'],
-        ['#/exams', 'الامتحانات', 'exams'],
+        ['#/', 'Home', 'home'],
+        ['#/lessons', 'Lectures', 'lessons'],
+        ['#/exams', 'Exams', 'exams'],
     ];
     return `<nav class="nav">${items
         .map(([href, label, key]) => `<a href="${href}"${active === key ? ' class="active"' : ''}>${label}</a>`)
@@ -139,47 +139,47 @@ function renderHome() {
         .map(
             (lesson) => `<a class="row" href="#/lesson/${lesson.id}">
                 <span class="row-main"><span class="row-title">${esc(lesson.title)}</span>
-                <span class="row-sub">${esc(lesson.no)} · ${lesson.parts.length} أجزاء · ${lessonCount(lesson)} سؤال</span></span>
-                <span class="row-go">افتح</span></a>`
+                <span class="row-sub">${esc(lesson.no)} · ${lesson.parts.length} parts · ${lessonCount(lesson)} questions</span></span>
+                <span class="row-go">Open</span></a>`
         )
         .join('');
     const examRows = examsList
         .map(
             (exam) => `<a class="row" href="#/exam/${exam.id}">
                 <span class="row-main"><span class="row-title">${esc(exam.title)}</span>
-                <span class="row-sub">${esc(exam.scope)} · ${exam.questions.length} سؤال</span></span>
-                <span class="row-go">ابدأ</span></a>`
+                <span class="row-sub">${esc(exam.scope)} · ${exam.questions.length} questions</span></span>
+                <span class="row-go">Start</span></a>`
         )
         .join('');
     app.innerHTML = `${nav('home')}
     <header class="head">
-        <h1>أخلاقيات ومبادئ الأعمال</h1>
-        <p class="fact">HUM x71 · فاينل الأربعاء 30 ديسمبر</p>
-        <p class="intro">كل محاضرة درس، وكل جزء من الدرس وراه أسئلة بتتصحح فورًا مع تفسير، وامتحانات كاملة بنتيجة في الآخر. المحتوى كله متكتوب من ملفاتك اللي في الدرايف.</p>
+        <h1>Engineering Law, Ethics and Business Foundations</h1>
+        <p class="fact">HUM x71 · final on Wednesday 30 December</p>
+        <p class="intro">Every lecture is a study page, every part is followed by questions marked on the spot with an explanation, and the exams end with a score. All of it is written from your own course files.</p>
     </header>
     <section>
-        <h2>الصورة الكبيرة</h2>
+        <h2>The big picture</h2>
         <dl class="facts">
-            <div><dt>الامتحان</dt><dd>الأربعاء 30 ديسمبر، من 11:30 لـ 13:30</dd></div>
-            <div><dt>شكل الأسئلة</dt><dd>اختيار من متعدد (MCQ)</dd></div>
-            <div><dt>الجاهز دلوقتي</dt><dd>${lessons.length} دروس · ${examsList.length} امتحان</dd></div>
-            <div><dt>أسئلة الدروس</dt><dd>${questionTotal} سؤال</dd></div>
-            <div><dt>أسئلة الامتحانات</dt><dd>${examTotal} سؤال</dd></div>
+            <div><dt>Exam</dt><dd>Wednesday 30 December, 11:30 to 13:30</dd></div>
+            <div><dt>Question format</dt><dd>Multiple choice (MCQ)</dd></div>
+            <div><dt>Ready now</dt><dd>${lessons.length} lectures · ${examsList.length} exams</dd></div>
+            <div><dt>Lecture questions</dt><dd>${questionTotal} questions</dd></div>
+            <div><dt>Exam questions</dt><dd>${examTotal} questions</dd></div>
         </dl>
     </section>
-    <section><h2>الدروس</h2><div class="list">${lessonRows}</div>
-        <p class="p">لسه فيه محاضرات بتتضاف: تنظيم المهنة، قانون المهنة، التحكيم والمسؤولية، الأخلاق والقوانين البيئية، القوانين المصرية، وخمس محاضرات الأعمال.</p>
+    <section><h2>Lectures</h2><div class="list">${lessonRows}</div>
+        <p class="p">The order follows the course: the introduction, the themes of ethics, the two parts on responsibilities, safety and risk, moral frameworks, regulating the profession, law and contracts, arbitration and liability, environmental ethics and law, the Egyptian statutes, then the five business lectures.</p>
     </section>
-    <section><h2>الامتحانات</h2><div class="list">${examRows}</div>
-        <p class="p">كل امتحان بمواقف طويلة ومصايد زي الورقة الحقيقية، وكل سؤال معاه تفسير ومصدره من المحاضرة.</p>
+    <section><h2>Exams</h2><div class="list">${examRows}</div>
+        <p class="p">Every exam is long scenario questions with traps that feel like a real paper, and each question carries an explanation and its slide reference.</p>
     </section>
-    <section><h2>الفراغات في المصدر</h2>
+    <section><h2>Gaps in the source</h2>
         <div class="warn">
-            <p>ملف «Egyptian laws» كله صور مسحوبة بالعربي من غير طبقة نص، فالنص اللي خرج منه قليل. قرأته بالـ OCR وصفحاته بتغطي: التحكيم، العمل، البيئة (قانون 4 لسنة 1994)، الملكية الفكرية، تنظيم الشركات (159 لسنة 1981)، التعاقدات مع الجهات العامة، والمنظمات النقابية. هيتكتب منها درس عناوين ومفاهيم، من غير أرقام مواد لأن الـ OCR بيبوّظ الأرقام.</p>
-            <p>ومفيش تسجيلات صوت أو فيديو للمحاضرات، فالدروس بتتكتب من السلايدات. وملفات المراجعة كلها على الميدترم التاني (محاضرات 6–9 وأعمال 4–5)، فمحاضرات 1–5 وأعمال 1–3 مصدرها السلايدات بس.</p>
+            <p>The Egyptian laws file is entirely scanned images in Arabic with no text layer, so the text coming out of it is thin. I read it by OCR and its pages cover arbitration, labour, the environment (Law 4 of 1994), intellectual property, the regulation of companies (Law 159 of 1981), contracting by public bodies, and trade unions. The lecture is written at the level of headings and concepts, without article numbers, because OCR distorts numbers.</p>
+            <p>There are no audio or video recordings of the lectures, so the pages are written from the slides. The revision files cover the second midterm only (lectures 6 to 9 and business 4 and 5), so lectures 1 to 5 and business 1 to 3 come from the slides alone.</p>
         </div>
     </section>
-    <p class="closing">كل حاجة متكتوبة من ملفات المادة في الدرايف. الدروس والامتحانات اللي لسه بتتضاف مكتوبة فوق.</p>`;
+    <p class="closing">Everything here is written from the course files in the Drive folder. Where a source was unreadable, the lecture says so on its own page.</p>`;
 }
 
 /* ------------------------------------------------------------------ lesson */
@@ -205,13 +205,13 @@ function renderLesson(id) {
                 ${blocksHTML(part.blocks)}
                 ${questionHTML(part.questions[cursor], cursor + 1, part.questions.length, answers[cursor] || '-')}
                 <div class="bar">
-                    <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>السابق</button>
+                    <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
                     <button type="button" class="btn" data-act="next" ${
                         cursor === part.questions.length - 1 ? 'disabled' : ''
-                    }>التالي</button>
-                    <span class="bar-note">${answered} من ${part.questions.length} متجاوب</span>
+                    }>Next</button>
+                    <span class="bar-note">${answered} of ${part.questions.length} answered</span>
                 </div>
-                ${done ? scoreHTML('نتيجة أسئلة الجزء', correct, answered - correct, 0, 'أعد المحاولة في الأسئلة الغلط') : ''}
+                ${done ? scoreHTML('Score for this part', correct, answered - correct, 0, 'Retry the wrong questions') : ''}
             </section>`;
         })
         .join('');
@@ -226,22 +226,22 @@ function renderLesson(id) {
     app.innerHTML = `${nav('lessons')}
     <header class="head">
         <h1>${esc(lesson.title)}</h1>
-        <p class="fact">${esc(lesson.no)} · ${total} سؤال</p>
+        <p class="fact">${esc(lesson.no)} · ${total} questions</p>
         <p class="intro">${esc(lesson.summary)}</p>
     </header>
-    <p class="src">المصدر: ${esc(lesson.source)}</p>
-    ${lesson.gap ? `<div class="warn"><p class="warn-title">ناقص في المصدر</p><p>${esc(lesson.gap)}</p></div>` : ''}
+    <p class="src">Source: ${esc(lesson.source)}</p>
+    ${lesson.gap ? `<div class="warn"><p class="warn-title">Missing from the source</p><p>${esc(lesson.gap)}</p></div>` : ''}
     ${partsHTML}
     <section class="part">
-        <h2>نتيجة الدرس</h2>
+        <h2>Lecture score</h2>
         ${
             answered === total && total > 0
-                ? scoreHTML(`خلصت أسئلة ${lesson.no}`, correct, answered - correct, total - answered, '')
-                : `<p class="p">جاوبت ${answered} من ${total} سؤال في الدرس. الإجابة بتتقفل أول ما تختار، وتقدمك بيتحفظ لو قفلت الصفحة ورجعت.</p>
-                   <a class="btn" href="#/lessons">رجع لفهرس الدروس</a>`
+                ? scoreHTML(`All ${lesson.no} questions answered`, correct, answered - correct, total - answered, '')
+                : `<p class="p">You have answered ${answered} of ${total} questions in this lecture. Each answer locks as you pick it, and your progress is kept if you close the page and come back.</p>
+                   <a class="btn" href="#/lessons">Back to the lecture list</a>`
         }
     </section>
-    <p class="closing">تقدمك محفوظ على الجهاز ده.</p>`;
+    <p class="closing">Your progress is saved on this device.</p>`;
 
     app.querySelectorAll('.part').forEach((section) => {
         const part = lesson.parts.find((item) => item.id === section.dataset.part);
@@ -310,25 +310,25 @@ function renderExam(id) {
                 const right = a === keys[i];
                 const tag =
                     a === '-'
-                        ? '<span class="tag">بدون إجابة</span>'
+                        ? '<span class="tag">Unanswered</span>'
                         : right
-                        ? '<span class="tag tag-ok">صح</span>'
-                        : `<span class="tag tag-bad">غلط — اخترت ${a}</span>`;
-                return `<div class="rev"><div class="q-top"><span class="q-no">سؤال ${i + 1}</span>${tag}</div>
+                        ? '<span class="tag tag-ok">Correct</span>'
+                        : `<span class="tag tag-bad">Wrong - you chose ${a}</span>`;
+                return `<div class="rev"><div class="q-top"><span class="q-no">Question ${i + 1}</span>${tag}</div>
                     <p class="rev-stem">${esc(q.stem)}</p>
-                    <p class="rev-right">الصح ${keys[i]}: ${esc(q.options[q.correct])}</p>
+                    <p class="rev-right">Answer ${keys[i]}: ${esc(q.options[q.correct])}</p>
                     <p class="rev-why">${esc(q.why)}</p>
                     <p class="fb-ref">${esc(q.ref)}</p></div>`;
             })
             .join('');
         app.innerHTML = `${nav('exams')}
-        <header class="head"><h1>${esc(exam.title)}</h1><p class="fact">${total} سؤال · ${clock(state.s)}</p><p class="intro">${esc(exam.scope)}</p></header>
-        <section><h2>النتيجة</h2>
-        ${scoreHTML('نتيجة الامتحان', correct, answered - correct, total - answered, 'أعد المحاولة في الأسئلة الغلط بس')}
-        ${total - answered > 0 ? `<p class="p">فيه ${total - answered} سؤال مش متجاوب. تقدر ترجع للامتحان وتكملهم.</p>` : ''}
-        <div class="bar"><button type="button" class="btn" data-act="resume">رجع للامتحان وأكمل الناقص</button></div>
+        <header class="head"><h1>${esc(exam.title)}</h1><p class="fact">${total} questions · ${clock(state.s)}</p><p class="intro">${esc(exam.scope)}</p></header>
+        <section><h2>Score</h2>
+        ${scoreHTML('Exam score', correct, answered - correct, total - answered, 'Retry only the wrong questions')}
+        ${total - answered > 0 ? `<p class="p">${total - answered} questions are still unanswered. You can go back into the exam and finish them.</p>` : ''}
+        <div class="bar"><button type="button" class="btn" data-act="resume">Back to the exam to finish</button></div>
         </section>
-        <section><h2>مراجعة كل سؤال</h2><div class="review">${review}</div></section>`;
+        <section><h2>Review every question</h2><div class="review">${review}</div></section>`;
         app.querySelectorAll('[data-act="resume"]').forEach((button) =>
             button.addEventListener('click', () => {
                 const next = { ...state, d: 0 };
@@ -365,30 +365,30 @@ function renderExam(id) {
         .join('');
 
     app.innerHTML = `${nav('exams')}
-    <header class="head"><h1>${esc(exam.title)}</h1><p class="fact">${total} سؤال</p><p class="intro">${esc(exam.scope)}</p></header>
+    <header class="head"><h1>${esc(exam.title)}</h1><p class="fact">${total} questions</p><p class="intro">${esc(exam.scope)}</p></header>
     <div class="exam-top">
         <span class="clock" id="clock">${clock(examElapsed(state))}</span>
-        <span class="exam-count">جاوبت ${answered} من ${total}</span>
-        <button type="button" class="btn btn-small" data-act="grid">${showGrid ? 'اخفي الشبكة' : 'شبكة الأسئلة'}</button>
+        <span class="exam-count">Answered ${answered} of ${total}</span>
+        <button type="button" class="btn btn-small" data-act="grid">${showGrid ? 'Hide grid' : 'Question grid'}</button>
     </div>
     ${
         showGrid
-            ? `<div class="grid-wrap"><div class="grid-head"><span>شبكة الأسئلة</span><span>${answered} من ${total}</span></div>
+            ? `<div class="grid-wrap"><div class="grid-head"><span>Question grid</span><span>${answered} of ${total}</span></div>
                <div class="grid">${grid}</div>
-               <p class="legend"><span><i class="dot dot-ok"></i> صح</span><span><i class="dot dot-bad"></i> غلط</span><span><i class="dot dot-flag"></i> مُعلَّم للمراجعة</span><span><i class="dot"></i> لسه</span></p></div>`
+               <p class="legend"><span><i class="dot dot-ok"></i> Correct</span><span><i class="dot dot-bad"></i> Wrong</span><span><i class="dot dot-flag"></i> Flagged</span><span><i class="dot"></i> Left</span></p></div>`
             : ''
     }
     <div id="q-slot">${questionHTML(exam.questions[cursor], cursor + 1, total, answers[cursor] || '-')}</div>
     <div class="bar">
-        <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>السابق</button>
-        <button type="button" class="btn" data-act="next" ${cursor === total - 1 ? 'disabled' : ''}>التالي</button>
-        <button type="button" class="btn" data-act="skip">تخطي</button>
+        <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
+        <button type="button" class="btn" data-act="next" ${cursor === total - 1 ? 'disabled' : ''}>Next</button>
+        <button type="button" class="btn" data-act="skip">Skip</button>
         <button type="button" class="btn" data-flag="${flags[cursor] === '1' ? '1' : '0'}" data-act="flag">${
-        flags[cursor] === '1' ? 'شيل العلامة' : 'علّم للمراجعة'
+        flags[cursor] === '1' ? 'Clear flag' : 'Flag for review'
     }</button>
-        <button type="button" class="btn btn-primary" data-act="finish">إنهاء الامتحان</button>
+        <button type="button" class="btn btn-primary" data-act="finish">Finish exam</button>
     </div>
-    <p class="foot">الإجابة بتتقفل أول ما تختار، والصحة والغلط بيظهروا فورًا مع تفسير. المؤقت بيعد تصاعدي ومالوش سقف، ومش بيقفل حاجة. تقدمك بيتحفظ تلقائيًا.</p>`;
+    <p class="foot">An answer locks as soon as you pick it, and right and wrong show immediately with an explanation. The clock counts up with no limit and closes nothing. Your progress saves itself.</p>`;
 
     if (examTimer) clearInterval(examTimer);
     examTimer = setInterval(() => {
@@ -467,21 +467,21 @@ let showGrid = true;
 
 function renderMissing() {
     app.onclick = null;
-    app.innerHTML = `${nav('home')}<header class="head"><h1>الصفحة مش موجودة</h1>
-    <p class="intro">الرابط ده مش متطابق مع أي درس أو امتحان.</p></header>
-    <a class="btn" href="#/">رجع للرئيسية</a>`;
+    app.innerHTML = `${nav('home')}<header class="head"><h1>Page not found</h1>
+    <p class="intro">That link does not match any lecture or exam.</p></header>
+    <a class="btn" href="#/">Back to the home page</a>`;
 }
 
 function renderLessonsIndex() {
     app.onclick = null;
     app.innerHTML = `${nav('lessons')}
-    <header class="head"><h1>الدروس</h1><p class="fact">${lessons.length} محاضرات</p></header>
+    <header class="head"><h1>Lectures</h1><p class="fact">${lessons.length} lectures</p></header>
     <div class="list">${lessons
         .map(
             (lesson) => `<a class="row" href="#/lesson/${lesson.id}"><span class="row-main">
             <span class="row-title">${esc(lesson.title)}</span>
-            <span class="row-sub">${esc(lesson.no)} · ${lessonCount(lesson)} سؤال</span></span>
-            <span class="row-go">افتح</span></a>`
+            <span class="row-sub">${esc(lesson.no)} · ${lessonCount(lesson)} questions</span></span>
+            <span class="row-go">Open</span></a>`
         )
         .join('')}</div>`;
 }
@@ -489,13 +489,13 @@ function renderLessonsIndex() {
 function renderExamsIndex() {
     app.onclick = null;
     app.innerHTML = `${nav('exams')}
-    <header class="head"><h1>الامتحانات</h1><p class="fact">${examsList.length} امتحانات</p></header>
+    <header class="head"><h1>Exams</h1><p class="fact">${examsList.length} exams</p></header>
     <div class="list">${examsList
         .map(
             (exam) => `<a class="row" href="#/exam/${exam.id}"><span class="row-main">
             <span class="row-title">${esc(exam.title)}</span>
-            <span class="row-sub">${esc(exam.scope)} · ${exam.questions.length} سؤال</span></span>
-            <span class="row-go">ابدأ</span></a>`
+            <span class="row-sub">${esc(exam.scope)} · ${exam.questions.length} questions</span></span>
+            <span class="row-go">Start</span></a>`
         )
         .join('')}</div>`;
 }
