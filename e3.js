@@ -2,290 +2,290 @@
 export const L3 = [
  {
   "id": "lec9",
-  "no": "محاضرة 9",
-  "title": "الأخلاق والقوانين البيئية",
-  "track": "أخلاقيات",
-  "source": "9-Environmental ethics and laws.pdf — 32 صفحة",
-  "summary": "المحاضرة تشرح تغير المناخ والغازات الدافئة، وتعريف الأخلاق البيئية ولاعبيها، والتنمية المستدامة وأهدافها، وتحليل دورة الحياة، وبعدها أنواع القانون البيئي الستة: من الأمر والنهي إلى مبدأ الحيطة ومبدأ الملوّث يدفع.",
+  "no": "Lecture 9",
+  "title": "Environmental ethics and law",
+  "track": "ethics",
+  "source": "9-Environmental ethics and laws.pdf — 32 slides",
+  "summary": "The lecture covers climate change and greenhouse gases, what environmental ethics is and who the players are, sustainable development and its goals, life cycle analysis, and then the six kinds of environmental law, from command and control to the precautionary principle and the polluter pays principle.",
   "parts": [
    {
     "id": "p1",
-    "title": "تغير المناخ والغازات الدافئة",
+    "title": "Climate change and greenhouse gases",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "تغير المناخ: تغير في أنماط المناخ العالمي أو الإقليمي، خصوصًا تغير ظاهر من منتصف أواخر القرن العشرين، ويُعزى بشكل كبير لزيادة مستويات ثاني أكسيد الكربون في الغلاف الجوي الناتجة عن استخدام الوقود الأحفوري.",
-       "الغازات الدافئة (greenhouse gases): غازات في الغلاف الجوي تحبس حرارة الشمس قرب سطح الأرض، مثل الزجاج في الصوبة. وتشمل ثاني أكسيد الكربون، والميثان، وأكسيد النيتروز، وبخار الماء.",
-       "الأنشطة البشرية مسؤولة عن كل الزيادة تقريبًا في غازات الدفيئة في الغلاف الجوي خلال آخر 150 سنة."
+       "Climate change: a change in the patterns of global or regional climate, above all a change evident from the mid to late twentieth century, attributed largely to rising atmospheric carbon dioxide from the use of fossil fuels.",
+       "Greenhouse gases: gases in the atmosphere that trap the sun's heat near the earth's surface, like the glass of a greenhouse. They include carbon dioxide, methane, nitrous oxide and water vapour.",
+       "Human activity is responsible for almost all of the increase in atmospheric greenhouse gases over the last 150 years."
       ]
      }
     ],
     "questions": [
      {
       "id": "l9q1",
-      "stem": "أي وصف يطابق تعريف تغير المناخ في المحاضرة؟",
+      "stem": "Which description matches the lecture's definition of climate change?",
       "options": [
-       "تغير في أنماط الرياح المحلية",
-       "ظاهرة طبيعية لا علاقة لها بالبشر",
-       "ارتفاع درجة الحرارة في الصيف فقط",
-       "تغير في أنماط المناخ العالمي أو الإقليمي، ظاهر من منتصف أواخر القرن العشرين، ويُعزى بدرجة كبيرة لزيادة ثاني أكسيد الكربون الناتج عن الوقود الأحفوري"
+       "A change in local wind patterns",
+       "A natural phenomenon with no relation to humans",
+       "A rise in summer temperatures only",
+       "A change in the patterns of global or regional climate, evident from the mid to late twentieth century, attributed largely to rising carbon dioxide from fossil fuels"
       ],
       "correct": 3,
-      "why": "المحاضرة تعرّف تغير المناخ بأنه تغير في أنماط المناخ العالمي أو الإقليمي، خصوصًا من منتصف أواخر القرن العشرين، ويُعزى بدرجة كبيرة لزيادة مستويات ثاني أكسيد الكربون الناتجة عن استخدام الوقود الأحفوري.",
-      "ref": "محاضرة 9 — شريحة 4"
+      "why": "The lecture defines climate change as a change in the patterns of global or regional climate, especially from the mid to late twentieth century, attributed largely to rising atmospheric carbon dioxide from the use of fossil fuels.",
+      "ref": "Lecture 9 — slide 4"
      },
      {
       "id": "l9q2",
-      "stem": "أي مجموعة تمثل الغازات الدافئة التي تذكرها المحاضرة؟",
+      "stem": "Which set is the greenhouse gases the lecture names?",
       "options": [
-       "ثاني أكسيد الكربون والميثان وأكسيد النيتروز وبخار الماء",
-       "الأكسجين والنيتروجين والهيدروجين",
-       "ثاني أكسيد الكبريت والرصاص فقط",
-       "الأوزون والكلور فقط"
+       "Carbon dioxide, methane, nitrous oxide and water vapour",
+       "Oxygen, nitrogen and hydrogen",
+       "Sulphur dioxide and lead only",
+       "Ozone and chlorine only"
       ],
       "correct": 0,
-      "why": "المحاضرة تعدد الغازات الدافئة: ثاني أكسيد الكربون، والميثان، وأكسيد النيتروز، وبخار الماء، وتصفها بأنها تحبس حرارة الشمس قرب سطح الأرض كالزجاج في الصوبة.",
-      "ref": "محاضرة 9 — شريحة 6"
+      "why": "The lecture lists carbon dioxide, methane, nitrous oxide and water vapour, describing them as gases that trap the sun's heat near the surface like the glass of a greenhouse.",
+      "ref": "Lecture 9 — slide 6"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "الأخلاق البيئية ولاعبوها",
+    "title": "Environmental ethics and its players",
     "blocks": [
      {
       "k": "p",
-      "text": "الأخلاق البيئية هي دراسة العلاقات الأخلاقية بين البشر والبيئة الطبيعية، بما فيها الكائنات غير البشرية التي تعيش فيها أو تتكون منها."
+      "text": "Environmental ethics is the study of the moral relations between human beings and the natural environment, including the non-human beings that live in it or are made of it."
      },
      {
       "k": "bullets",
       "items": [
-       "المهندسون: الفرد يمكن أن يصنع فرقًا، ومع أن أفعاله محدودة داخل الشركات فهو يشارك المسؤولية مع كثيرين، وهو في موقع فريد ليكون عامل تغيير كتجريبي مسؤول، وهذا يحتاج التزامات شخصية غالبًا متجذرة في أطر أخلاقية أو دينية أوسع.",
-       "الشركات: في المناخ الحالي، من مصلحة الشركة تجاريًا أن يراها الجمهور مسؤولة بيئيًا، بل رائدة في إيجاد حلول مبتكرة.",
-       "الحكومة: قوانينها ولوائحها هي نقطة الصدام في الخلافات البيئية، مع أدوات مثل تقييم التكنولوجيا والحوافز والضرائب.",
-       "المجتمعات: على المستوى المحلي وحتى مستوى الولاية مسؤولية خاصة للحفاظ على الموارد الطبيعية والجمال للأجيال القادمة."
+       "Engineers: an individual can make a difference, and although his actions are limited within firms he shares responsibility with many others; he is in a unique position to be an agent of change as a responsible experimenter, which calls for personal commitments often rooted in wider moral or religious frameworks.",
+       "Firms: in the present climate it is in a firm's commercial interest to be seen by the public as environmentally responsible, even as a leader in finding innovative solutions.",
+       "Government: its laws and regulations are the lightning rod of environmental disputes, with tools such as technology assessment, incentives and taxes.",
+       "Communities: at local level and up to state level there is a particular responsibility to preserve natural resources and beauty for coming generations."
       ]
      }
     ],
     "questions": [
      {
       "id": "l9q3",
-      "stem": "أي وصف للأخلاق البيئية يطابق المحاضرة؟",
+      "stem": "Which description of environmental ethics matches the lecture?",
       "options": [
-       "دراسة الاقتصاد الأخضر",
-       "دراسة الطقس والمناخ",
-       "دراسة العلاقات الأخلاقية بين البشر والبيئة الطبيعية، بما فيها الكائنات غير البشرية",
-       "دراسة قوانين حماية البيئة فقط"
+       "The study of the green economy",
+       "The study of weather and climate",
+       "The study of the moral relations between humans and the natural environment, including non-human beings",
+       "The study of environmental protection statutes only"
       ],
       "correct": 2,
-      "why": "المحاضرة تعرّف الأخلاق البيئية بأنها دراسة العلاقات الأخلاقية بين البشر والبيئة الطبيعية، بما فيها الكائنات غير البشرية التي تعيش فيها أو تتكون منها.",
-      "ref": "محاضرة 9 — شريحة 9"
+      "why": "The lecture defines environmental ethics as the study of the moral relations between human beings and the natural environment, including the non-human beings that live in it or are made of it.",
+      "ref": "Lecture 9 — slide 9"
      },
      {
       "id": "l9q4",
-      "stem": "ليه المحاضرة تقول إن المهندس في موقع فريد ليكون عامل تغيير بيئي؟",
+      "stem": "Why does the lecture say the engineer is in a unique position to be an agent of environmental change?",
       "options": [
-       "لأنه يملك سلطة إصدار القوانين",
-       "لأنه يشارك في المسؤولية كتجريبي مسؤول ويمكنه التأثير داخل الشركة، لكن ذلك يحتاج التزامات شخصية متجذرة في أطر أخلاقية أو دينية أوسع",
-       "لأنه المسؤول الوحيد عن البيئة",
-       "لأن أفعاله غير محدودة"
+       "Because he has the power to issue laws",
+       "Because he shares responsibility as a responsible experimenter and can exert influence inside the firm, though that calls for personal commitments rooted in wider moral or religious frameworks",
+       "Because he is solely responsible for the environment",
+       "Because his actions have no limits"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن أفعال المهندس محدودة داخل الشركات ويشارك المسؤولية مع كثيرين، لكنه في موقع فريد ليكون عامل تغيير كتجريبي مسؤول، وأن ذلك يحتاج التزامات شخصية غالبًا متجذرة في أطر أخلاقية أو دينية أوسع.",
-      "ref": "محاضرة 9 — شريحة 10"
+      "why": "The lecture says the engineer's actions are limited within firms and he shares responsibility with many others, but he is in a unique position to be an agent of change as a responsible experimenter, which calls for personal commitments often rooted in wider moral or religious frameworks.",
+      "ref": "Lecture 9 — slide 10"
      },
      {
       "id": "l9q5",
-      "stem": "أي دور تذكره المحاضرة للحكومة في الأخلاق البيئية؟",
+      "stem": "What role does the lecture give government in environmental ethics?",
       "options": [
-       "الدور الأخلاقي الوحيد",
-       "قوانينها ولوائحها هي نقطة الصدام في الخلافات البيئية، مع أدوات مثل تقييم التكنولوجيا والحوافز والضرائب",
-       "دور تمويل الشركات فقط",
-       "لا دور لها"
+       "The only moral role",
+       "Its laws and regulations are the lightning rod of environmental disputes, with tools such as technology assessment, incentives and taxes",
+       "Financing firms only",
+       "No role at all"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن قوانين الحكومة ولوائحها هي نقطة الصدام (lightning rod) في الخلافات البيئية، وتذكر أدوات مثل تقييم التكنولوجيا والحوافز والضرائب.",
-      "ref": "محاضرة 9 — شريحة 11"
+      "why": "The lecture says government laws and regulations are the lightning rod of environmental disputes, and names tools such as technology assessment, incentives and taxes.",
+      "ref": "Lecture 9 — slide 11"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "التنمية المستدامة والأهداف العالمية",
+    "title": "Sustainable development and the global goals",
     "blocks": [
      {
       "k": "p",
-      "text": "التنمية المستدامة: تنمية تلبّي احتياجات الحاضر دون المساس بقدرة الأجيال القادمة على تلبية احتياجاتها (لجنة الأمم المتحدة للبيئة والتنمية). المصطلح ظهر في السبعينيات وانتشر في الثمانينيات والتسعينيات، ونشرت الأمم المتحدة «مستقبلنا المشترك» سنة 1987."
+      "text": "Sustainable development: development that meets the needs of the present without compromising the ability of future generations to meet their own needs (the UN Commission on Environment and Development). The term appeared in the 1970s and spread in the 1980s and 1990s, and the United Nations published \"Our Common Future\" in 1987."
      },
      {
       "k": "bullets",
       "items": [
-       "تعريفات الاستدامة تكشف توترًا بين مثاليْن: حماية البيئة للأجيال القادمة، وتسهيل النمو الاقتصادي في المجتمعات الأقل تقدمًا، وقد يكون لكل من الدول المتقدمة والنامية رأي مختلف في من يحمل عبء الحماية ومن يستفيد من النمو، أي أننا نحتاج النظر في المساواة الاجتماعية، وعلى المستوى العالمي يجب إشراك الحوكمة.",
-       "اتفاقية الأمم المتحدة الإطارية لتغير المناخ: معاهدة بيئية دولية تعالج تغير المناخ، تفاوضت عليها ووقّعتها 154 دولة في مؤتمر الأمم المتحدة للبيئة والتنمية (قمة الأرض) في ريو دي جانيرو 3–14 يونيو 1992.",
-       "مؤتمر الأطراف (COP) هو أعلى هيئة لاتخاذ القرار في الاتفاقية، وفيه تُراجع الدول تنفيذ الاتفاقية والأدوات القانونية، وتتخذ القرارات، ومن مهامه مراجعة البلاغات الوطنية وقوائم الانبعاثات وتقييم الآثار والتقدم، ويجتمع كل سنة، وأول اجتماع كان في برلين مارس 1995.",
-       "أهداف التنمية المستدامة (SDG): صدرت 2016 بهدف 2030، 17 هدفًا، دعوة للعمل لكل الدول فقيرة وغنية ومتوسطة لتعزيز الازدهار مع حماية الكوكب، وتربط إنهاء الفقر ببناء النمو الاقتصادي ومعالجة الاحتياجات الاجتماعية مع التصدي لتغير المناخ وحماية البيئة.",
-       "الهدف 13 (العمل المناخي): الأمين العام للأمم المتحدة اقترح ستة إجراءات إيجابية مناخيًا: التحول الأخضر وإزالة الكربون، ووظائف خضراء ونمو مستدام شامل، واقتصاد أخضر أكثر مرونة وعدلًا، والاستثمار في حلول مستدامة مع إنهاء دعم الوقود الأحفوري وجعل الملوّث يدفع، ومواجهة كل مخاطر المناخ، والتعاون لأن أي دولة لا تنجح وحدها."
+       "Definitions of sustainability reveal a tension between two ideals: protecting the environment for future generations, and enabling economic growth in less developed societies, and developed and developing countries may each take a different view of who carries the burden of protection and who benefits from growth, which means social equity has to be considered, and at global level governance has to be involved.",
+       "The UN Framework Convention on Climate Change: an international environmental treaty addressing climate change, negotiated and signed by 154 states at the UN Conference on Environment and Development (the Earth Summit) in Rio de Janeiro, 3-14 June 1992.",
+       "The Conference of the Parties (COP) is the highest decision-making body of the convention, where states review implementation and legal instruments and take decisions; its tasks include reviewing national communications and emission inventories and assessing impacts and progress, it meets every year, and its first meeting was in Berlin in March 1995.",
+       "The Sustainable Development Goals (SDGs): issued in 2016 with a 2030 target, 17 goals, a call to action for all countries poor, rich and middle income to promote prosperity while protecting the planet, tying the end of poverty to building economic growth and addressing social needs while tackling climate change and protecting the environment.",
+       "Goal 13 (climate action): the UN Secretary-General proposed six climate-positive actions: a green transition and decarbonisation, green jobs and inclusive sustainable growth, a greener and more resilient and fair economy, investment in sustainable solutions with an end to fossil fuel subsidies and making the polluter pay, confronting every climate risk, and cooperation because no country succeeds alone."
       ]
      }
     ],
     "questions": [
      {
       "id": "l9q6",
-      "stem": "أي تعريف للتنمية المستدامة تطابقه المحاضرة؟",
+      "stem": "Which definition of sustainable development does the lecture give?",
       "options": [
-       "تنمية تعتمد على الوقود الأحفوري",
-       "حماية البيئة على حساب النمو",
-       "تنمية تزيد النمو الاقتصادي بأي ثمن",
-       "تنمية تلبّي احتياجات الحاضر دون المساس بقدرة الأجيال القادمة على تلبية احتياجاتها"
+       "Development that relies on fossil fuels",
+       "Protecting the environment at the expense of growth",
+       "Development that maximises economic growth at any cost",
+       "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs"
       ],
       "correct": 3,
-      "why": "المحاضرة تنقل تعريف لجنة الأمم المتحدة للبيئة والتنمية: تنمية تلبّي احتياجات الحاضر دون المساس بقدرة الأجيال القادمة على تلبية احتياجاتها.",
-      "ref": "محاضرة 9 — شريحة 13"
+      "why": "The lecture carries the UN Commission on Environment and Development definition: development that meets the needs of the present without compromising the ability of future generations to meet their own needs.",
+      "ref": "Lecture 9 — slide 13"
      },
      {
       "id": "l9q7",
-      "stem": "إيه التوتر الذي تكشفه تعريفات الاستدامة كما تذكر المحاضرة؟",
+      "stem": "What tension do definitions of sustainability reveal, as the lecture describes it?",
       "options": [
-       "بين الدول الغنية والفقيرة في عدد السكان",
-       "بين حماية البيئة للأجيال القادمة وتسهيل النمو الاقتصادي في المجتمعات الأقل تقدمًا، مع الحاجة للنظر في المساواة الاجتماعية والحوكمة",
-       "بين المهندسين والحكومات في الأجور",
-       "بين الشركات والعملاء في الأسعار"
+       "Between rich and poor countries over population",
+       "Between protecting the environment for future generations and enabling economic growth in less developed societies, with social equity and governance needing consideration",
+       "Between engineers and governments over pay",
+       "Between firms and customers over prices"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن التعريفات تكشف توترًا بين حماية البيئة للأجيال القادمة وتسهيل النمو الاقتصادي في المجتمعات الأقل تقدمًا، وأن الآراء تختلف بين الدول المتقدمة والنامية في من يحمل العبء ومن يستفيد، فتحتاج النظر في المساواة الاجتماعية وإشراك الحوكمة عالميًا.",
-      "ref": "محاضرة 9 — شريحة 14"
+      "why": "The lecture says the definitions reveal a tension between protecting the environment for future generations and enabling economic growth in less developed societies, with differing views on who carries the burden and who benefits, so social equity and global governance have to be considered.",
+      "ref": "Lecture 9 — slide 14"
      },
      {
       "id": "l9q8",
-      "stem": "إيه COP، وإمتى اجتمع أول مرة؟",
+      "stem": "What is COP, and when did it first meet?",
       "options": [
-       "مجلس إدارة برنامج الأمم المتحدة للبيئة، وأول اجتماع 1992",
-       "هيئة قضائية دولية، وأول اجتماع 2000",
-       "مؤتمر تجاري للطاقة، وأول اجتماع 1987",
-       "مؤتمر الأطراف، أعلى هيئة لاتخاذ القرار في اتفاقية المناخ، وأول اجتماع كان في برلين مارس 1995"
+       "The board of the UN Environment Programme, first meeting in 1992",
+       "An international court, first meeting in 2000",
+       "A trade conference on energy, first meeting in 1987",
+       "The Conference of the Parties, the highest decision-making body of the climate convention, first meeting in Berlin in March 1995"
       ],
       "correct": 3,
-      "why": "المحاضرة تذكر أن مؤتمر الأطراف هو أعلى هيئة لاتخاذ القرار في الاتفاقية، وأنه يجتمع كل سنة، وأن أول اجتماع له كان في برلين بألمانيا في مارس 1995.",
-      "ref": "محاضرة 9 — شريحة 16"
+      "why": "The lecture says the Conference of the Parties is the highest decision-making body of the convention, that it meets every year, and that its first meeting was in Berlin, Germany, in March 1995.",
+      "ref": "Lecture 9 — slide 16"
      },
      {
       "id": "l9q9",
-      "stem": "أهداف التنمية المستدامة: إمتى صدرت، وكام هدف، وإيه هدفها الزمني؟",
+      "stem": "The Sustainable Development Goals: when were they issued, how many are there, and what is their target date?",
       "options": [
-       "صدرت 2020، وعددها 20 هدفًا، بهدف 2040",
-       "صدرت 2016، وعددها 17 هدفًا، بهدف 2030",
-       "صدرت 1992، وعددها 17 هدفًا، بهدف 2000",
-       "صدرت 2010، وعددها 10 أهداف، بهدف 2020"
+       "Issued in 2020, 20 goals, with a 2040 target",
+       "Issued in 2016, 17 goals, with a 2030 target",
+       "Issued in 1992, 17 goals, with a 2000 target",
+       "Issued in 2010, 10 goals, with a 2020 target"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن الأهداف صدرت في 2016 بهدف 2030، وأنها 17 هدفًا لتحويل عالمنا، ودعوة للعمل من كل الدول لتعزيز الازدهار مع حماية الكوكب.",
-      "ref": "محاضرة 9 — شريحة 18"
+      "why": "The lecture says the goals were issued in 2016 with a 2030 target, that there are 17 goals, and that they are a call to action for all countries to promote prosperity while protecting the planet.",
+      "ref": "Lecture 9 — slide 18"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "تحليل دورة الحياة والقانون البيئي",
+    "title": "Life cycle analysis and environmental law",
     "blocks": [
      {
       "k": "p",
-      "text": "تحليل دورة الحياة (LCA) تقنية لتقييم الآثار البيئية المرتبطة بكل مراحل حياة المنتج من المهد إلى اللحد: من استخراج المواد الخام، مرورًا بمعالجة المواد والتصنيع والتوزيع والاستخدام والإصلاح والصيانة، وحتى التخلص أو إعادة التدوير. ويساعد في تجنب نظرة ضيقة عبر حصر مدخلات الطاقة والمواد والإطلاقات البيئية، وتقييم الآثار المحتملة، وتفسير النتائج لاتخاذ قرار أكثر وعيًا."
+      "text": "Life cycle analysis (LCA) is a technique for assessing the environmental impacts associated with every stage of a product's life from cradle to grave: raw material extraction, through material processing, manufacture, distribution, use, repair and maintenance, to disposal or recycling. It helps avoid a narrow view by inventorying energy and material inputs and environmental releases, assessing the potential impacts, and interpreting the results so as to make a better informed decision."
      },
      {
       "k": "p",
-      "text": "القانون البيئي: مبادئ وسياسات وتوجيهات ولوائح تُسنّ وتُنفّذ من جهات محلية أو وطنية أو دولية لتنظيم تعامل الإنسان مع العالم غير البشري. وفي أواخر القرن العشرين تطور من لوائح صحة عامة إلى حماية صحة الإنسان والطبيعة غير البشرية معًا."
+      "text": "Environmental law: principles, policies, directives and regulations enacted and enforced by local, national or international bodies to regulate human dealings with the non-human world. In the late twentieth century it developed from public health regulation into protecting both human health and non-human nature."
      },
      {
       "k": "bullets",
       "items": [
-       "1) تشريع الأمر والنهي (command and control): معظم القانون البيئي من هذا النوع، وله ثلاثة عناصر: تحديد نوع نشاط ضار بالبيئة، وفرض شروط أو معايير محددة عليه، وتحريم صور النشاط التي لا تلتزم بالشروط. مثال: قانون مكافحة تلوث المياه الفدرالي الأمريكي 1972 الذي ينظم تصريف الملوثات في المياه الصالحة للملاحة.",
-       "2) تكليفات تقييم الأثر البيئي: تحدد عتبة التأثير الذي يستلزم إعداد تقييم، وأهداف التقييم، ومتطلبات ضمان اعتبار التقييم عند تقرير المضي في النشاط أو بديل. مثال: قانون السياسة البيئية الوطني الأمريكي 1969 الذي يطلب بيان أثر بيئي لأي إجراء فدرالي كبير يؤثر جوهريًا على جودة بيئة الإنسان، مع تحليل الأثر ودراسة بدائل بما فيها بديل «عدم العمل».",
-       "3) الحوافز الاقتصادية: ضرائب تلوث، ودعم للتقنيات النظيفة، وخلق أسواق في الحماية أو التلوث. مثال: ضرائب على انبعاثات ثاني أكسيد الكربون في الدنمارك وهولندا والسويد.",
-       "4) مخططات الحجز (set-aside): حجز أراضٍ ومياه في حالتها الطبيعية. مثال: معظم الأراضي المملوكة للحكومة الفدرالية في أمريكا (نحو ثلث مساحة البلد) لا تُطوَّر إلا بموافقة جهة فدرالية.",
-       "5) مبدأ الحيطة (precautionary principle): لو فيه شك قوي إن نشاطًا قد يكون له آثار ضارة بالبيئة، فالأفضل التحكم فيه الآن بدل انتظار دليل علمي قاطع، وهي متسقة مع التفاؤل الحذر. مثال: لوائح أو حظر لملوثات ثابتة مثل الأسبستوس بناءً على مؤشرات مبكرة للضرر.",
-       "6) مبدأ «الملوّث يدفع»: كثير من الاقتصاديين يرون أن الضرر البيئي سببه منتجون «يُخارجون» تكاليف أنشطتهم، فالهدف من كثير من اللوائح إجبار الملوثين على تحمل التكاليف الحقيقية للتلوث، مع صعوبة حسابها بدقة. مثال: ضرائب الكربون التي ترفع تكلفة النقل الملوّث."
+       "1) Command and control legislation: most environmental law is of this kind, with three elements: identifying a type of activity harmful to the environment, imposing specified conditions or standards on it, and prohibiting forms of the activity that fail to comply. Example: the US Federal Water Pollution Control Act of 1972, regulating discharge of pollutants into navigable waters.",
+       "2) Environmental impact assessment mandates: they set the threshold of impact that requires an assessment, the goals of the assessment, and requirements ensuring the assessment is considered when deciding whether to proceed with the activity or an alternative. Example: the US National Environmental Policy Act of 1969, requiring an environmental impact statement for any major federal action significantly affecting the quality of the human environment, with analysis of the impact and a study of alternatives including the no-action alternative.",
+       "3) Economic incentives: pollution taxes, subsidies for clean technologies, and creating markets in protection or pollution. Example: carbon dioxide taxes in Denmark, the Netherlands and Sweden.",
+       "4) Set-aside schemes: reserving land and water in its natural state. Example: most federally owned land in America (about a third of the country) is not developed without federal approval.",
+       "5) The precautionary principle: where there is strong suspicion that an activity may have harmful environmental effects, it is better to control it now than to wait for conclusive scientific proof, which is consistent with cautious optimism. Example: regulation or bans on persistent pollutants such as asbestos based on early indications of harm.",
+       "6) The polluter pays principle: many economists hold that environmental damage is caused by producers who externalise the costs of their activities, so much regulation aims to force polluters to bear the real costs of pollution, though those costs are hard to calculate precisely. Example: carbon taxes that raise the cost of polluting transport."
       ]
      }
     ],
     "questions": [
      {
       "id": "l9q10",
-      "stem": "شركة تريد تقييم الأثر البيئي لمنتج من استخراج المواد الخام حتى التخلص منه. إيه الأداة؟",
+      "stem": "A company wants to assess a product's environmental impact from raw material extraction to disposal. Which tool?",
       "options": [
-       "دراسة جدوى مالية",
-       "تحليل التكلفة والمنفعة",
-       "تحليل المخاطر المالية",
-       "تحليل دورة الحياة (LCA)"
+       "A financial feasibility study",
+       "Cost-benefit analysis",
+       "Financial risk analysis",
+       "Life cycle analysis"
       ],
       "correct": 3,
-      "why": "المحاضرة تعرّف تحليل دورة الحياة بأنه تقنية لتقييم الآثار البيئية المرتبطة بكل مراحل حياة المنتج من المهد إلى اللحد، من استخراج المواد الخام حتى التخلص أو إعادة التدوير.",
-      "ref": "محاضرة 9 — شريحة 21"
+      "why": "The lecture defines life cycle analysis as a technique for assessing environmental impacts across every stage of a product's life from cradle to grave, from raw material extraction to disposal or recycling.",
+      "ref": "Lecture 9 — slide 21"
      },
      {
       "id": "l9q11",
-      "stem": "قانون يحدد نوع نشاط ضار بالبيئة، ويفرض شروطًا عليه، ويحرم الصور غير الملتزمة. إيه نوع القانون البيئي؟",
+      "stem": "A law identifies a type of activity harmful to the environment, imposes conditions on it, and prohibits non-compliant forms. Which kind of environmental law is that?",
       "options": [
-       "مخططات حجز",
-       "حوافز اقتصادية",
-       "مبدأ الحيطة",
-       "تشريع الأمر والنهي (command and control)"
+       "Set-aside schemes",
+       "Economic incentives",
+       "The precautionary principle",
+       "Command and control legislation"
       ],
       "correct": 3,
-      "why": "المحاضرة تعرض تشريع الأمر والنهي بعناصره الثلاثة: تحديد نوع النشاط الضار، وفرض شروط أو معايير، وتحريم الصور غير الملتزمة، وتضرب مثال قانون مكافحة تلوث المياه الأمريكي 1972.",
-      "ref": "محاضرة 9 — شريحة 26"
+      "why": "The lecture presents command and control legislation with its three elements, identifying the harmful activity, imposing conditions or standards, and prohibiting non-compliant forms, and gives the US water pollution act of 1972 as its example.",
+      "ref": "Lecture 9 — slide 26"
      },
      {
       "id": "l9q12",
-      "stem": "دولة فرضت ضريبة على انبعاثات ثاني أكسيد الكربون لتشجيع حماية البيئة. إيه نوع الأداة؟",
+      "stem": "A state imposes a tax on carbon dioxide emissions to encourage environmental protection. Which kind of instrument is that?",
       "options": [
-       "تقييم أثر بيئي",
-       "تشريع أمر ونهي",
-       "حوافز اقتصادية",
-       "مخطط حجز"
+       "An environmental impact assessment",
+       "Command and control legislation",
+       "An economic incentive",
+       "A set-aside scheme"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن الحوافز الاقتصادية تشمل ضرائب التلوث، ودعم التقنيات النظيفة، وخلق أسواق في الحماية أو التلوث، وتضرب مثال ضرائب ثاني أكسيد الكربون في الدنمارك وهولندا والسويد.",
-      "ref": "محاضرة 9 — شريحة 28"
+      "why": "The lecture says economic incentives include pollution taxes, subsidies for clean technologies and creating markets in protection or pollution, and gives carbon dioxide taxes in Denmark, the Netherlands and Sweden as the example.",
+      "ref": "Lecture 9 — slide 28"
      },
      {
       "id": "l9q13",
-      "stem": "مادة ظهرت مؤشرات مبكرة على ضررها، وجهة تنظيمية قررت تقييدها قبل اكتمال الدليل العلمي القاطع. إيه المبدأ؟",
+      "stem": "A substance shows early indications of harm, and a regulator restricts it before conclusive scientific proof is complete. Which principle is that?",
       "options": [
-       "مبدأ الملوّث يدفع",
-       "مبدأ الحيطة (precautionary principle)",
-       "تقييم الأثر البيئي",
-       "مخططات الحجز"
+       "The polluter pays principle",
+       "The precautionary principle",
+       "Environmental impact assessment",
+       "Set-aside schemes"
       ],
       "correct": 1,
-      "why": "المحاضرة تعرّف مبدأ الحيطة بأنه إذا وُجد شك قوي في أن نشاطًا قد تكون له آثار ضارة بالبيئة، فالأفضل التحكم فيه الآن بدل انتظار دليل علمي قاطع، وتذكر مثال الأسبستوس، وتربطه بالتفاؤل الحذر.",
-      "ref": "محاضرة 9 — شريحة 30"
+      "why": "The lecture defines the precautionary principle as controlling an activity now rather than waiting for conclusive scientific proof where there is strong suspicion of harmful effects, gives the asbestos example, and links it to cautious optimism.",
+      "ref": "Lecture 9 — slide 30"
      },
      {
       "id": "l9q14",
-      "stem": "إيه جوهر مبدأ «الملوّث يدفع» كما تشرحه المحاضرة؟",
+      "stem": "What is the essence of the polluter pays principle as the lecture explains it?",
       "options": [
-       "إجبار الملوثين على تحمل التكاليف الحقيقية للتلوث، لأنهم يخارجون تكاليف أنشطتهم، مع صعوبة حساب هذه التكاليف بدقة",
-       "دعم الوقود الأحفوري",
-       "منع التلوث نهائيًا",
-       "معاقبة الملوث جنائيًا دائمًا"
+       "Forcing polluters to bear the real costs of pollution, because they externalise the costs of their activities, though those costs are hard to calculate precisely",
+       "Subsidising fossil fuels",
+       "Banning pollution entirely",
+       "Always prosecuting polluters criminally"
       ],
       "correct": 0,
-      "why": "المحاضرة تذكر أن كثيرًا من الاقتصاديين يرون أن الضرر البيئي سببه منتجون يخارجون تكاليف أنشطتهم، وأن هدف كثير من اللوائح إجبار الملوثين على تحمل التكاليف الحقيقية، مع صعوبة حسابها بدقة، ومثالها ضرائب الكربون.",
-      "ref": "محاضرة 9 — شريحة 31"
+      "why": "The lecture says many economists hold that environmental damage comes from producers who externalise the costs of their activities, and that much regulation aims to force polluters to bear the real costs, which are hard to calculate precisely, with carbon taxes as the example.",
+      "ref": "Lecture 9 — slide 31"
      },
      {
       "id": "l9q15",
-      "stem": "قانون يطلب بيان أثر بيئي لأي إجراء حكومي كبير، مع تحليل الأثر ودراسة بدائل بما فيها «عدم العمل». إيه نوع القانون ومثاله؟",
+      "stem": "A law requires an environmental impact statement for any major government action, with analysis of the impact and a study of alternatives including no action. Which kind of law, and which example?",
       "options": [
-       "تكليفات تقييم الأثر البيئي، ومثالها قانون السياسة البيئية الوطني الأمريكي 1969",
-       "مخططات حجز، ومثالها الأراضي الفدرالية",
-       "تشريع أمر ونهي، ومثاله قانون المياه 1972",
-       "حوافز اقتصادية، ومثالها ضرائب الكربون"
+       "Environmental impact assessment mandates, and the US National Environmental Policy Act of 1969",
+       "Set-aside schemes, and federal lands",
+       "Command and control legislation, and the water act of 1972",
+       "Economic incentives, and carbon taxes"
       ],
       "correct": 0,
-      "why": "المحاضرة تشرح تكليفات تقييم الأثر البيئي بثلاث وظائف، وتضرب مثال قانون السياسة البيئية الوطني الأمريكي 1969 الذي يطلب بيان أثر بيئي لأي إجراء فدرالي كبير يؤثر جوهريًا، مع تحليل الأثر والنظر في بدائل بما فيها بديل عدم العمل.",
-      "ref": "محاضرة 9 — شريحة 27"
+      "why": "The lecture explains environmental impact assessment mandates through three functions, and gives the US National Environmental Policy Act of 1969, which requires an impact statement for any major federal action with a significant effect, analysing the impact and considering alternatives including no action.",
+      "ref": "Lecture 9 — slide 27"
      }
     ]
    }
@@ -293,223 +293,223 @@ export const L3 = [
  },
  {
   "id": "leclaws",
-  "no": "القوانين المصرية",
-  "title": "القوانين المصرية: العناوين والمفاهيم",
-  "track": "قوانين",
-  "source": "Egyptian laws.pdf — 42 صفحة صور بالعربي",
-  "gap": "ملف المحاضرة كله صور مسحوبة بالعربي من غير طبقة نص. قرأته بالـ OCR، والعناوين والمفاهيم واضحة، لكن أرقام المواد والتواريخ بتطلع مشوّشة في القراءة الآلية. فالمكتوب هنا عناوين ومفاهيم ومحتوى القوانين كما تظهر في الصفحات، من غير أرقام مواد. لو الأرقام مطلوبة للامتحان، تُراجع من الملف نفسه.",
-  "summary": "المحاضرة بتعرض القوانين المصرية اللي بتخص المهندس: التحكيم، والعمل والسلامة والصحة المهنية، والبيئة (قانون 4 لسنة 1994)، وحماية حقوق الملكية الفكرية، وتنظيم الشركات (قانون 159 لسنة 1981)، والتعاقدات التي تبرمها الجهات العامة، والمنظمات النقابية.",
+  "no": "Egyptian laws",
+  "title": "Egyptian laws: headings and concepts",
+  "track": "law",
+  "source": "Egyptian laws.pdf — 42 scanned pages in Arabic",
+  "gap": "The lecture file is entirely scanned images in Arabic with no text layer. I read it by OCR: the headings and concepts are clear, but article numbers and dates come out distorted by machine reading. What is written here covers the headings, concepts and content of the statutes as they appear on the pages, without article numbers. If the numbers are needed for the exam, check them in the file itself.",
+  "summary": "The lecture presents the Egyptian statutes that concern the engineer: arbitration, labour and occupational safety and health, the environment (Law 4 of 1994), protection of intellectual property rights, regulation of companies (Law 159 of 1981), contracting by public bodies, and trade unions.",
   "parts": [
    {
     "id": "p1",
-    "title": "قانون التحكيم",
+    "title": "The arbitration law",
     "blocks": [
      {
       "k": "p",
-      "text": "الملف بيبدأ بقانون التحكيم في المواد المدنية والتجارية، ومعه نص القانون من الجريدة الرسمية: الباب الأول في الأحكام العامة، والباب الثاني في اتفاق التحكيم."
+      "text": "The file opens with the law on arbitration in civil and commercial matters, with the official gazette text: Part One on general provisions, and Part Two on the arbitration agreement."
      },
      {
       "k": "bullets",
       "items": [
-       "التحكيم يكون تجاريًا في حكم القانون إذا نشأ النزاع حول مسائل تجارية، ومن أمثلتها التي يذكرها النص: توريد السلع أو الخدمات، والوكالات التجارية، وعقود التشييد، والخدمات الهندسية والاستشارية، والتكنولوجيا، والاستثمار، وعقود التنمية، وعمليات البنوك والتأمين والنقل، وعمليات التنقيب واستخراج الثروات الطبيعية، وتوريد الطاقة، ومد أنابيب الغاز أو النفط، وشق الطرق والأنفاق، واستصلاح الأراضي الزراعية، وحماية البيئة، وإقامة المفاعلات النووية.",
-       "النص يعرّف التحكيم بأنه التحكيم الذي يتفق عليه طرفا النزاع بإرادتهما الحرة، سواء كانت الجهة التي تتولى إجراءات التحكيم منظمة أو مركزًا دائمًا.",
-       "والباب الثاني مخصص لاتفاق التحكيم، أي الاتفاق الذي بمقتضاه يحال النزاع للتحكيم."
+       "Arbitration counts as commercial in law where the dispute arises over commercial matters, examples given in the text being the supply of goods or services, commercial agencies, construction contracts, engineering and consultancy services, technology, investment, development contracts, banking, insurance and transport operations, exploration and extraction of natural resources, energy supply, laying gas or oil pipelines, cutting roads and tunnels, reclaiming agricultural land, environmental protection, and building nuclear reactors.",
+       "The text defines arbitration as arbitration agreed by the two parties to the dispute of their own free will, whether the body conducting the proceedings is an organisation or a permanent centre.",
+       "Part Two is devoted to the arbitration agreement, the agreement under which a dispute is referred to arbitration."
       ]
      },
      {
       "k": "note",
-      "text": "الربط مع محاضرة 8: التحكيم لا يحدث إلا إذا نص عليه العقد أو اتفق عليه الطرفان، والقانون المصري يبني على نفس الأساس: اتفاق التحكيم."
+      "text": "The link to Lecture 8: arbitration happens only where the contract stipulates it or the parties agree to it, and Egyptian law rests on the same basis, the arbitration agreement."
      }
     ],
     "questions": [
      {
       "id": "llq1",
-      "stem": "عقد تشييد بين شركة مقاولات وجهة مالكة، وفيه بند يحيل النزاعات للتحكيم. على أساس قانون التحكيم كما يعرضه الملف، إيه الأساس الذي يقوم عليه التحكيم؟",
+      "stem": "A construction contract between a contracting firm and an owner carries a clause referring disputes to arbitration. On the arbitration law as the file presents it, what does arbitration rest on?",
       "options": [
-       "لائحة داخلية للمقاول",
-       "اتفاق التحكيم بين الطرفين بإرادتهما الحرة، سواء تولت الإجراءات منظمة أو مركز دائم",
-       "قرار إداري من الجهة المالكة",
-       "حكم محكمة ابتدائي"
+       "The contractor's internal bylaws",
+       "The arbitration agreement between the parties made of their own free will, whether the proceedings are run by an organisation or a permanent centre",
+       "An administrative decision by the owner",
+       "A first-instance court judgment"
       ],
       "correct": 1,
-      "why": "نص القانون يعرّف التحكيم بأنه التحكيم الذي يتفق عليه طرفا النزاع بإرادتهما الحرة، ويخصص الباب الثاني لاتفاق التحكيم. وهذا يتسق مع محاضرة 8: التحكيم يحتاج نصًا في العقد أو اتفاقًا.",
-      "ref": "القوانين المصرية — قانون التحكيم، الأحكام العامة واتفاق التحكيم"
+      "why": "The statute defines arbitration as arbitration agreed by the two parties of their own free will and devotes Part Two to the arbitration agreement. That matches Lecture 8: arbitration needs a contract clause or an agreement.",
+      "ref": "Egyptian laws — arbitration law, general provisions and the arbitration agreement"
      },
      {
       "id": "llq2",
-      "stem": "أي نزاع من التالي يعد تجاريًا في حكم قانون التحكيم بحسب الأمثلة التي يذكرها النص؟",
+      "stem": "Which of the following counts as commercial for the purposes of the arbitration law, judging by the examples the text gives?",
       "options": [
-       "نزاع حول عقد تشييد ومد أنابيب غاز",
-       "نزاع حول حضانة أطفال",
-       "نزاع حول تقسيم ميراث",
-       "نزاع حول جريمة جنائية"
+       "A dispute over a construction contract and the laying of a gas pipeline",
+       "A dispute over child custody",
+       "A dispute over dividing an inheritance",
+       "A dispute over a criminal offence"
       ],
       "correct": 0,
-      "why": "النص يعدد أمثلة المسائل التجارية ومنها عقود التشييد ومد أنابيب الغاز أو النفط وشق الطرق والأنفاق والخدمات الهندسية والاستشارية، وهي المسائل التي يكون فيها التحكيم تجاريًا في حكم القانون.",
-      "ref": "القوانين المصرية — قانون التحكيم، المادة التي تحدد التحكيم التجاري"
+      "why": "The text lists among commercial matters construction contracts, laying gas or oil pipelines, cutting roads and tunnels, and engineering and consultancy services, which is where arbitration is commercial in law.",
+      "ref": "Egyptian laws — arbitration law, the article defining commercial arbitration"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "قانون العمل والسلامة والصحة المهنية",
+    "title": "Labour law, safety and occupational health",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "القسم التالي في الملف مخصص لقانون العمل المصري: العقود والسلامة والصحة المهنية.",
-       "النص مرتب على كتب: الكتاب الأول في التعاريف والأحكام العامة، ثم كتب تالية، ومنها الكتاب الخامس في السلامة والصحة المهنية وتأمين بيئة العمل.",
-       "وفيه مواد تنظيمية للسلامة والصحة المهنية، ومواد عن التفتيش والجزاءات، ومواد عن أحكام خاصة ببعض فئات العمال."
+       "The next section of the file covers the Egyptian labour law: contracts, safety and occupational health.",
+       "The text is arranged in books: Book One on definitions and general provisions, then further books, among them Book Five on occupational safety and health and securing the working environment.",
+       "It contains organising articles on occupational safety and health, articles on inspection and penalties, and articles on provisions specific to certain categories of workers."
       ]
      },
      {
       "k": "note",
-      "text": "المحاضرة تربط ده بمحاضرة 7: قوانين مكان العمل من نوع القوانين الهندسية اللي المفروض المهندس يعرفها، ومعاها التوظيف والسلامة والصحة والتمييز والإجازة المرضية وحقوق العمال."
+      "text": "The lecture ties this to Lecture 7: workplace laws are one of the kinds of engineering law an engineer should know, alongside employment, safety and health, discrimination, sick leave and workers' rights."
      }
     ],
     "questions": [
      {
       "id": "llq3",
-      "stem": "في قانون العمل المصري كما يعرضه الملف، فين توجد أحكام السلامة والصحة المهنية وتأمين بيئة العمل؟",
+      "stem": "In the Egyptian labour law as the file presents it, where do the provisions on occupational safety and health and securing the working environment sit?",
       "options": [
-       "في كتاب مستقل داخل القانون مخصص للسلامة والصحة المهنية وتأمين بيئة العمل",
-       "في قانون البيئة فقط",
-       "في قانون المنظمات النقابية",
-       "في قانون الشركات"
+       "In a separate book of the law devoted to occupational safety and health and securing the working environment",
+       "In the environment law only",
+       "In the trade unions law",
+       "In the companies law"
       ],
       "correct": 0,
-      "why": "النص مرتب على كتب، ومنها الكتاب الخامس في السلامة والصحة المهنية وتأمين بيئة العمل، وفيه مواد تنظيمية للسلامة والصحة المهنية.",
-      "ref": "القوانين المصرية — قانون العمل، الكتاب الخامس"
+      "why": "The text is arranged in books, among them Book Five on occupational safety and health and securing the working environment, which contains organising articles on the subject.",
+      "ref": "Egyptian laws — labour law, Book Five"
      },
      {
       "id": "llq4",
-      "stem": "مهندس مسؤول عن موقع، وسأل: «أنا مسؤول عن السلامة بناءً على إيه؟» إيه اللي يجمع بين محاضرة 7 وقانون العمل؟",
+      "stem": "A site engineer asks: \"On what basis am I responsible for safety?\" What connects Lecture 7 with the labour law?",
       "options": [
-       "السلامة مسألة أخلاقية فقط وليست قانونية",
-       "السلامة لا تخص المهندس",
-       "السلامة مسؤولية العامل وحده",
-       "قوانين مكان العمل — ومنها السلامة والصحة المهنية — من أنواع القوانين الهندسية التي يجب أن يعرفها المهندس، ولها كتاب مستقل في قانون العمل"
+       "Safety is a moral matter only, not a legal one",
+       "Safety does not concern the engineer",
+       "Safety is the worker's responsibility alone",
+       "Workplace laws, occupational safety and health among them, are kinds of engineering law the engineer must know, and they have a separate book in the labour law"
       ],
       "correct": 3,
-      "why": "محاضرة 7 تضع قوانين مكان العمل (التوظيف والسلامة والصحة والتمييز والإجازة المرضية وحقوق العمال) ضمن القوانين الهندسية، وقانون العمل يخصص كتابًا للسلامة والصحة المهنية وتأمين بيئة العمل.",
-      "ref": "محاضرة 7 — شريحة 8، والقوانين المصرية — قانون العمل"
+      "why": "Lecture 7 places workplace laws (employment, safety and health, discrimination, sick leave, workers' rights) among the kinds of engineering law, and the labour law devotes a book to occupational safety and health and securing the working environment.",
+      "ref": "Lecture 7 — slide 8, and Egyptian laws — labour law"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "قانون البيئة وحماية الملكية الفكرية",
+    "title": "The environment law and intellectual property",
     "blocks": [
      {
       "k": "p",
-      "text": "قانون البيئة المصري رقم 4 لسنة 1994: النص يبدأ بباب تمهيدي وأحكام عامة فيها تعاريف مثل الكارثة البيئية وشبكات الرصد البيئي والجهات التي تقوم بالرصد في مجال اختصاصها، ثم فصول عن حماية البيئة الأرضية من التلوث، وحماية البيئة الهوائية، وحماية البيئة المائية، ومنها فصل عن التلوث من السفن."
+      "text": "The Egyptian Environment Law 4 of 1994: the text opens with a preliminary chapter and general provisions containing definitions such as the environmental disaster and environmental monitoring networks, and the bodies that monitor within their field, then chapters on protecting the land environment from pollution, protecting the air environment, and protecting the water environment, including a chapter on pollution from ships."
      },
      {
       "k": "bullets",
       "items": [
-       "قانون حماية حقوق الملكية الفكرية: النص يتناول الحماية، وفيه باب عن المعلومات غير المفصح عنها، وأبواب عن حقوق المؤلف والحقوق المجاورة.",
-       "الربط مع محاضرة 6: جهاز شئون البيئة (EEAA) يعمل تحت إشراف وزارة البيئة، وأُعيدت هيكلته وفق قانون حماية البيئة 4 لسنة 1994، وهو الذراع التنفيذي للوزارة على المستوى المركزي."
+       "The law on protection of intellectual property rights: the text deals with protection, with a chapter on undisclosed information and chapters on authors' rights and neighbouring rights.",
+       "The link to Lecture 6: the Egyptian Environmental Affairs Agency works under the Ministry of Environment, was restructured under Environment Protection Law 4 of 1994, and is the ministry's executive arm at central level."
       ]
      }
     ],
     "questions": [
      {
       "id": "llq5",
-      "stem": "أي مجموعة تعكس فصول قانون البيئة 4 لسنة 1994 كما يظهر في الملف؟",
+      "stem": "Which set reflects the chapters of Environment Law 4 of 1994 as the file shows them?",
       "options": [
-       "قانون العمل والتأمينات",
-       "قانون الشركات وسوق المال",
-       "قانون العقوبات والمرافعات المدنية",
-       "حماية البيئة الأرضية من التلوث، والبيئة الهوائية، والبيئة المائية بما فيها التلوث من السفن"
+       "The labour law and social insurance",
+       "The companies law and the capital market",
+       "The penal code and civil procedure",
+       "Protecting the land environment from pollution, the air environment, and the water environment including pollution from ships"
       ],
       "correct": 3,
-      "why": "النص يعرض فصولًا عن حماية البيئة الأرضية من التلوث، وحماية البيئة الهوائية من التلوث، وحماية البيئة المائية من التلوث، ومنها فصل أول عن التلوث من السفن.",
-      "ref": "القوانين المصرية — قانون البيئة 4 لسنة 1994"
+      "why": "The text presents chapters on protecting the land environment from pollution, protecting the air environment from pollution, and protecting the water environment from pollution, including a first chapter on pollution from ships.",
+      "ref": "Egyptian laws — Environment Law 4 of 1994"
      },
      {
       "id": "llq6",
-      "stem": "أي جهة تمثل الذراع التنفيذي لوزارة البيئة على المستوى المركزي، ووفق أي قانون أُعيدت هيكلتها؟",
+      "stem": "Which body is the executive arm of the Ministry of Environment at central level, and under which law was it restructured?",
       "options": [
-       "الجهاز المركزي للمحاسبات، وفق قانون التعاقدات",
-       "جهاز شئون البيئة، وفق قانون حماية البيئة 4 لسنة 1994",
-       "النقابة، وفق قانون العمل",
-       "هيئة الرقابة النووية، وفق قانون الشركات"
+       "The central auditing agency, under the contracting law",
+       "The Egyptian Environmental Affairs Agency, under Environment Protection Law 4 of 1994",
+       "The syndicate, under the labour law",
+       "The nuclear regulatory authority, under the companies law"
       ],
       "correct": 1,
-      "why": "محاضرة 6 تذكر أن جهاز شئون البيئة يعمل تحت إشراف وزارة البيئة، وأن إعادة هيكلته تمت وفق قانون حماية البيئة 4 لسنة 1994، وأنه يمثل الذراع التنفيذي للوزارة على المستوى المركزي.",
-      "ref": "محاضرة 6 — شريحة 17"
+      "why": "Lecture 6 says the Egyptian Environmental Affairs Agency works under the Ministry of Environment, was restructured under Environment Protection Law 4 of 1994, and is the ministry's executive arm at central level.",
+      "ref": "Lecture 6 — slide 17"
      },
      {
       "id": "llq7",
-      "stem": "قانون حماية حقوق الملكية الفكرية كما يعرضه الملف يشمل أي موضوعات؟",
+      "stem": "The intellectual property law as the file presents it covers which subjects?",
       "options": [
-       "الحماية، والمعلومات غير المفصح عنها، وحقوق المؤلف والحقوق المجاورة",
-       "التعاقدات العامة والمناقصات",
-       "تنظيم المنظمات النقابية",
-       "السلامة والصحة المهنية"
+       "Protection, undisclosed information, and authors' rights and neighbouring rights",
+       "Public contracting and tenders",
+       "Regulation of trade unions",
+       "Occupational safety and health"
       ],
       "correct": 0,
-      "why": "النص يعرض في قانون حماية حقوق الملكية الفكرية بابًا للمعلومات غير المفصح عنها، وأبوابًا عن حقوق المؤلف والحقوق المجاورة، إلى جانب أحكام الحماية العامة.",
-      "ref": "القوانين المصرية — قانون حماية حقوق الملكية الفكرية"
+      "why": "The text presents a chapter on undisclosed information and chapters on authors' rights and neighbouring rights alongside the general protection provisions.",
+      "ref": "Egyptian laws — intellectual property protection law"
      }
     ]
    },
    {
     "id": "p4",
-    "title": "الشركات والتعاقدات العامة والنقابات",
+    "title": "Companies, public contracting and unions",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "قانون تنظيم الشركات: النص يشير إلى قانون 159 لسنة 1981 لتنظيم الشركات في مصر.",
-       "قانون تنظيم التعاقدات التي تبرمها الجهات العامة: النص يتناول إجراءات التعاقد، ومنها المناقصة ذات المرحلتين (عرض فني ثم التعاقد وفق أحكام القانون)، وفصل في التنظيم المؤسسي للتعاقدات العمومية.",
-       "قانون المنظمات النقابية: النص يتناول تنظيم المنظمات النقابية، ويأتي في نهاية الملف ضمن الوقائع المصرية."
+       "The companies law: the text refers to Law 159 of 1981 for the regulation of companies in Egypt.",
+       "The law regulating contracts concluded by public bodies: the text covers contracting procedures, including the two-stage tender (technical offer first, then contracting under the law), and a chapter on the institutional organisation of public contracting.",
+       "The trade unions law: the text covers the organisation of trade unions and comes at the end of the file in the official gazette section."
       ]
      },
      {
       "k": "note",
-      "text": "المحاضرة 1 كانت قد ذكرت ضمن محتوى الكورس: قانون العمل، ولوائح النقابات، وقانون تنظيم التعاقدات التي تبرمها الجهات العامة، وقانون الشركات. وده بالظبط اللي الملف بيغطيه."
+      "text": "Lecture 1 had listed in the course content the labour law, the union bylaws, the law regulating contracts by public bodies, and the companies law, which is exactly what this file covers."
      }
     ],
     "questions": [
      {
       "id": "llq8",
-      "stem": "الجهة العامة طرحت مناقصة على مرحلتين: عرض فني أولًا ثم التعاقد. أي قانون ينظم هذا؟",
+      "stem": "A public body runs a two-stage tender, a technical offer first and then contracting. Which law governs it?",
       "options": [
-       "قانون المنظمات النقابية",
-       "قانون حماية الملكية الفكرية",
-       "قانون تنظيم التعاقدات التي تبرمها الجهات العامة",
-       "قانون تنظيم الشركات 159 لسنة 1981"
+       "The trade unions law",
+       "The intellectual property law",
+       "The law regulating contracts concluded by public bodies",
+       "The companies law 159 of 1981"
       ],
       "correct": 2,
-      "why": "نص قانون تنظيم التعاقدات التي تبرمها الجهات العامة يعرض المناقصة ذات المرحلتين: عرض فني ثم التعاقد وفق أحكام القانون، ويعرض التنظيم المؤسسي للتعاقدات العمومية.",
-      "ref": "القوانين المصرية — قانون تنظيم التعاقدات"
+      "why": "The text of the public contracting law presents the two-stage tender, a technical offer and then contracting under the law, and sets out the institutional organisation of public contracting.",
+      "ref": "Egyptian laws — public contracting law"
      },
      {
       "id": "llq9",
-      "stem": "أي قانون ينظم الشركات في مصر كما يشير إليه الملف؟",
+      "stem": "Which law regulates companies in Egypt as the file indicates?",
       "options": [
-       "قانون 4 لسنة 1994",
-       "قانون 159 لسنة 1981",
-       "قانون 12 لسنة 2003",
-       "قانون 66 لسنة 1974"
+       "Law 4 of 1994",
+       "Law 159 of 1981",
+       "Law 12 of 2003",
+       "Law 66 of 1974"
       ],
       "correct": 1,
-      "why": "الملف يشير إلى قانون 159 لسنة 1981 لتنظيم الشركات في مصر. أما 4 لسنة 1994 فهو قانون البيئة، و66 لسنة 1974 هو قانون النقابة المذكور في محاضرة 6.",
-      "ref": "القوانين المصرية — قانون تنظيم الشركات"
+      "why": "The file refers to Law 159 of 1981 for the regulation of companies. Law 4 of 1994 is the environment law, and Law 66 of 1974 is the syndicate law mentioned in Lecture 6.",
+      "ref": "Egyptian laws — companies law"
      },
      {
       "id": "llq10",
-      "stem": "لو المطلوب في الامتحان رقم مادة محددة من قانون البيئة، إيه الموقف الصحيح على أساس المصدر المتاح؟",
+      "stem": "If the exam asks for a specific article number in the environment law, what is the correct position given the available source?",
       "options": [
-       "أرقام المواد تُراجع من ملف المحاضرة نفسه، لأن قراءة الصور آليًا تُشوّه الأرقام، والمكتوب هنا مفاهيم وعناوين دون أرقام",
-       "لا توجد مواد في القانون",
-       "تُستنتج الأرقام من ترتيب الفصول",
-       "تُؤخذ من محاضرة 6"
+       "Article numbers must be checked in the lecture file itself, because machine reading of the images distorts numbers, and what is written here is concepts and headings without numbers",
+       "The law has no articles",
+       "The numbers can be inferred from the order of the chapters",
+       "They can be taken from Lecture 6"
       ],
       "correct": 0,
-      "why": "الملف صور مسحوبة من غير طبقة نص، والقراءة الآلية تُشوّه الأرقام والتواريخ، فالمكتوب في الدرس مفاهيم وعناوين، وأرقام المواد تُراجع من الملف الأصلي. وهذا مذكور صريح في تنبيه الدرس.",
-      "ref": "تنبيه المصدر في أول الدرس"
+      "why": "The file is scanned images with no text layer and machine reading distorts numbers and dates, so the lesson gives concepts and headings and says article numbers must be checked in the original file. That is stated in the lesson's source note.",
+      "ref": "The source note at the start of the lesson"
      }
     ]
    }
@@ -517,168 +517,168 @@ export const L3 = [
  },
  {
   "id": "bus1",
-  "no": "أعمال 1",
-  "title": "مقدمة إلى الأعمال",
-  "track": "أعمال",
-  "source": "Lec 1 Introduction to Business.pdf — 20 صفحة",
-  "summary": "تعريف الأعمال وليه بتوجد، وتطور الأعمال الحديثة عبر أربع مراحل، وليه الشركات اللي ما بتتكيفش تختفي (نوكيا وفورد)، والوظائف الأربع الأساسية، والبيئة الداخلية والخارجية.",
+  "no": "Business 1",
+  "title": "Introduction to business",
+  "track": "business",
+  "source": "Lec 1 Introduction to Business.pdf — 20 slides",
+  "summary": "What a business is and why it exists, how modern business evolved through four stages, why firms that fail to adapt disappear (Nokia and Ford), the four basic functions, and the internal and external environment.",
   "parts": [
    {
     "id": "p1",
-    "title": "تعريف الأعمال وليه بتوجد",
+    "title": "What a business is and why it exists",
     "blocks": [
      {
       "k": "p",
-      "text": "الأعمال مشروع (enterprise) بيقدم منتجات أو خدمات يرغبها العملاء، وبيتحرك بأنشطة منظمة هدفها الربح. وبتُعرَّف بطريقتين: كمشروع بيقدم سلعًا أو خدمات مرغوبة، وكنشاط منظم موجّه لخدمة العملاء."
+      "text": "A business is an enterprise that offers products or services customers want, and it runs on organised activities aimed at profit. It is defined two ways: as an enterprise offering desirable goods or services, and as organised activity directed at serving customers."
      },
      {
       "k": "bullets",
       "items": [
-       "التعريف الأساسي: كيان منظم أو نظام اقتصادي بيُنشئ وينتج ويتبادل سلعًا أو خدمات لتلبية احتياجات البشر ورغباتهم. وبيشتغل بشكل مستمر عبر أنشطة تجارية، ويحوّل الموارد لمخرجات ذات قيمة، ويولّد إيرادًا يحافظ على استمراره.",
-       "ليه بتوجد: لتجاوز الربح الأساسي إلى حل مشاكل اقتصادية وبناء ازدهار مجتمعي، عبر خلق القيمة (حل مشاكل العملاء بكفاءة)، وتوليد الثروة (وظائف وعائد للمساهمين)، والمنفعة الاجتماعية (دفع الابتكار التكنولوجي والتقدم المجتمعي)."
+       "The basic definition: an organised entity or economic system that creates, produces and exchanges goods or services to meet human needs and wants. It operates continuously through commercial activity, turns resources into valuable output, and generates revenue that keeps it going.",
+       "Why it exists: beyond basic profit, to solve economic problems and build community prosperity, through creating value (solving customer problems efficiently), generating wealth (jobs and shareholder return), and social benefit (driving technological innovation and social progress)."
       ]
      }
     ],
     "questions": [
      {
       "id": "b1q1",
-      "stem": "مصنع بلاستيك بيسأل: «إحنا شركة أعمال ولا لأ؟» إيه أدق تعريف يجيب من المحاضرة؟",
+      "stem": "A plastics factory asks: \"Are we a business or not?\" What is the sharpest definition from the lecture?",
       "options": [
-       "أي منظمة حكومية",
-       "كيان منظم ينشئ وينتج ويتبادل سلعًا أو خدمات لتلبية احتياجات ورغبات البشر، بأعمال منظمة تهدف للربح",
-       "أي مكان فيه عمال",
-       "أي مشروع بلا ربح"
+       "Any government organisation",
+       "An organised entity that creates, produces and exchanges goods or services to meet human needs and wants, through organised activity aimed at profit",
+       "Any place with workers",
+       "Any venture without profit"
       ],
       "correct": 1,
-      "why": "المحاضرة تعرّف الأعمال كمشروع يقدم منتجات أو خدمات يرغبها العملاء بأنشطة منظمة تهدف للربح، وبكيان منظم ينتج ويتبادل سلعًا أو خدمات لتلبية الاحتياجات والرغبات.",
-      "ref": "أعمال 1 — شرائح التعريف"
+      "why": "The lecture defines a business as an enterprise offering products or services customers want through organised activities aimed at profit, and as an organised entity producing and exchanging goods or services to meet needs and wants.",
+      "ref": "Business 1 — definition slides"
      },
      {
       "id": "b1q2",
-      "stem": "أي مجموعة تعكس أسباب وجود الأعمال كما تذكرها المحاضرة؟",
+      "stem": "Which set reflects why businesses exist, as the lecture gives it?",
       "options": [
-       "تقليل المنافسة",
-       "زيادة عدد العاملين فقط",
-       "خلق القيمة، وتوليد الثروة، والمنفعة الاجتماعية",
-       "دفع الضرائب فقط"
+       "Reducing competition",
+       "Increasing headcount only",
+       "Creating value, generating wealth, and social benefit",
+       "Paying taxes only"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن الأعمال توجد لتجاوز الربح الأساسي: خلق قيمة بحل مشاكل العملاء، وتوليد ثروة عبر الوظائف وعائد المساهمين، ومنفعة اجتماعية بدفع الابتكار والتقدم.",
-      "ref": "أعمال 1 — شريحة ما هي الأعمال"
+      "why": "The lecture says businesses exist beyond basic profit: creating value by solving customer problems, generating wealth through jobs and shareholder return, and social benefit by driving innovation and progress.",
+      "ref": "Business 1 — what business is"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "تطور الأعمال وسبب الفشل",
+    "title": "How business evolved, and why firms fail",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "القرن 18–19: الثورة الصناعية، الانتقال من الحرفة اليدوية إلى الميكنة بالبخار في المصانع.",
-       "أوائل القرن 20: عصر الإنتاج الكمي، هنري فورد أدخل خط التجميع القياسي والهندسة الصناعية.",
-       "أواخر القرن 20: عصر الوظائف العالمية، تقسيم الشركات إلى وظائف متخصصة (تسويق، موارد بشرية، مالية، بحث وتطوير).",
-       "القرن 21: نظم بيئية رقمية، ونماذج تعتمد على البرمجيات والمنصات والذكاء الاصطناعي.",
-       "الدرس: الشركات اللي ما بتتكيفش مع بيئتها مش متوقع تعيش على المدى الطويل وتختفي.",
-       "حالة نوكيا: كانت رائدة بحصة تزيد على 40% في سوق الهواتف في الألفينات، لكنها قللت من التحول إلى نظم التطبيقات، وعانت بيروقراطية داخلية وخوف من أكل إيراد هواتف الفئة القديمة، فتأخر تكيفها مع شاشات اللمس والأنظمة الحديثة.",
-       "حالة فورد 1913: خط التجميع المتحرك لموديل T، مع تقسيم العمل لمهام بسيطة متكررة، واقتصاديات الحجم بخفض تكلفة الوحدة، والتقييس بأجزاء قابلة للتبادل."
+       "Eighteenth and nineteenth centuries: the industrial revolution, moving from handcraft to steam-powered machinery in factories.",
+       "Early twentieth century: the mass production era, with Henry Ford introducing the standard assembly line and industrial engineering.",
+       "Late twentieth century: the era of global functions, with firms split into specialised functions (marketing, human resources, finance, research and development).",
+       "Twenty-first century: digital ecosystems, and models built on software, platforms and artificial intelligence.",
+       "The lesson: firms that do not adapt to their environment are not expected to survive long term and disappear.",
+       "The Nokia case: it led the handset market with more than 40% in the 2000s, but underrated the shift to application systems, suffered internal bureaucracy and a fear of cannibalising revenue from its older phones, and adapted late to touch screens and modern systems.",
+       "The Ford case of 1913: the moving assembly line for the Model T, with work divided into simple repetitive tasks, economies of scale lowering unit cost, and standardisation through interchangeable parts."
       ]
      }
     ],
     "questions": [
      {
       "id": "b1q3",
-      "stem": "شركة كانت رائدة في سوق، ثم خسرت مكانتها بسرعة بعد ما قللت من تحول السوق إلى نظم البرمجيات. أي حالة تذكرها المحاضرة وتشرح هذا النمط؟",
+      "stem": "A firm that led its market then lost its place quickly after underrating the market's shift to software systems. Which case in the lecture explains that pattern?",
       "options": [
-       "شركة الأدوية: لأنها لم تدفع ضرائب",
-       "فورد: لأنها اعتمدت خط التجميع",
-       "نوكيا: قللت من التحول إلى نظم التطبيقات، مع بيروقراطية داخلية وخوف من أكل إيراد الفئة القديمة",
-       "مصنع القهوة: لأن الجودة كانت عالية"
+       "A drug company, because it paid no taxes",
+       "Ford, because it adopted the assembly line",
+       "Nokia: it underrated the shift to application systems, with internal bureaucracy and a fear of cannibalising older revenue",
+       "A coffee plant, because quality was high"
       ],
       "correct": 2,
-      "why": "المحاضرة تعرض نوكيا كحالة: رائدة بأكثر من 40% في الألفينات، لكنها قللت من التحول من الأجهزة إلى نظم التطبيقات، وعانت بيروقراطية داخلية وخوفًا من أكل إيراد هواتف الفئة القديمة، فتأخر تكيفها.",
-      "ref": "أعمال 1 — حالة نوكيا"
+      "why": "The lecture presents Nokia as the case: a leader with more than 40% in the 2000s that underrated the shift from devices to application systems, suffered internal bureaucracy and a fear of cannibalising revenue from older phones, and adapted late.",
+      "ref": "Business 1 — the Nokia case"
      },
      {
       "id": "b1q4",
-      "stem": "أي مجموعة تعكس ابتكارات فورد في 1913 كما تذكرها المحاضرة؟",
+      "stem": "Which set reflects Ford's innovations in 1913 as the lecture gives them?",
       "options": [
-       "الاعتماد على الحرفة اليدوية",
-       "تقسيم الشركة إلى وظائف متخصصة",
-       "تقسيم العمل، واقتصاديات الحجم، والتقييس بأجزاء قابلة للتبادل",
-       "التسويق الرقمي والذكاء الاصطناعي"
+       "Relying on handcraft",
+       "Splitting the firm into specialised functions",
+       "Division of labour, economies of scale, and standardisation through interchangeable parts",
+       "Digital marketing and artificial intelligence"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن فورد أدخل خط التجميع المتحرك لموديل T في 1913، مع تقسيم العمل لمهام بسيطة متكررة، واقتصاديات الحجم التي خفضت تكلفة الوحدة، والتقييس بأجزاء قابلة للتبادل.",
-      "ref": "أعمال 1 — حالة فورد"
+      "why": "The lecture says Ford introduced the moving assembly line for the Model T in 1913, with work divided into simple repetitive tasks, economies of scale lowering unit cost, and standardisation through interchangeable parts.",
+      "ref": "Business 1 — the Ford case"
      },
      {
       "id": "b1q5",
-      "stem": "أي مرحلة في تطور الأعمال تتميز بتقسيم الشركات إلى وظائف متخصصة مثل التسويق والموارد البشرية والمالية؟",
+      "stem": "Which stage in the evolution of business is marked by splitting firms into specialised functions such as marketing, human resources and finance?",
       "options": [
-       "أوائل القرن العشرين",
-       "أواخر القرن العشرين",
-       "القرن 21",
-       "القرن 18–19"
+       "The early twentieth century",
+       "The late twentieth century",
+       "The twenty-first century",
+       "The eighteenth and nineteenth centuries"
       ],
       "correct": 1,
-      "why": "المحاضرة تصف أواخر القرن العشرين بعصر الوظائف العالمية، وفيه تقسيم الشركات إلى وظائف متخصصة (تسويق، موارد بشرية، مالية، بحث وتطوير).",
-      "ref": "أعمال 1 — شريحة تطور الأعمال"
+      "why": "The lecture describes the late twentieth century as the era of global functions, when firms were split into specialised functions: marketing, human resources, finance, research and development.",
+      "ref": "Business 1 — evolution of business"
      }
     ]
    },
    {
     "id": "p3",
-    "title": "الوظائف الأساسية والبيئة",
+    "title": "The basic functions and the environment",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "الوظائف الأساسية الأربع: العمليات (تحويل المدخلات لمخرجات بكفاءة)، والمالية (تخصيص رأس المال وإدارة المخاطر والميزانيات والتدفق النقدي والتقارير)، والتسويق (تحديد احتياجات العملاء وبناء القيمة وقيادة معاملات مربحة)، والموارد البشرية (جذب المواهب وتطويرها والاحتفاظ بها وبناء ثقافة المؤسسة).",
-       "البيئة الداخلية: عوامل قابلة للتحكم داخل حدود التنفيذ والعمليات، مثل أسلوب القيادة وثقافة الشركة، ورأس المال البشري، والتكنولوجيا المملوكة، وكفاءة التشغيل، والسيولة المالية، والبنية المادية.",
-       "البيئة الخارجية: قوى غير قابلة للتحكم وتحتاج مرونة، منها القوى الكلية (PESTLE: التضخم، قوانين التجارة، اتجاهات التكنولوجيا، الديموغرافيا) والقوى الجزئية (العملاء، الموردون، المنافسون المباشرون)، والاستجابة الاستراتيجية تحتاج مراقبة مستمرة."
+       "The four basic functions: operations (turning inputs into output efficiently), finance (allocating capital and managing risk, budgets, cash flow and reporting), marketing (identifying customer needs, building value and leading profitable transactions), and human resources (attracting, developing and keeping talent and building the firm's culture).",
+       "The internal environment: factors controllable within the boundaries of execution and operations, such as leadership style and company culture, human capital, owned technology, operating efficiency, financial liquidity and physical infrastructure.",
+       "The external environment: uncontrollable forces that demand flexibility, including macro forces (PESTLE: inflation, trade law, technology trends, demographics) and micro forces (customers, suppliers, direct competitors), where strategic response needs continuous monitoring."
       ]
      }
     ],
     "questions": [
      {
       "id": "b1q6",
-      "stem": "مدير بيقول: «الوظيفة الأهم عندنا هي التسويق، والباقي تفاصيل». إيه الملاحظة من المحاضرة؟",
+      "stem": "A manager says: \"Marketing is our important function, the rest is detail.\" What is the lecture's observation?",
       "options": [
-       "الوظائف الأربع منفصلة تمامًا",
-       "العمليات أهم من التسويق",
-       "التسويق هو الوظيفة الوحيدة المهمة",
-       "الوظائف الأربع مترابطة ولا بد من إدارتها معًا: عمليات ومالية وتسويق وموارد بشرية، والنجاح يحتاج موازنة بينها"
+       "The four functions are entirely separate",
+       "Operations matter more than marketing",
+       "Marketing is the only function that matters",
+       "The four functions are interlinked and have to be managed together: operations, finance, marketing and human resources, with success needing a balance among them"
       ],
       "correct": 3,
-      "why": "المحاضرة تصف الوظائف الأساسية بأنها أنشطة حيوية مترابطة، وتذكر أن المالك لا يمكن أن يكون جيدًا في شيء واحد فقط، بل يدير التدفق النقدي والعملاء والجودة معًا.",
-      "ref": "أعمال 1 — الوظائف الأساسية"
+      "why": "The lecture describes the basic functions as vital, interlinked activities and says an owner cannot be good at one thing only but manages cash flow, customers and quality together.",
+      "ref": "Business 1 — the basic functions"
      },
      {
       "id": "b1q7",
-      "stem": "أي مجموعة تُعد من عوامل البيئة الداخلية القابلة للتحكم؟",
+      "stem": "Which set counts as controllable factors of the internal environment?",
       "options": [
-       "الديموغرافيا واتجاهات التكنولوجيا",
-       "المنافسون المباشرون",
-       "التضخم وقوانين التجارة",
-       "أسلوب القيادة وثقافة الشركة، ورأس المال البشري، والسيولة المالية"
+       "Demographics and technology trends",
+       "Direct competitors",
+       "Inflation and trade law",
+       "Leadership style and company culture, human capital, and financial liquidity"
       ],
       "correct": 3,
-      "why": "المحاضرة تضع في البيئة الداخلية: أسلوب القيادة والثقافة، ورأس المال البشري وقدرات الموظفين، والتكنولوجيا المملوكة وكفاءة التشغيل، والسيولة المالية والبنية المادية. والباقي قوى خارجية كلية أو جزئية.",
-      "ref": "أعمال 1 — البيئة الداخلية والخارجية"
+      "why": "The lecture puts in the internal environment: leadership style and culture, human capital and employee capability, owned technology and operating efficiency, and financial liquidity and physical infrastructure. The rest are external macro or micro forces.",
+      "ref": "Business 1 — internal and external environment"
      },
      {
       "id": "b1q8",
-      "stem": "ارتفاع التضخم وتغير قوانين التجارة يؤثران على الشركة، وهي لا تستطيع التحكم فيهما. أي تصنيف؟",
+      "stem": "Rising inflation and changing trade law affect a firm and it cannot control them. What classification?",
       "options": [
-       "قوى جزئية خاصة بالموردين",
-       "عوامل داخلية قابلة للتحكم",
-       "عوامل تشغيلية يومية",
-       "قوى كلية في البيئة الخارجية (PESTLE)، وتحتاج مرونة ومراقبة مستمرة"
+       "Micro forces specific to suppliers",
+       "Controllable internal factors",
+       "Day-to-day operating factors",
+       "Macro forces in the external environment (PESTLE), needing flexibility and continuous monitoring"
       ],
       "correct": 3,
-      "why": "المحاضرة تذكر أن القوى الكلية (PESTLE) تشمل التضخم وقوانين التجارة واتجاهات التكنولوجيا والديموغرافيا، وأنها غير قابلة للتحكم وتحتاج مرونة ومراقبة مستمرة للاستجابة الاستراتيجية.",
-      "ref": "أعمال 1 — البيئة الخارجية"
+      "why": "The lecture puts inflation, trade law, technology trends and demographics among the macro forces (PESTLE), which are uncontrollable and need flexibility and continuous monitoring for strategic response.",
+      "ref": "Business 1 — the external environment"
      }
     ]
    }
@@ -686,136 +686,136 @@ export const L3 = [
  },
  {
   "id": "bus2",
-  "no": "أعمال 2",
-  "title": "أساسيات التسويق (1)",
-  "track": "أعمال",
-  "source": "Lec 2 Marketing Fundamentals.pdf — 20 صفحة",
-  "summary": "تاريخ التسويق وتطور التوجهات من الإنتاج إلى القيمة والعلاقة، وتعريف التسويق، والفرق بين البيع والتسويق، ومزيج التسويق من 4Ps إلى 7Ps، وبحث السوق، وأنواع الأسواق، وSTP.",
+  "no": "Business 2",
+  "title": "Marketing fundamentals (1)",
+  "track": "business",
+  "source": "Lec 2 Marketing Fundamentals.pdf — 20 slides",
+  "summary": "The history of marketing and how orientations moved from production to value and relationships, the definition of marketing, the difference between selling and marketing, the marketing mix from 4Ps to 7Ps, market research, the kinds of markets, and STP.",
   "parts": [
    {
     "id": "p1",
-    "title": "تطور التوجهات والفرق بين البيع والتسويق",
+    "title": "How the orientations evolved, and selling against marketing",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "التوجهات عبر الزمن: الإنتاج (1900–1930) «زوّد الإنتاج وقلل التكلفة ووفّر التوافر»، ثم المنتج (1930–1940) «حسّن الجودة والخصائص»، ثم البيع (1930–1950) «ادفع المنتج الموجود بالإعلان والبيع»، ثم التسويق (1950 وما بعدها) «ابدأ من احتياجات العميل»، ثم التوجه المجتمعي/العلائقي (العصر الحديث) «قيمة وعلاقات ومجتمع».",
-       "توجه البيع: الشركة تبدأ من اللي أنتجته، وتستخدم الإعلان والترويج والبيع لإقناع العميل بالشراء.",
-       "توجه التسويق: افهم أولًا ثم أنشئ القيمة: بحث العملاء والسوق، تصميم عرض القيمة، توصيل المنتج والسعر والمكان المناسبين، بناء العلاقات بالرضا والولاء.",
-       "تعريف التسويق (الجمعية الأمريكية للتسويق): النشاط والمؤسسات والعمليات الخاصة بإنشاء وتوصيل وتبادل عروض لها قيمة للعملاء والعملاء الخارجيين والشركاء والمجتمع.",
-       "البيع جزء من التسويق، وليس مرادفًا له: البيع يبدأ من المنتج ويركز على البائع والمعاملة ويسأل «إزاي نبيع؟»، والتسويق يبدأ من العميل والسوق ويركز على قيمة العميل ويسأل «إيه اللي نقدمه؟»، وأفقه الزمني أطول ونجاحه بالرضا والولاء."
+       "The orientations over time: production (1900-1930), \"increase output, cut cost, ensure availability\"; then product (1930-1940), \"improve quality and features\"; then selling (1930-1950), \"push what you have with advertising and selling\"; then marketing (1950 onwards), \"start from the customer's needs\"; then the societal and relationship orientation of the modern age, \"value, relationships and society\".",
+       "The selling orientation: the firm starts from what it has produced and uses advertising, promotion and selling to persuade the customer to buy.",
+       "The marketing orientation: understand first, then create value, researching customers and the market, designing the value offer, delivering the right product, price and place, and building relationships through satisfaction and loyalty.",
+       "The definition of marketing (American Marketing Association): the activity, institutions and processes for creating, communicating, delivering and exchanging offers that have value for customers, clients, partners and society.",
+       "Selling is part of marketing, not a synonym: selling starts from the product, focuses on the seller and the transaction, and asks \"how do we sell?\", while marketing starts from the customer and the market, focuses on customer value, asks \"what should we offer?\", takes the longer view, and measures success by satisfaction and loyalty."
       ]
      }
     ],
     "questions": [
      {
       "id": "b2q1",
-      "stem": "شركة عندها منتج جاهز وبدأت تحدد ميزانية إعلانات وضغط مبيعات لإقناع السوق. أي توجه هذا؟",
+      "stem": "A firm has a finished product and starts setting an advertising budget and sales pressure to persuade the market. Which orientation is that?",
       "options": [
-       "توجه الإنتاج",
-       "توجه التسويق (marketing orientation)",
-       "توجه المنتج",
-       "توجه البيع (selling orientation)"
+       "The production orientation",
+       "The marketing orientation",
+       "The product orientation",
+       "The selling orientation"
       ],
       "correct": 3,
-      "why": "المحاضرة تصف توجه البيع بأن الشركة تبدأ من ما أنتجته وتستخدم الإعلان والترويج والجهد البيعي لإقناع العملاء بالشراء، بعكس توجه التسويق الذي يبدأ من احتياجات العميل.",
-      "ref": "أعمال 2 — توجه البيع والتسويق"
+      "why": "The lecture describes the selling orientation as the firm starting from what it has produced and using advertising, promotion and sales effort to persuade customers to buy, unlike the marketing orientation which starts from customer needs.",
+      "ref": "Business 2 — selling and marketing orientations"
      },
      {
       "id": "b2q2",
-      "stem": "أي سؤال يعبّر عن التسويق لا عن البيع، حسب المقارنة في المحاضرة؟",
+      "stem": "Which question expresses marketing rather than selling, on the lecture's comparison?",
       "options": [
-       "إزاي نبيع اللي عندنا؟",
-       "إزاي نزود الإعلان؟",
-       "إيه اللي نقدمه؟",
-       "إزاي نرفع الضغط على المندوبين؟"
+       "How do we sell what we have?",
+       "How do we increase advertising?",
+       "What should we offer?",
+       "How do we press the sales reps?"
       ],
       "correct": 2,
-      "why": "المحاضرة تقارن: سؤال البيع «إزاي نبيع؟» وسؤال التسويق «إيه اللي نقدمه؟»، مع اختلاف نقطة البداية والتركيز والأفق الزمني ومقياس النجاح.",
-      "ref": "أعمال 2 — التسويق مقابل البيع"
+      "why": "The lecture contrasts the selling question \"how do we sell?\" with the marketing question \"what should we offer?\", along with differences in starting point, focus, time horizon and measure of success.",
+      "ref": "Business 2 — marketing against selling"
      },
      {
       "id": "b2q3",
-      "stem": "أي تعريف يطابق تعريف الجمعية الأمريكية للتسويق في المحاضرة؟",
+      "stem": "Which definition matches the American Marketing Association definition in the lecture?",
       "options": [
-       "الإعلان والترويج فقط",
-       "النشاط والمؤسسات والعمليات لإنشاء وتوصيل وتبادل عروض لها قيمة للعملاء والعملاء الخارجيين والشركاء والمجتمع",
-       "كل الأنشطة التي تهدف لزيادة المبيعات",
-       "تحديد السعر المناسب"
+       "Advertising and promotion only",
+       "The activity, institutions and processes for creating, communicating, delivering and exchanging offers that have value for customers, clients, partners and society",
+       "All activities aimed at increasing sales",
+       "Setting the right price"
       ],
       "correct": 1,
-      "why": "المحاضرة تنقل تعريف الجمعية الأمريكية للتسويق: النشاط والمؤسسات والعمليات الخاصة بإنشاء وتوصيل وتبادل عروض لها قيمة للعملاء والعملاء الخارجيين والشركاء والمجتمع.",
-      "ref": "أعمال 2 — ما هو التسويق"
+      "why": "The lecture carries the AMA definition: the activity, institutions and processes for creating, communicating, delivering and exchanging offers that have value for customers, clients, partners and society.",
+      "ref": "Business 2 — what marketing is"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "المزيج التسويقي وبحث السوق",
+    "title": "The marketing mix and market research",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "4Ps: المنتج والسعر والمكان والترويج، وهي المزيج التقليدي، وروّج لها جيروم مكارثي.",
-       "7Ps: تُضاف لها ثلاثة في الخدمات: الناس (مين بيقدم التجربة)، والعملية (إزاي تُقدم الخدمة)، والدليل المادي (إشارات ملموسة للجودة)، وهي مفيدة خصوصًا للأعمال الخدمية.",
-       "بحث السوق بيمشي في أربع خطوات: العملاء (مين بيشتري، والاحتياجات والسلوك والرضا والشرائح)، والمنافسون (مين ينافس، والسعر والجودة والقنوات والترويج ونقاط القوة والفجوات)، والبيانات (استبيانات، مقابلات، مجموعات تركيز، ملاحظة، بيانات ثانوية، تحليل SWOT)، والقرار الاستراتيجي (السوق المستهدف، والتموضع، والعرض، والسعر، والقنوات).",
-       "أنواع الأسواق: B2B (شركة لشركة)، وB2C (شركة لمستهلك)، وC2C (مستهلك لمستهلك)، وC2B (مستهلك لشركة مثل مصمم مستقل يبيع شعارًا لشركة).",
-       "STP: التجزئة ثم الاستهداف ثم التموضع. والتجزئة تكون جغرافية أو ديموغرافية أو نفسية أو سلوكية، والاستهداف غير متمايز أو متمايز أو مركّز على شريحة، والتموضع ببلورة مكان المنتج في ذهن العميل."
+       "The 4Ps: product, price, place and promotion, the traditional mix, promoted by Jerome McCarthy.",
+       "The 7Ps: three are added for services, namely people (who delivers the experience), process (how the service is delivered) and physical evidence (tangible signals of quality), which is especially useful for service businesses.",
+       "Market research runs through four steps: customers (who buys, their needs, behaviour, satisfaction and segments); competitors (who competes, their price, quality, channels and promotion, their strengths and the gaps); data (surveys, interviews, focus groups, observation, secondary data, SWOT analysis); and the strategic decision (target market, positioning, offer, price, channels).",
+       "Kinds of market: B2B (business to business), B2C (business to consumer), C2C (consumer to consumer), and C2B (consumer to business, such as an independent designer selling a logo to a company).",
+       "STP: segmentation, then targeting, then positioning. Segmentation is geographic, demographic, psychographic or behavioural; targeting is undifferentiated, differentiated or focused on a niche; positioning crystallises the product's place in the customer's mind."
       ]
      }
     ],
     "questions": [
      {
       "id": "b2q4",
-      "stem": "مطعم بيقدم خدمة، ومديره بيقول إن 4Ps كفاية. إيه الملاحظة من المحاضرة؟",
+      "stem": "A restaurant offers a service and its manager says the 4Ps are enough. What is the lecture's observation?",
       "options": [
-       "الـ 7Ps تلغي المنتج والسعر",
-       "الـ 7Ps أنسب للخدمات لأنها تضيف الناس والعملية والدليل المادي، وكلها تخص تجربة العميل وتقديم الخدمة",
-       "7Ps تخص المصانع فقط",
-       "4Ps كفاية دائمًا"
+       "The 7Ps replace product and price",
+       "The 7Ps suit services better because they add people, process and physical evidence, all of which concern the customer experience and service delivery",
+       "The 7Ps apply to factories only",
+       "The 4Ps are always enough"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن الـ 7Ps تضاف لها ثلاثة عناصر — الناس والعملية والدليل المادي — وأنها مفيدة خصوصًا لأعمال الخدمات حيث تجربة العميل والتقديم مهمان.",
-      "ref": "أعمال 2 — مزيج التسويق"
+      "why": "The lecture says the 7Ps add three elements, people, process and physical evidence, and are especially useful for service businesses where the customer experience and delivery matter.",
+      "ref": "Business 2 — the marketing mix"
      },
      {
       "id": "b2q5",
-      "stem": "بائع جملة بيبيع قماش لمصنع ملابس. أي نوع سوق؟",
+      "stem": "A wholesaler sells fabric to a clothing factory. Which kind of market is that?",
       "options": [
-       "B2C، لأنه بيع لمنتج نهائي",
-       "C2B، لأن البائع فرد",
-       "B2B، لأنه بيع من شركة لشركة",
-       "C2C، لأنه بيع بين أفراد"
+       "B2C, because it is a sale of a final product",
+       "C2B, because the seller is an individual",
+       "B2B, because it is a sale from one business to another",
+       "C2C, because it is a sale between individuals"
       ],
       "correct": 2,
-      "why": "المحاضرة تعطي مثالًا لسوق B2B: مصنع نسيج يبيع قماشًا لمصنع ملابس، أي شركة إلى شركة.",
-      "ref": "أعمال 2 — أنواع الأسواق"
+      "why": "The lecture gives a B2B example: a textile plant selling fabric to a clothing factory, that is, business to business.",
+      "ref": "Business 2 — kinds of markets"
      },
      {
       "id": "b2q6",
-      "stem": "فريق بيبدأ بخطة تسويق، وقرر أول حاجة يقسّم السوق حسب العمر والدخل والموقع. إيه الخطوة والأنواع؟",
+      "stem": "A team starts a marketing plan and first divides the market by age, income and location. What is the step and its types?",
       "options": [
-       "الاستهداف غير المتمايز",
-       "بحث المنافسين",
-       "التجزئة (segmentation) بأنواعها الجغرافية والديموغرافية والنفسية والسلوكية",
-       "التموضع (positioning)"
+       "Undifferentiated targeting",
+       "Competitor research",
+       "Segmentation, in its geographic, demographic, psychographic and behavioural types",
+       "Positioning"
       ],
       "correct": 2,
-      "why": "المحاضرة تذكر أن التجزئة تكون جغرافية أو ديموغرافية (مثل العمر والدخل) أو نفسية أو سلوكية، ثم يأتي الاستهداف ثم التموضع في إطار STP.",
-      "ref": "أعمال 2 — STP"
+      "why": "The lecture says segmentation is geographic, demographic (age and income, for instance), psychographic or behavioural, followed by targeting and then positioning in the STP framework.",
+      "ref": "Business 2 — STP"
      },
      {
       "id": "b2q7",
-      "stem": "أي مجموعة تمثل خطوات بحث السوق الأربع في المحاضرة؟",
+      "stem": "Which set represents the four steps of market research in the lecture?",
       "options": [
-       "العملاء، والمنافسون، والبيانات، والقرار الاستراتيجي",
-       "الإنتاج، والبيع، والربح",
-       "التجزئة، والاستهداف، والتموضع",
-       "المنتج، والسعر، والمكان، والترويج"
+       "Customers, competitors, data, and the strategic decision",
+       "Production, selling and profit",
+       "Segmentation, targeting and positioning",
+       "Product, price, place and promotion"
       ],
       "correct": 0,
-      "why": "المحاضرة تعرض بحث السوق في أربع خطوات: العملاء (مين بيشتري وليه)، والمنافسون (مين ينافس وبأي سعر وجودة)، والبيانات (استبيانات ومقابلات ومجموعات تركيز وملاحظة وبيانات ثانوية وSWOT)، والقرار الاستراتيجي.",
-      "ref": "أعمال 2 — بحث السوق"
+      "why": "The lecture presents market research in four steps: customers (who buys and why), competitors (who competes and at what price and quality), data (surveys, interviews, focus groups, observation, secondary data, SWOT), and the strategic decision.",
+      "ref": "Business 2 — market research"
      }
     ]
    }
@@ -823,120 +823,120 @@ export const L3 = [
  },
  {
   "id": "bus3",
-  "no": "أعمال 3",
-  "title": "أساسيات التسويق (2)",
-  "track": "أعمال",
-  "source": "Lec 3 Marketing .pdf — 30 صفحة",
-  "summary": "تكملة التسويق: المزيج السباعي، واستراتيجية السوق STP بالتجزئة والاستهداف والتموضع، وبحث السوق وتحليل المنافسين بمقارنة السعر والجودة والاستدامة والتوزيع، والتخصص والتمييز والعلامة التجارية.",
+  "no": "Business 3",
+  "title": "Marketing fundamentals (2)",
+  "track": "business",
+  "source": "Lec 3 Marketing.pdf — 30 slides",
+  "summary": "The continuation of marketing: the seven-element mix, the STP market strategy through segmentation, targeting and positioning, market research and competitor analysis comparing price, quality, sustainability and distribution, and specialisation, differentiation and branding.",
   "parts": [
    {
     "id": "p1",
-    "title": "STP والتموضع",
+    "title": "STP and positioning",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "استراتيجية السوق = تجزئة ثم استهداف ثم تموضع.",
-       "التجزئة أنواعها: جغرافية، وديموغرافية، ونفسية، وسلوكية.",
-       "الاستهداف: غير متمايز (السوق كله بعرض واحد)، أو متمايز (عروض مختلفة لشرائح مختلفة)، أو مركّز على شريحة (niche).",
-       "التموضع: تحديد مكان المنتج في ذهن العميل مقارنة بالمنافسين، ويعتمد على التخصص والتمييز والعلامة التجارية."
+       "Market strategy equals segmentation, then targeting, then positioning.",
+       "Segmentation types: geographic, demographic, psychographic and behavioural.",
+       "Targeting: undifferentiated (the whole market with one offer), differentiated (different offers for different segments), or focused on a niche.",
+       "Positioning: fixing the product's place in the customer's mind against competitors, resting on specialisation, differentiation and branding."
       ]
      }
     ],
     "questions": [
      {
       "id": "b3q1",
-      "stem": "شركة قررت تخدم شريحة واحدة ضيقة من السوق بعرض متخصص. إيه نوع الاستهداف؟",
+      "stem": "A firm decides to serve one narrow segment of the market with a specialised offer. Which kind of targeting is that?",
       "options": [
-       "استهداف متمايز",
-       "استهداف مركّز على شريحة (niche)",
-       "تموضع",
-       "استهداف غير متمايز"
+       "Differentiated targeting",
+       "Niche (focused) targeting",
+       "Positioning",
+       "Undifferentiated targeting"
       ],
       "correct": 1,
-      "why": "المحاضرة تعرض أنواع الاستهداف: غير متمايز، ومتمايز، ومركّز على شريحة (niche/focused). التركيز على شريحة واحدة ضيقة هو النوع الثالث.",
-      "ref": "أعمال 3 — STP"
+      "why": "The lecture gives the kinds of targeting: undifferentiated, differentiated, and focused on a niche. Concentrating on one narrow segment is the third.",
+      "ref": "Business 3 — STP"
      },
      {
       "id": "b3q2",
-      "stem": "إيه ترتيب STP الصحيح؟",
+      "stem": "What is the correct order of STP?",
       "options": [
-       "تموضع ثم تجزئة ثم استهداف",
-       "تجزئة ثم تموضع ثم استهداف",
-       "تجزئة ثم استهداف ثم تموضع",
-       "استهداف ثم تموضع ثم تجزئة"
+       "Positioning, then segmentation, then targeting",
+       "Segmentation, then positioning, then targeting",
+       "Segmentation, then targeting, then positioning",
+       "Targeting, then positioning, then segmentation"
       ],
       "correct": 2,
-      "why": "المحاضرة تكتب الاستراتيجية بالترتيب: Segmentation ثم Targeting ثم Positioning.",
-      "ref": "أعمال 3 — STP"
+      "why": "The lecture writes the strategy in order: segmentation, then targeting, then positioning.",
+      "ref": "Business 3 — STP"
      },
      {
       "id": "b3q3",
-      "stem": "شركة بتقارن نفسها بمنافسين على السعر والجودة والاستدامة والتوزيع. إيه اللي بتعمله؟",
+      "stem": "A firm compares itself with competitors on price, quality, sustainability and distribution. What is it doing?",
       "options": [
-       "تجزئة سلوكية",
-       "تحليل منافسين على عوامل تقارن ما يهم فعلًا",
-       "تموضع دون بيانات",
-       "إدارة تكاليف"
+       "Behavioural segmentation",
+       "A competitor analysis on the factors that actually matter",
+       "Positioning without data",
+       "Cost management"
       ],
       "correct": 1,
-      "why": "المحاضرة تعرض جدول مقارنة المنافسين على عوامل مثل السعر والجودة والاستدامة والتوزيع، وهي أداة تحليل منافسين تدعم التموضع.",
-      "ref": "أعمال 3 — تحليل المنافسين"
+      "why": "The lecture presents a competitor comparison table on factors such as price, quality, sustainability and distribution, a competitor analysis tool that supports positioning.",
+      "ref": "Business 3 — competitor analysis"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "المزيج السباعي والخدمات",
+    "title": "The seven-element mix and services",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "الـ 7Ps = المنتج (اللي بياخده العميل)، والسعر (اللي بيديه)، والمكان (إزاي يوصل له)، والترويج (إزاي تتوصل القيمة)، والناس (مين بيقدم التجربة)، والعملية (إزاي تُقدم الخدمة)، والدليل المادي (إشارات ملموسة للجودة).",
-       "الـ 4Ps روّج لها جيروم مكارثي، والـ 7Ps تُستخدم على نطاق واسع في تسويق الخدمات حيث تجربة العميل والتقديم مهمان.",
-       "المزيج بيُستخدم أيضًا لتحليل التمييز: أي عنصر أسهل في التقليد، وأي عنصر يمكن أن يصنع فرقًا."
+       "The 7Ps are product (what the customer gets), price (what he gives), place (how it reaches him), promotion (how the value is communicated), people (who delivers the experience), process (how the service is delivered), and physical evidence (tangible signals of quality).",
+       "The 4Ps were promoted by Jerome McCarthy, and the 7Ps are widely used in service marketing, where the customer experience and delivery matter.",
+       "The mix is also used to analyse differentiation: which element is easiest to copy, and which can make a difference."
       ]
      }
     ],
     "questions": [
      {
       "id": "b3q4",
-      "stem": "عيادة أسنان تريد تحسين تجربة المريض: مين يستقبله، وإزاي تمشي الزيارة، وإيه الانطباع المادي للمكان. أي عناصر من الـ 7Ps تخص هذا؟",
+      "stem": "A dental clinic wants to improve the patient experience: who greets the patient, how the visit runs, and what the place physically conveys. Which elements of the 7Ps cover that?",
       "options": [
-       "التجزئة والاستهداف",
-       "الترويج فقط",
-       "الناس والعملية والدليل المادي",
-       "المنتج والسعر والمكان"
+       "Segmentation and targeting",
+       "Promotion only",
+       "People, process and physical evidence",
+       "Product, price and place"
       ],
       "correct": 2,
-      "why": "المحاضرة تحدد العناصر الثلاثة الإضافية في الـ 7Ps: الناس (من يقدم التجربة)، والعملية (كيف تُقدم الخدمة)، والدليل المادي (إشارات ملموسة للجودة)، وهي بالضبط ما تصفه العيادة.",
-      "ref": "أعمال 3 — مزيج التسويق"
+      "why": "The lecture identifies the three added elements of the 7Ps: people (who delivers the experience), process (how the service is delivered) and physical evidence (tangible signals of quality), exactly what the clinic describes.",
+      "ref": "Business 3 — the marketing mix"
      },
      {
       "id": "b3q5",
-      "stem": "أي عنصر من عناصر المزيج يمكن أن يصنع تمييزًا أصعب في التقليد؟",
+      "stem": "Which element of the mix can create differentiation that is harder to copy?",
       "options": [
-       "الترويج فقط",
-       "السعر دائمًا، لأنه أسهل عنصر في التقليد",
-       "العناصر المرتبطة بالتجربة والعلاقة مثل الناس والعملية، لأنها تعتمد على التنفيذ المستمر",
-       "المكان فقط"
+       "Promotion only",
+       "Price always, because it is the easiest element to copy",
+       "Elements tied to experience and relationship, such as people and process, because they depend on continuous execution",
+       "Place only"
       ],
       "correct": 2,
-      "why": "المحاضرة تطرح سؤال أي عنصر أسهل في التقليد وأي عنصر يصنع تمييزًا، وتشرح أن الـ 7Ps تخص تجربة العميل والتقديم، وهي الجوانب التي يصعب تقليدها لأنها تعتمد على التنفيذ والعلاقة لا على مواصفة منتج.",
-      "ref": "أعمال 3 — مزيج التسويق"
+      "why": "The lecture raises the question of which element is easiest to copy and which makes a difference, and explains that the 7Ps concern the customer experience and delivery, aspects that are hard to copy because they rest on execution and relationship rather than a product specification.",
+      "ref": "Business 3 — the marketing mix"
      },
      {
       "id": "b3q6",
-      "stem": "شركة تعتمد على «التخصص» كأساس للتموضع. إيه المعنى العملي؟",
+      "stem": "A firm relies on \"specialisation\" as the basis of its positioning. What does that mean in practice?",
       "options": [
-       "أن تعلن في كل القنوات",
-       "أن تفتح فروعًا كثيرة",
-       "أن تبيع بأرخص سعر",
-       "أن تُعرف بقدرة متخصصة في مجال محدد بدل أن تكون عامة في كل شيء"
+       "Advertising on every channel",
+       "Opening many branches",
+       "Selling at the lowest price",
+       "Being known for a specialised capability in a defined field rather than being general at everything"
       ],
       "correct": 3,
-      "why": "المحاضرة تذكر التخصص (specialization) والتمييز (differentiation) والعلامة التجارية (branding) كأساسات للتموضع، والتخصص يعني القدرة المتخصصة في مجال محدد، وهو ما يميز الشركة في ذهن العميل.",
-      "ref": "أعمال 3 — التموضع"
+      "why": "The lecture names specialisation, differentiation and branding as bases for positioning, and specialisation means a specialised capability in a defined field, which is what distinguishes the firm in the customer's mind.",
+      "ref": "Business 3 — positioning"
      }
     ]
    }
@@ -944,125 +944,125 @@ export const L3 = [
  },
  {
   "id": "bus4",
-  "no": "أعمال 4",
-  "title": "المحاسبة: المبادئ الأساسية والقوائم المالية",
-  "track": "أعمال",
-  "source": "Lec 4 .pdf — 13 صفحة",
-  "summary": "الهدف من المحاضرة فهم لغة الشركة المالية: الأصول والالتزامات وحقوق الملكية، والإيراد والمصروف والربح، وتحليل القوائم المالية، واستخدام البيانات المالية في قرار هندسي مثل الإصلاح أو الاستبدال.",
+  "no": "Business 4",
+  "title": "Accounting: basic principles and financial statements",
+  "track": "business",
+  "source": "Lec 4.pdf — 13 slides",
+  "summary": "The aim is to understand the financial language of a firm: assets, liabilities and equity, revenue, expense and profit, reading the financial statements, and using financial data in an engineering decision such as repair or replace.",
   "parts": [
    {
     "id": "p1",
-    "title": "الأصول والالتزامات وحقوق الملكية",
+    "title": "Assets, liabilities and equity",
     "blocks": [
      {
       "k": "bullets",
       "items": [
-       "الهدف الأول: فهم المركز المالي لمشروع أو مصنع بتحديد أصوله والتزاماته وإيراداته ومصروفاته، وتحديد هل يحقق ربحًا أم خسارة.",
-       "الهدف التاني: ضبط التكاليف وتقليل الهدر بحساب تكاليف الإنتاج ومتابعة العمالة والطاقة والمواد ومصروفات الصيانة، وتحديد فرص التوفير دون المساس بالجودة.",
-       "الهدف التالت: اتخاذ قرارات مالية بمقارنة البدائل، مثل إصلاح ماكينة أو استبدالها، وتقييم التكاليف والمنافع المتوقعة قبل القرار.",
-       "الأصول: ما تملكه الشركة (ماكينات، مباني، سيارات، مواد خام، نقدية). والالتزامات: ما تدين به الشركة (قرض بنكي، مستحقات للموردين، فواتير غير مدفوعة). وحقوق الملكية: ما يخص المالكين.",
-       "مثال المحاضرة: مصنع يملك ماكينات بـ 2 مليون جنيه، ومدين للبنك بـ 500 ألف، فحقوق الملكية 1.5 مليون."
+       "First aim: understand the financial position of a project or plant by identifying its assets, liabilities, revenue and expenses, and deciding whether it is making a profit or a loss.",
+       "Second aim: control costs and cut waste by calculating production costs and following labour, energy, materials and maintenance expenses, and finding savings without touching quality.",
+       "Third aim: take financial decisions by comparing alternatives, such as repairing a machine or replacing it, weighing the expected costs and benefits before deciding.",
+       "Assets: what the firm owns (machines, buildings, vehicles, raw materials, cash). Liabilities: what the firm owes (a bank loan, amounts due to suppliers, unpaid invoices). Equity: what belongs to the owners.",
+       "The lecture's example: a plant owns machines worth 2 million pounds and owes the bank 500 thousand, so equity is 1.5 million."
       ]
      }
     ],
     "questions": [
      {
       "id": "b4q1",
-      "stem": "مصنع يملك مبانٍ بـ 3 ملايين جنيه، وعليه قروض بـ 800 ألف، ومستحقات للموردين بـ 200 ألف. إيه حقوق الملكية؟",
+      "stem": "A plant owns buildings worth 3 million pounds, owes 800 thousand in loans and 200 thousand to suppliers. What is equity?",
       "options": [
-       "800 ألف",
-       "مليون",
-       "مليونان",
-       "3 ملايين"
+       "800 thousand",
+       "One million",
+       "Two million",
+       "Three million"
       ],
       "correct": 2,
-      "why": "حقوق الملكية = الأصول ناقص الالتزامات. الأصول 3,000,000، والالتزامات 800,000 + 200,000 = 1,000,000، فحقوق الملكية 2,000,000، على نفس منطق مثال المحاضرة (2 مليون أصول − 500 ألف قرض = 1.5 مليون).",
-      "ref": "أعمال 4 — شريحة الأصول والالتزامات"
+      "why": "Equity is assets minus liabilities. Assets are 3,000,000 and liabilities are 800,000 + 200,000 = 1,000,000, so equity is 2,000,000, on the same logic as the lecture's example (2 million of assets minus a 500 thousand loan leaves 1.5 million).",
+      "ref": "Business 4 — assets and liabilities"
      },
      {
       "id": "b4q2",
-      "stem": "أي بند يُصنف كالتزام على الشركة؟",
+      "stem": "Which item counts as a liability of the firm?",
       "options": [
-       "مخزون مواد خام",
-       "ماكينة إنتاج مملوكة",
-       "مستحقات غير مدفوعة لمورد",
-       "نقدية في البنك"
+       "A stock of raw materials",
+       "A machine the firm owns",
+       "An unpaid amount due to a supplier",
+       "Cash in the bank"
       ],
       "correct": 2,
-      "why": "المحاضرة تضع الالتزامات كالديون والمبالغ التي يجب دفعها: قرض بنكي، وأموال مستحقة للموردين، وفواتير غير مدفوعة. أما الماكينة والمخزون والنقدية فهي أصول.",
-      "ref": "أعمال 4 — شريحة الأصول والالتزامات"
+      "why": "The lecture puts under liabilities debts and amounts that must be paid: a bank loan, money due to suppliers, and unpaid invoices. The machine, the stock and the cash are assets.",
+      "ref": "Business 4 — assets and liabilities"
      },
      {
       "id": "b4q3",
-      "stem": "إيه القرار اللي تذكره المحاضرة كمثال على استخدام البيانات المالية في قرار هندسي؟",
+      "stem": "What decision does the lecture give as an example of using financial data in an engineering decision?",
       "options": [
-       "تغيير اسم المنتج",
-       "إصلاح ماكينة قديمة أو شراء ماكينة جديدة موفرة للطاقة",
-       "تغيير لون العلبة",
-       "تعيين مدير تسويق"
+       "Changing the product name",
+       "Repairing an old machine or buying a new energy-saving one",
+       "Changing the colour of the box",
+       "Hiring a marketing manager"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر ضمن أهدافها المالية اتخاذ قرارات بمقارنة البدائل مثل إصلاح ماكينة أو استبدالها، وتقييم التكاليف والمنافع المتوقعة قبل القرار.",
-      "ref": "أعمال 4 — شريحة القرار المالي"
+      "why": "The lecture includes among its financial aims taking decisions by comparing alternatives such as repairing a machine or replacing it, weighing expected costs and benefits before deciding.",
+      "ref": "Business 4 — the financial decision"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "الربح وتحليل القوائم",
+    "title": "Profit and reading the statements",
     "blocks": [
      {
       "k": "p",
-      "text": "مثال المحاضرة: مصنع حلويات يبيع منتجات بـ 100 ألف جنيه، ويصرف 75 ألفًا على الإنتاج ومصروفات التشغيل، فالربح المبسط 25 ألفًا."
+      "text": "The lecture's example: a confectionery plant sells products worth 100 thousand pounds and spends 75 thousand on production and operating expenses, so simple profit is 25 thousand."
      },
      {
       "k": "key",
-      "text": "المحاضرة تؤكد أن المهندس الناجح لا ينتج منتجًا عالي الجودة فقط، بل يحقق الجودة المطلوبة بأقل تكلفة ممكنة."
+      "text": "The lecture insists that a successful engineer does not only produce high quality, he achieves the required quality at the lowest possible cost."
      },
      {
       "k": "note",
-      "text": "تحليل القوائم المالية يُستخدم لتقييم الأداء: مقارنة مصنعين، واحد بمبيعات أعلى لكن بتكاليف إنتاج أعلى بكثير، تحتاج النظر إلى الربحية لا إلى حجم المبيعات وحده."
+      "text": "Reading the financial statements is used to judge performance: comparing two plants, one with higher sales but far higher production costs, requires looking at profitability rather than sales volume alone."
      }
     ],
     "questions": [
      {
       "id": "b4q4",
-      "stem": "مصنع مبيعاته 400 ألف جنيه، وتكاليف الإنتاج والتشغيل 340 ألفًا. إيه الربح المبسط؟",
+      "stem": "A plant has sales of 400 thousand pounds and production and operating costs of 340 thousand. What is simple profit?",
       "options": [
-       "340 ألف جنيه",
-       "40 ألف جنيه",
-       "740 ألف جنيه",
-       "60 ألف جنيه"
+       "340 thousand pounds",
+       "40 thousand pounds",
+       "740 thousand pounds",
+       "60 thousand pounds"
       ],
       "correct": 3,
-      "why": "الربح المبسط = المبيعات ناقص تكاليف الإنتاج والتشغيل، على نفس منطق مثال المحاضرة (100 ألف − 75 ألف = 25 ألف)، أي 400 − 340 = 60 ألفًا.",
-      "ref": "أعمال 4 — شريحة تفسير القوائم"
+      "why": "Simple profit is sales minus production and operating costs, on the logic of the lecture's example (100 thousand minus 75 thousand leaves 25 thousand), so 400 minus 340 leaves 60 thousand.",
+      "ref": "Business 4 — reading the statements"
      },
      {
       "id": "b4q5",
-      "stem": "مصنع (أ) مبيعاته مليون وتكاليفه 950 ألفًا، ومصنع (ب) مبيعاته 700 ألف وتكاليفه 550 ألفًا. أي استنتاج صحيح؟",
+      "stem": "Plant A has sales of one million and costs of 950 thousand, while plant B has sales of 700 thousand and costs of 550 thousand. Which conclusion is right?",
       "options": [
-       "مصنع أ أكثر ربحية لأن مبيعاته أعلى",
-       "مصنع ب أكثر ربحية، لأن الربح 150 ألفًا مقابل 50 ألفًا رغم أن مبيعاته أقل",
-       "الاتنان متساويان",
-       "لا يمكن المقارنة"
+       "Plant A is more profitable because its sales are higher",
+       "Plant B is more profitable, with profit of 150 thousand against 50 thousand, although its sales are lower",
+       "The two are equal",
+       "No comparison is possible"
       ],
       "correct": 1,
-      "why": "المحاضرة تذكر أن تحليل القوائم يُستخدم لتقييم الأداء، ومثالها: مصنعان أحدهما بمبيعات أعلى لكن بتكاليف أعلى بكثير، والسؤال: أيهما أكثر ربحية؟ فالحكم على الربح لا على حجم المبيعات: 150 ألفًا مقابل 50 ألفًا.",
-      "ref": "أعمال 4 — تحليل القوائم"
+      "why": "The lecture says reading the statements is used to judge performance, and gives the case of two plants, one with higher sales but far higher costs, asking which is more profitable. The judgement rests on profit, not on sales volume: 150 thousand against 50 thousand.",
+      "ref": "Business 4 — reading the statements"
      },
      {
       "id": "b4q6",
-      "stem": "مهندس بيقول: «شغلي أطلع منتج بجودة عالية، والتكلفة شغل المحاسبين». إيه ملاحظة المحاضرة؟",
+      "stem": "An engineer says: \"My job is to produce high quality; cost is the accountant's job.\" What is the lecture's observation?",
       "options": [
-       "المحاسب هو من يحدد الجودة",
-       "التكلفة لا تخص المهندس",
-       "الجودة تتعارض مع التكلفة دائمًا",
-       "المهندس الناجح لا ينتج جودة عالية فقط، بل يحقق الجودة المطلوبة بأقل تكلفة ممكنة"
+       "The accountant decides quality",
+       "Cost does not concern the engineer",
+       "Quality always conflicts with cost",
+       "A successful engineer does not only produce high quality, he achieves the required quality at the lowest possible cost"
       ],
       "correct": 3,
-      "why": "الرسالة الأساسية في المحاضرة: المهندسون الناجحون لا ينتجون منتجات عالية الجودة فحسب، بل يحققون الجودة المطلوبة بأقل تكلفة ممكنة، ويستخدمون موارد الشركة بكفاءة.",
-      "ref": "أعمال 4 — الرسالة الأساسية"
+      "why": "The basic message of the lecture: successful engineers do not merely produce high quality products, they achieve the required quality at the lowest possible cost and use the firm's resources efficiently.",
+      "ref": "Business 4 — the basic message"
      }
     ]
    }
@@ -1070,126 +1070,126 @@ export const L3 = [
  },
  {
   "id": "bus5",
-  "no": "أعمال 5",
-  "title": "المحاسبة: نموذج العمل وتكلفة المنتج وإدارة التكاليف",
-  "track": "أعمال",
-  "source": "Lec 5 Accounting.pdf — 17 صفحة",
-  "summary": "نموذج العمل، وتكلفة المنتج بثلاث فئات (مواد مباشرة، عمالة مباشرة، تكاليف صناعية غير مباشرة)، وإدارة التكاليف بخمس طرق عملية، ومثال محسوب لمصنع موتورات، والموازنات.",
+  "no": "Business 5",
+  "title": "Accounting: the business model, product cost and cost management",
+  "track": "business",
+  "source": "Lec 5 Accounting.pdf — 17 slides",
+  "summary": "The business model, product cost in three categories (direct materials, direct labour, manufacturing overhead), cost management through five practical methods, a worked example for a motor plant, and budgets.",
   "parts": [
    {
     "id": "p1",
-    "title": "نموذج العمل وتكلفة المنتج",
+    "title": "The business model and product cost",
     "blocks": [
      {
       "k": "p",
-      "text": "نموذج العمل بيوصف إزاي الشركة بتخلق قيمة للعملاء وتوصل منتجاتها أو خدماتها وتولّد إيرادًا. مثال مصنع ملابس: العملاء علامات وموزعون، والمنتجات تيشيرتات وبناطيل وجاكيتات، والموارد ماكينات وعمال وأقمشة وتكنولوجيا، والإيراد من بيع الملابس، والتكاليف مواد خام ورواتب وكهرباء وصيانة ونقل."
+      "text": "A business model describes how a firm creates value for customers, delivers its products or services and generates revenue. The clothing plant example: customers are brands and distributors, products are T-shirts, trousers and jackets, resources are machines, workers, fabric and technology, revenue comes from selling clothes, and costs are raw materials, wages, electricity, maintenance and transport."
      },
      {
       "k": "bullets",
       "items": [
-       "تكلفة المنتج: حساب التكلفة الكلية لتصنيع وحدة واحدة، وتُقسَّم لثلاث فئات: المواد المباشرة، والعمالة المباشرة، والتكاليف الصناعية غير المباشرة (كهرباء، إيجار مصنع، صيانة، إهلاك ماكينات).",
-       "مثال المحاضرة: مصنع ينتج 100 موتور، والتكاليف: نحاس وحديد 30,000، مواد أخرى 10,000، عمالة مباشرة 15,000، كهرباء 5,000، صيانة ماكينات 3,000، تكاليف غير مباشرة للمصنع 7,000، والإجمالي 70,000، فتكون التكلفة 700 للموتور."
+       "Product cost: calculating the total cost of manufacturing one unit, split into three categories: direct materials, direct labour, and manufacturing overhead (electricity, factory rent, maintenance, machine depreciation).",
+       "The lecture's example: a plant making 100 motors with costs of 30,000 for copper and iron, 10,000 for other materials, 15,000 direct labour, 5,000 electricity, 3,000 machine maintenance and 7,000 other factory overhead, a total of 70,000, which makes the cost 700 per motor."
       ]
      }
     ],
     "questions": [
      {
       "id": "b5q1",
-      "stem": "مصنع أنتج 200 وحدة، وإجمالي تكاليف المواد المباشرة والعمالة المباشرة والتكاليف الصناعية غير المباشرة 140 ألف جنيه. إيه تكلفة الوحدة؟",
+      "stem": "A plant produces 200 units and its total direct material, direct labour and manufacturing overhead costs are 140 thousand pounds. What is the unit cost?",
       "options": [
-       "70 جنيهًا",
-       "200 جنيه",
-       "1400 جنيه",
-       "700 جنيه"
+       "70 pounds",
+       "200 pounds",
+       "1,400 pounds",
+       "700 pounds"
       ],
       "correct": 3,
-      "why": "تكلفة الوحدة = إجمالي تكلفة التصنيع ÷ عدد الوحدات، على نفس منطق مثال المحاضرة (70,000 ÷ 100 = 700)، أي 140,000 ÷ 200 = 700 جنيه.",
-      "ref": "أعمال 5 — تكلفة المنتج"
+      "why": "Unit cost is total manufacturing cost divided by the number of units, on the logic of the lecture's example (70,000 divided by 100 is 700), so 140,000 divided by 200 is 700 pounds.",
+      "ref": "Business 5 — product cost"
      },
      {
       "id": "b5q2",
-      "stem": "أي بند يُصنف كتكلفة صناعية غير مباشرة؟",
+      "stem": "Which item counts as manufacturing overhead?",
       "options": [
-       "إهلاك الماكينات وإيجار المصنع",
-       "القماش المستخدم في المنتج",
-       "أجر العامل على خط الإنتاج",
-       "المواد الخام الداخلة في الوحدة"
+       "Machine depreciation and factory rent",
+       "The fabric used in the product",
+       "The wage of the worker on the production line",
+       "The raw materials going into the unit"
       ],
       "correct": 0,
-      "why": "المحاضرة تصنف التكاليف الصناعية غير المباشرة بأنها تكاليف الإنتاج غير المباشرة مثل الكهرباء وإيجار المصنع والصيانة وإهلاك الماكينات، بينما المواد والعمالة المباشرة تخص الوحدة نفسها.",
-      "ref": "أعمال 5 — فئات التكلفة"
+      "why": "The lecture classifies manufacturing overhead as indirect production costs such as electricity, factory rent, maintenance and machine depreciation, while materials and direct labour belong to the unit itself.",
+      "ref": "Business 5 — cost categories"
      },
      {
       "id": "b5q3",
-      "stem": "أي وصف لنموذج العمل يطابق المحاضرة؟",
+      "stem": "Which description of a business model matches the lecture?",
       "options": [
-       "تقرير ضريبي سنوي",
-       "جدول رواتب الموظفين",
-       "قائمة بأسماء الموردين",
-       "وصف لكيفية خلق الشركة قيمة للعملاء وتوصيل منتجاتها أو خدماتها وتوليد الإيراد"
+       "An annual tax report",
+       "A table of employee salaries",
+       "A list of supplier names",
+       "A description of how the firm creates value for customers, delivers its products or services and generates revenue"
       ],
       "correct": 3,
-      "why": "المحاضرة تعرّف نموذج العمل بأنه وصف لكيفية خلق الشركة قيمة لعملائها، وتوصيل منتجاتها أو خدماتها، وتوليد الإيراد، وتعطي مثال مصنع الملابس بعملائه ومنتجاته وموارده وإيراده وتكاليفه.",
-      "ref": "أعمال 5 — نموذج العمل"
+      "why": "The lecture defines a business model as a description of how the firm creates value for its customers, delivers its products or services and generates revenue, with the clothing plant as its example of customers, products, resources, revenue and costs.",
+      "ref": "Business 5 — the business model"
      }
     ]
    },
    {
     "id": "p2",
-    "title": "إدارة التكاليف والموازنات",
+    "title": "Cost management and budgets",
     "blocks": [
      {
       "k": "p",
-      "text": "إدارة التكاليف هي التخطيط والتقدير والمراقبة والتحكم في التكاليف لضمان تشغيل فعّال وتحقيق الأهداف المالية."
+      "text": "Cost management is planning, estimating, monitoring and controlling costs to ensure efficient operation and meet financial goals."
      },
      {
       "k": "bullets",
       "items": [
-       "خمس طرق عملية لتقليل التكلفة دون تقليل الجودة (مثال مصنع الملابس): تقليل هدر القماش بتخطيط قص أفضل، وتقليل توقف الماكينات بالصيانة الوقائية، وتقليل استهلاك الكهرباء بمعدات موفرة، وتحسين الإنتاجية بتخطيط إنتاج أفضل، وتقليل إعادة العمل والمنتجات المرفوضة بتحسين الجودة.",
-       "لمثال الموتورات: التفاوض على أسعار أفضل مع موردي النحاس والحديد، وتقليل الهدر في القص والتصنيع، وتحسين كفاءة الماكينات وخفض الطاقة، والصيانة الوقائية لتجنب الأعطال المفاجئة، وتطوير مهارات العمال وإنتاجيتهم، وتقليل المنتجات المعيبة وإعادة العمل.",
-       "الموازنة (budget): خطة مالية تقدّر الإيرادات والمصروفات المتوقعة لشركة خلال فترة محددة، وتُستخدم لضبط الإنفاق."
+       "Five practical ways to cut cost without cutting quality (the clothing plant): reduce fabric waste through better cutting plans, reduce machine downtime through preventive maintenance, cut electricity use with efficient equipment, improve productivity through better production planning, and reduce rework and rejected products by improving quality.",
+       "For the motor plant: negotiate better prices with copper and iron suppliers, reduce waste in cutting and manufacturing, improve machine efficiency and lower energy use, use preventive maintenance to avoid sudden breakdowns, develop worker skills and productivity, and reduce defective products and rework.",
+       "A budget: a financial plan estimating a firm's expected revenue and expenses over a stated period, used to control spending."
       ]
      }
     ],
     "questions": [
      {
       "id": "b5q4",
-      "stem": "مصنع قرر تقليل تكلفة الإنتاج، فبدأ يشتري مواد أرخص من غير فحص، وقلل الصيانة. إيه الملاحظة من المحاضرة؟",
+      "stem": "A plant decides to cut production cost by buying cheaper materials without inspection and cutting maintenance. What is the lecture's observation?",
       "options": [
-       "إدارة التكاليف تهدف لتشغيل فعّال دون تقليل الجودة، وطرقها تشمل تقليل الهدر والصيانة الوقائية وتحسين الإنتاجية وتقليل المعيب",
-       "تقليل الجودة أسرع طريقة لتقليل التكلفة",
-       "الصيانة بند يمكن إلغاؤه",
-       "المواد الأرخص دائمًا أفضل"
+       "Cost management aims at efficient operation without cutting quality, and its methods include reducing waste, preventive maintenance, improving productivity and reducing rejects",
+       "Cutting quality is the fastest way to cut cost",
+       "Maintenance is a line item that can be cancelled",
+       "Cheaper materials are always better"
       ],
       "correct": 0,
-      "why": "المحاضرة تذكر أن إدارة التكاليف هي التخطيط والتقدير والمراقبة والتحكم لضمان تشغيل فعّال وتحقيق الأهداف، وتعدد طرقًا لا تقلل الجودة: تقليل الهدر، والصيانة الوقائية، وكفاءة الطاقة، وتحسين الإنتاجية، وتقليل المعيب.",
-      "ref": "أعمال 5 — إدارة التكاليف"
+      "why": "The lecture says cost management is planning, estimating, monitoring and controlling costs to ensure efficient operation and meet the goals, and gives methods that do not cut quality: reducing waste, preventive maintenance, energy efficiency, productivity and fewer rejects.",
+      "ref": "Business 5 — cost management"
      },
      {
       "id": "b5q5",
-      "stem": "إيه تعريف الموازنة في المحاضرة؟",
+      "stem": "What is the lecture's definition of a budget?",
       "options": [
-       "خطة مالية تقدّر الإيرادات والمصروفات المتوقعة خلال فترة محددة وتُستخدم لضبط الإنفاق",
-       "تقرير عن الماضي فقط",
-       "عقد مع الموردين",
-       "قائمة بأسماء العملاء"
+       "A financial plan estimating expected revenue and expenses over a stated period, used to control spending",
+       "A report on the past only",
+       "A contract with suppliers",
+       "A list of customer names"
       ],
       "correct": 0,
-      "why": "المحاضرة تعرّف الموازنة بأنها خطة مالية تقدّر الإيرادات والمصروفات المتوقعة لشركة خلال فترة محددة، وتُستخدم لضبط الإنفاق.",
-      "ref": "أعمال 5 — الموازنات"
+      "why": "The lecture defines a budget as a financial plan estimating a firm's expected revenue and expenses over a stated period, used to control spending.",
+      "ref": "Business 5 — budgets"
      },
      {
       "id": "b5q6",
-      "stem": "أي إجراء من التالي يندرج تحت تقليل التكلفة بتحسين الجودة؟",
+      "stem": "Which measure falls under cutting cost by improving quality?",
       "options": [
-       "شراء مواد أرخص",
-       "إلغاء الصيانة",
-       "تقليل إعادة العمل والمنتجات المرفوضة",
-       "تقليل عدد العمال"
+       "Buying cheaper materials",
+       "Cancelling maintenance",
+       "Reducing rework and rejected products",
+       "Cutting the number of workers"
       ],
       "correct": 2,
-      "why": "من الطرق الخمس في المحاضرة: تقليل إعادة العمل والمنتجات المرفوضة بتحسين الجودة، إلى جانب تقليل الهدر والصيانة الوقائية وكفاءة الطاقة وتحسين الإنتاجية.",
-      "ref": "أعمال 5 — إدارة التكاليف"
+      "why": "One of the five methods in the lecture is reducing rework and rejected products by improving quality, alongside reducing waste, preventive maintenance, energy efficiency and better productivity.",
+      "ref": "Business 5 — cost management"
      }
     ]
    }
