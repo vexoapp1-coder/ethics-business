@@ -2,103 +2,103 @@
 export const EX2 = [
  {
   "id": "exam4",
-  "title": "امتحان 4: الأعمال والتسويق والمحاسبة",
-  "scope": "محاضرات الأعمال من 1 إلى 5",
+  "title": "Exam 4: business, marketing and accounting",
+  "scope": "Business lectures 1 to 5",
   "questions": [
    {
     "id": "e4q1",
-    "stem": "مصنع صغير بيقول: «إحنا مش شركة أعمال، إحنا ورشة». إيه أدق تعريف من محاضرة مقدمة الأعمال؟",
+    "stem": "A small factory says: \"We are not a business, we are a workshop.\" What is the sharpest definition from the introduction to business?",
     "options": [
-     "الأعمال أي مكان فيه عمال",
-     "الأعمال أي مشروع بلا ربح",
-     "الأعمال كيان منظم ينتج ويتبادل سلعًا أو خدمات لتلبية احتياجات ورغبات البشر بأنشطة منظمة تهدف للربح",
-     "الأعمال أي منظمة حكومية"
+     "A business is any place with workers",
+     "A business is any venture without profit",
+     "A business is an organised entity that produces and exchanges goods or services to meet human needs and wants through organised activity aimed at profit",
+     "A business is any government organisation"
     ],
     "correct": 2,
-    "why": "المحاضرة تعرّف الأعمال كمشروع يقدم منتجات أو خدمات مرغوبة بأنشطة منظمة تهدف للربح، وبكيان منظم ينتج ويتبادل سلعًا أو خدمات لتلبية الاحتياجات والرغبات.",
-    "ref": "أعمال 1 — تعريف الأعمال"
+    "why": "The lecture defines a business as an enterprise offering products or services customers want through organised activities aimed at profit, and as an organised entity producing and exchanging goods or services to meet needs and wants.",
+    "ref": "Business 1 — the definition of business"
    },
    {
     "id": "e4q2",
-    "stem": "شركة رائدة في سوقها أهملت تحولًا تكنولوجيًا في السوق، وعانت بيروقراطية داخلية وخوفًا من أكل إيراد منتجها القديم. أي حالة تعرضها المحاضرة وتشبه هذا النمط؟",
+    "stem": "A market leader neglects a technological shift, suffers internal bureaucracy, and fears cannibalising revenue from its old product. Which case in the lecture matches that pattern?",
     "options": [
-     "نوكيا، التي قللت من التحول إلى نظم التطبيقات وفقدت مكانتها بسرعة",
-     "فورد، التي نجحت بخط التجميع",
-     "شركة أدوية لم تدفع ضرائب",
-     "مصنع قهوة، لأن جودته عالية"
+     "Nokia, which underrated the shift to application systems and lost its place quickly",
+     "Ford, which succeeded with the assembly line",
+     "A drug company that paid no taxes",
+     "A coffee plant, because its quality was high"
     ],
     "correct": 0,
-    "why": "المحاضرة تعرض نوكيا كحالة: رائدة بأكثر من 40% في الألفينات، لكنها قللت من التحول من الأجهزة إلى نظم التطبيقات، وعانت بيروقراطية داخلية وخوفًا من أكل إيراد هواتف الفئة القديمة، فتأخر تكيفها.",
-    "ref": "أعمال 1 — حالة نوكيا"
+    "why": "The lecture presents Nokia as the case: a leader with more than 40% in the 2000s that underrated the shift from devices to application systems, suffered internal bureaucracy and a fear of cannibalising revenue from older phones, and adapted late.",
+    "ref": "Business 1 — the Nokia case"
    },
    {
     "id": "e4q3",
-    "stem": "أي مجموعة تعكس الوظائف الأساسية الأربع للأعمال؟",
+    "stem": "Which set reflects the four basic functions of a business?",
     "options": [
-     "التسويق، والإعلان، والعلاقات العامة، والمبيعات",
-     "العمليات، والمالية، والتسويق، والموارد البشرية",
-     "الإنتاج، والبيع، والشراء، والتخزين",
-     "المالية، والضرائب، والمراجعة، والقانون"
+     "Marketing, advertising, public relations and sales",
+     "Operations, finance, marketing and human resources",
+     "Production, selling, purchasing and storage",
+     "Finance, tax, auditing and law"
     ],
     "correct": 1,
-    "why": "المحاضرة تحدد أربع وظائف أساسية مترابطة: العمليات والمالية والتسويق والموارد البشرية، مع مهام وهدف لكل وظيفة.",
-    "ref": "أعمال 1 — الوظائف الأساسية"
+    "why": "The lecture sets out four interlinked basic functions: operations, finance, marketing and human resources, each with its own tasks and purpose.",
+    "ref": "Business 1 — the basic functions"
    },
    {
     "id": "e4q4",
-    "stem": "أي عامل يُعد من البيئة الخارجية غير القابلة للتحكم؟",
+    "stem": "Which factor counts as an uncontrollable part of the external environment?",
     "options": [
-     "ثقافة الشركة",
-     "سيولة الشركة المالية",
-     "كفاءة التشغيل الداخلية",
-     "التضخم وقوانين التجارة"
+     "Company culture",
+     "The firm's financial liquidity",
+     "Internal operating efficiency",
+     "Inflation and trade law"
     ],
     "correct": 3,
-    "why": "المحاضرة تضع في البيئة الخارجية القوى الكلية مثل التضخم وقوانين التجارة واتجاهات التكنولوجيا والديموغرافيا، والقوى الجزئية مثل العملاء والموردين والمنافسين، وكلها غير قابلة للتحكم.",
-    "ref": "أعمال 1 — البيئة الخارجية"
+    "why": "The lecture puts in the external environment the macro forces such as inflation, trade law, technology trends and demographics, and the micro forces such as customers, suppliers and competitors, all uncontrollable.",
+    "ref": "Business 1 — the external environment"
    },
    {
     "id": "e4q5",
-    "stem": "شركة عندها منتج جاهز وبدأت تحدد ميزانية إعلان وضغط مبيعات لإقناع السوق. أي توجه تسويقي؟",
+    "stem": "A firm with a finished product starts setting an advertising budget and sales pressure to persuade the market. Which marketing orientation is that?",
     "options": [
-     "توجه البيع",
-     "توجه الإنتاج",
-     "توجه التسويق",
-     "التوجه المجتمعي"
+     "The selling orientation",
+     "The production orientation",
+     "The marketing orientation",
+     "The societal orientation"
     ],
     "correct": 0,
-    "why": "توجه البيع يبدأ من ما أنتجته الشركة ويستخدم الإعلان والترويج والجهد البيعي لإقناع العملاء، بينما توجه التسويق يبدأ من احتياجات العميل.",
-    "ref": "أعمال 2 — توجه البيع"
+    "why": "The selling orientation starts from what the firm has produced and uses advertising, promotion and sales effort to persuade customers, whereas the marketing orientation starts from customer needs.",
+    "ref": "Business 2 — the selling orientation"
    },
    {
     "id": "e4q6",
-    "stem": "أي سؤال يعبّر عن التسويق لا عن البيع؟",
+    "stem": "Which question expresses marketing rather than selling?",
     "options": [
-     "إزاي نبيع اللي عندنا؟",
-     "إزاي نزود الإعلان؟",
-     "إيه اللي نقدمه؟",
-     "إزاي نضغط على المندوبين؟"
+     "How do we sell what we have?",
+     "How do we increase advertising?",
+     "What should we offer?",
+     "How do we press the sales reps?"
     ],
     "correct": 2,
-    "why": "المحاضرة تقارن: سؤال البيع «إزاي نبيع؟» وسؤال التسويق «إيه اللي نقدمه؟»، مع اختلاف نقطة البداية والتركيز والأفق الزمني ومقياس النجاح.",
-    "ref": "أعمال 2 — التسويق مقابل البيع"
+    "why": "The lecture contrasts the selling question \"how do we sell?\" with the marketing question \"what should we offer?\", along with differences in starting point, focus, time horizon and measure of success.",
+    "ref": "Business 2 — marketing against selling"
    },
    {
     "id": "e4q7",
-    "stem": "مطعم يريد تحسين تجربة العميل: مين يستقبله، وإزاي تمشي الخدمة، وإيه الانطباع المادي. أي عناصر من الـ 7Ps؟",
+    "stem": "A restaurant wants to improve the customer experience: who greets the customer, how the service runs, and what the place physically conveys. Which elements of the 7Ps are those?",
     "options": [
-     "الناس والعملية والدليل المادي",
-     "التجزئة والاستهداف",
-     "المنتج والسعر والمكان",
-     "الترويج فقط"
+     "People, process and physical evidence",
+     "Segmentation and targeting",
+     "Product, price and place",
+     "Promotion only"
     ],
     "correct": 0,
-    "why": "العناصر الثلاثة الإضافية في الـ 7Ps هي الناس (من يقدم التجربة)، والعملية (كيف تقدم الخدمة)، والدليل المادي (إشارات ملموسة للجودة)، وهي ما تصفه الحالة.",
-    "ref": "أعمال 3 — مزيج التسويق"
+    "why": "The three added elements of the 7Ps are people (who delivers the experience), process (how the service is delivered) and physical evidence (tangible signals of quality), which is what the case describes.",
+    "ref": "Business 3 — the marketing mix"
    },
    {
     "id": "e4q8",
-    "stem": "شركة تبيع قماشًا لمصنع ملابس. أي نوع سوق؟",
+    "stem": "A firm sells fabric to a clothing factory. Which kind of market is that?",
     "options": [
      "B2C",
      "C2B",
@@ -106,743 +106,743 @@ export const EX2 = [
      "B2B"
     ],
     "correct": 3,
-    "why": "المحاضرة تعطي مثالًا لسوق B2B: مصنع نسيج يبيع قماشًا لمصنع ملابس، أي من شركة إلى شركة.",
-    "ref": "أعمال 2 — أنواع الأسواق"
+    "why": "The lecture gives a B2B example: a textile plant selling fabric to a clothing factory, that is, business to business.",
+    "ref": "Business 2 — kinds of markets"
    },
    {
     "id": "e4q9",
-    "stem": "شركة تبدأ خطة تسويقها بتقسيم السوق حسب العمر والدخل والموقع. إيه الخطوة والأنواع؟",
+    "stem": "A firm starts its marketing plan by dividing the market by age, income and location. What is the step and its types?",
     "options": [
-     "التجزئة بأنواعها الجغرافية والديموغرافية والنفسية والسلوكية",
-     "الاستهداف غير المتمايز",
-     "التموضع",
-     "تحليل المنافسين"
+     "Segmentation in its geographic, demographic, psychographic and behavioural types",
+     "Undifferentiated targeting",
+     "Positioning",
+     "Competitor analysis"
     ],
     "correct": 0,
-    "why": "المحاضرة تذكر أن التجزئة تكون جغرافية أو ديموغرافية أو نفسية أو سلوكية، ثم الاستهداف ثم التموضع في إطار STP.",
-    "ref": "أعمال 2 و3 — STP"
+    "why": "The lecture says segmentation is geographic, demographic, psychographic or behavioural, followed by targeting and then positioning within the STP framework.",
+    "ref": "Businesses 2 and 3 — STP"
    },
    {
     "id": "e4q10",
-    "stem": "شركة قررت تخدم شريحة واحدة ضيقة بعرض متخصص. إيه نوع الاستهداف؟",
+    "stem": "A firm decides to serve one narrow segment with a specialised offer. Which kind of targeting is that?",
     "options": [
-     "استهداف متمايز",
-     "استهداف مركّز على شريحة (niche)",
-     "تموضع",
-     "استهداف غير متمايز"
+     "Differentiated targeting",
+     "Niche (focused) targeting",
+     "Positioning",
+     "Undifferentiated targeting"
     ],
     "correct": 1,
-    "why": "أنواع الاستهداف في المحاضرة: غير متمايز، ومتمايز، ومركّز على شريحة (niche/focused)، والأخير هو خدمة شريحة ضيقة بعرض متخصص.",
-    "ref": "أعمال 3 — STP"
+    "why": "The kinds of targeting in the lecture are undifferentiated, differentiated and focused on a niche, the last being serving one narrow segment with a specialised offer.",
+    "ref": "Business 3 — STP"
    },
    {
     "id": "e4q11",
-    "stem": "فريق يريد مقارنة نفسه بمنافسين على السعر والجودة والاستدامة والتوزيع. إيه الأداة؟",
+    "stem": "A team wants to compare itself with competitors on price, quality, sustainability and distribution. What is the tool?",
     "options": [
-     "تحليل منافسين على عوامل تُقارن",
-     "موازنة",
-     "إدارة تكاليف",
-     "تجزئة سلوكية"
+     "A competitor analysis on the factors being compared",
+     "A budget",
+     "Cost management",
+     "Behavioural segmentation"
     ],
     "correct": 0,
-    "why": "المحاضرة تعرض جدول مقارنة المنافسين على عوامل مثل السعر والجودة والاستدامة والتوزيع، وهي أداة تحليل منافسين تدعم التموضع.",
-    "ref": "أعمال 3 — تحليل المنافسين"
+    "why": "The lecture presents a competitor comparison table on factors such as price, quality, sustainability and distribution, a competitor analysis tool that supports positioning.",
+    "ref": "Business 3 — competitor analysis"
    },
    {
     "id": "e4q12",
-    "stem": "مصنع يملك ماكينات بـ 4 ملايين، وعليه قروض بـ 900 ألف ومستحقات للموردين بـ 300 ألف. إيه حقوق الملكية؟",
+    "stem": "A plant owns machines worth 4 million, owes 900 thousand in loans and 300 thousand to suppliers. What is equity?",
     "options": [
-     "2.8 مليون",
-     "4 ملايين",
-     "900 ألف",
-     "1.2 مليون"
+     "2.8 million",
+     "4 million",
+     "900 thousand",
+     "1.2 million"
     ],
     "correct": 0,
-    "why": "حقوق الملكية = الأصول ناقص الالتزامات: 4,000,000 − (900,000 + 300,000) = 2,800,000، على نفس منطق مثال المحاضرة (2 مليون − 500 ألف = 1.5 مليون).",
-    "ref": "أعمال 4 — الأصول والالتزامات"
+    "why": "Equity is assets minus liabilities: 4,000,000 minus (900,000 + 300,000) is 2,800,000, on the same logic as the lecture's example (2 million minus 500 thousand leaves 1.5 million).",
+    "ref": "Business 4 — assets and liabilities"
    },
    {
     "id": "e4q13",
-    "stem": "أي بند يُصنف كأصل للشركة؟",
+    "stem": "Which item counts as an asset of the firm?",
     "options": [
-     "ماكينة إنتاج مملوكة",
-     "مستحقات للعاملين",
-     "قرض بنكي",
-     "فواتير غير مدفوعة للموردين"
+     "A production machine the firm owns",
+     "Amounts due to employees",
+     "A bank loan",
+     "Unpaid invoices to suppliers"
     ],
     "correct": 0,
-    "why": "الأصول ما تملكه الشركة مثل الماكينات والمباني والسيارات والمواد الخام والنقدية، أما القرض والفواتير غير المدفوعة والمستحقات فهي التزامات.",
-    "ref": "أعمال 4 — الأصول"
+    "why": "Assets are what the firm owns, such as machines, buildings, vehicles, raw materials and cash, while the loan, the unpaid invoices and the amounts due are liabilities.",
+    "ref": "Business 4 — assets"
    },
    {
     "id": "e4q14",
-    "stem": "مصنع مبيعاته 900 ألف وتكاليفه 780 ألفًا. إيه الربح المبسط؟",
+    "stem": "A plant has sales of 900 thousand and costs of 780 thousand. What is simple profit?",
     "options": [
-     "180 ألفًا",
-     "1.68 مليون",
-     "120 ألفًا",
-     "780 ألفًا"
+     "180 thousand",
+     "1.68 million",
+     "120 thousand",
+     "780 thousand"
     ],
     "correct": 2,
-    "why": "الربح المبسط = المبيعات ناقص تكاليف الإنتاج والتشغيل، على منطق مثال المحاضرة (100 − 75 = 25): 900 − 780 = 120 ألفًا.",
-    "ref": "أعمال 4 — تفسير القوائم"
+    "why": "Simple profit is sales minus production and operating costs, on the logic of the lecture's example (100 minus 75 leaves 25): 900 minus 780 leaves 120 thousand.",
+    "ref": "Business 4 — reading the statements"
    },
    {
     "id": "e4q15",
-    "stem": "مصنع (أ) مبيعاته 2 مليون وتكاليفه 1.9 مليون، ومصنع (ب) مبيعاته 1.2 مليون وتكاليفه 950 ألفًا. أي استنتاج صحيح؟",
+    "stem": "Plant A has sales of 2 million and costs of 1.9 million, while plant B has sales of 1.2 million and costs of 950 thousand. Which conclusion is right?",
     "options": [
-     "مصنع ب أكثر ربحية، لأن ربحه 250 ألفًا مقابل 100 ألف رغم أن مبيعاته أقل",
-     "لا يمكن المقارنة",
-     "مصنع أ أكثر ربحية لأن مبيعاته أعلى",
-     "الاتنان متساويان"
+     "Plant B is more profitable, with profit of 250 thousand against 100 thousand, although its sales are lower",
+     "No comparison is possible",
+     "Plant A is more profitable because its sales are higher",
+     "The two are equal"
     ],
     "correct": 0,
-    "why": "المحاضرة تذكر أن تحليل القوائم يُستخدم لتقييم الأداء، وأن الحكم على الربحية لا على حجم المبيعات، فمقارنة مصنعين أحدهما بمبيعات أعلى وتكاليف أعلى بكثير تحتاج حساب الربح.",
-    "ref": "أعمال 4 — تحليل القوائم"
+    "why": "The lecture says reading the statements is used to judge performance and that the judgement rests on profitability rather than sales volume, so comparing two plants where one has higher sales and far higher costs requires calculating profit.",
+    "ref": "Business 4 — reading the statements"
    },
    {
     "id": "e4q16",
-    "stem": "مهندس قال: «شغلي جودة عالية، والتكلفة شغل المحاسبين». إيه ملاحظة المحاضرة؟",
+    "stem": "An engineer says: \"My job is quality; cost is the accountants' job.\" What is the lecture's observation?",
     "options": [
-     "المحاسب يحدد الجودة",
-     "الجودة تتعارض مع التكلفة دائمًا",
-     "التكلفة لا تخص المهندس",
-     "المهندس الناجح يحقق الجودة المطلوبة بأقل تكلفة ممكنة، ويستخدم موارد الشركة بكفاءة"
+     "The accountant sets quality",
+     "Quality always conflicts with cost",
+     "Cost does not concern the engineer",
+     "A successful engineer achieves the required quality at the lowest possible cost and uses the firm's resources efficiently"
     ],
     "correct": 3,
-    "why": "الرسالة الأساسية في المحاضرة أن المهندسين الناجحين لا ينتجون منتجات عالية الجودة فحسب، بل يحققون الجودة المطلوبة بأقل تكلفة ممكنة.",
-    "ref": "أعمال 4 — الرسالة الأساسية"
+    "why": "The basic message of the lecture is that successful engineers do not merely produce high quality products but achieve the required quality at the lowest possible cost.",
+    "ref": "Business 4 — the basic message"
    },
    {
     "id": "e4q17",
-    "stem": "أي وصف لنموذج العمل يطابق المحاضرة؟",
+    "stem": "Which description of a business model matches the lecture?",
     "options": [
-     "تقرير ضريبي",
-     "جدول رواتب",
-     "قائمة موردين",
-     "وصف لكيفية خلق قيمة للعملاء وتوصيل المنتجات أو الخدمات وتوليد الإيراد"
+     "A tax report",
+     "A salary table",
+     "A supplier list",
+     "A description of how value is created for customers, how products or services are delivered, and how revenue is generated"
     ],
     "correct": 3,
-    "why": "المحاضرة تعرّف نموذج العمل بأنه وصف لكيفية خلق القيمة للعملاء وتوصيل المنتجات أو الخدمات وتوليد الإيراد، وتعطي مثال مصنع الملابس.",
-    "ref": "أعمال 5 — نموذج العمل"
+    "why": "The lecture defines a business model as a description of how the firm creates value for customers, delivers its products or services and generates revenue, with the clothing plant as its example.",
+    "ref": "Business 5 — the business model"
    },
    {
     "id": "e4q18",
-    "stem": "مصنع أنتج 500 وحدة، وإجمالي تكاليف المواد المباشرة والعمالة المباشرة والتكاليف الصناعية غير المباشرة 250 ألف جنيه. إيه تكلفة الوحدة؟",
+    "stem": "A plant produces 500 units and its total direct material, direct labour and manufacturing overhead costs are 250 thousand pounds. What is the unit cost?",
     "options": [
-     "1000 جنيه",
-     "250 جنيهًا",
-     "50 جنيهًا",
-     "500 جنيه"
+     "1,000 pounds",
+     "250 pounds",
+     "50 pounds",
+     "500 pounds"
     ],
     "correct": 3,
-    "why": "تكلفة الوحدة = إجمالي تكلفة التصنيع ÷ عدد الوحدات، على منطق مثال المحاضرة (70,000 ÷ 100 = 700): 250,000 ÷ 500 = 500 جنيه.",
-    "ref": "أعمال 5 — تكلفة المنتج"
+    "why": "Unit cost is total manufacturing cost divided by the number of units, on the logic of the lecture's example (70,000 divided by 100 is 700), so 250,000 divided by 500 is 500 pounds.",
+    "ref": "Business 5 — product cost"
    },
    {
     "id": "e4q19",
-    "stem": "أي بند يُصنف كتكلفة صناعية غير مباشرة؟",
+    "stem": "Which item counts as manufacturing overhead?",
     "options": [
-     "القماش المستخدم في المنتج",
-     "أجر العامل على خط الإنتاج",
-     "المواد الخام الداخلة في الوحدة",
-     "إهلاك الماكينات وإيجار المصنع"
+     "The fabric used in the product",
+     "The wage of the worker on the production line",
+     "Raw materials going into the unit",
+     "Machine depreciation and factory rent"
     ],
     "correct": 3,
-    "why": "التكاليف الصناعية غير المباشرة هي تكاليف الإنتاج غير المباشرة مثل الكهرباء وإيجار المصنع والصيانة وإهلاك الماكينات، أما المواد والعمالة المباشرة فتخص الوحدة.",
-    "ref": "أعمال 5 — فئات التكلفة"
+    "why": "Manufacturing overhead is indirect production cost such as electricity, factory rent, maintenance and machine depreciation, while materials and direct labour belong to the unit itself.",
+    "ref": "Business 5 — cost categories"
    },
    {
     "id": "e4q20",
-    "stem": "مصنع قرر تقليل التكلفة بشراء مواد أرخص بلا فحص وإلغاء الصيانة. إيه ملاحظة المحاضرة؟",
+    "stem": "A plant decides to cut cost by buying cheaper materials without inspection and cancelling maintenance. What is the lecture's observation?",
     "options": [
-     "الصيانة بند يمكن إلغاؤه",
-     "المواد الأرخص أفضل دائمًا",
-     "تقليل الجودة أسرع طريق",
-     "إدارة التكاليف تهدف لتشغيل فعّال دون تقليل الجودة، وطرقها تقليل الهدر والصيانة الوقائية وكفاءة الطاقة والإنتاجية وتقليل المعيب"
+     "Maintenance is a line item that can be cancelled",
+     "Cheaper materials are always better",
+     "Cutting quality is the fastest route",
+     "Cost management aims at efficient operation without cutting quality, and its methods are reducing waste, preventive maintenance, energy efficiency, productivity and fewer rejects"
     ],
     "correct": 3,
-    "why": "المحاضرة تعرّف إدارة التكاليف بأنها التخطيط والتقدير والمراقبة والتحكم لضمان تشغيل فعّال وتحقيق الأهداف المالية، وتعدد طرقًا لا تقلل الجودة.",
-    "ref": "أعمال 5 — إدارة التكاليف"
+    "why": "The lecture defines cost management as planning, estimating, monitoring and controlling costs to ensure efficient operation and meet the financial goals, and gives methods that do not cut quality.",
+    "ref": "Business 5 — cost management"
    },
    {
     "id": "e4q21",
-    "stem": "إيه تعريف الموازنة؟",
+    "stem": "What is the definition of a budget?",
     "options": [
-     "عقد موردين",
-     "قائمة عملاء",
-     "خطة مالية تقدّر الإيرادات والمصروفات المتوقعة خلال فترة محددة وتُستخدم لضبط الإنفاق",
-     "تقرير عن الماضي"
+     "A supplier contract",
+     "A customer list",
+     "A financial plan estimating expected revenue and expenses over a stated period, used to control spending",
+     "A report on the past"
     ],
     "correct": 2,
-    "why": "المحاضرة تعرّف الموازنة بأنها خطة مالية تقدّر الإيرادات والمصروفات المتوقعة لشركة خلال فترة محددة، وتُستخدم لضبط الإنفاق.",
-    "ref": "أعمال 5 — الموازنات"
+    "why": "The lecture defines a budget as a financial plan estimating a firm's expected revenue and expenses over a stated period, used to control spending.",
+    "ref": "Business 5 — budgets"
    },
    {
     "id": "e4q22",
-    "stem": "أي إجراء يندرج تحت تقليل التكلفة بتحسين الجودة؟",
+    "stem": "Which measure falls under cutting cost by improving quality?",
     "options": [
-     "تقليل عدد العمال",
-     "تقليل إعادة العمل والمنتجات المرفوضة",
-     "إلغاء الصيانة",
-     "شراء مواد أرخص"
+     "Cutting the number of workers",
+     "Reducing rework and rejected products",
+     "Cancelling maintenance",
+     "Buying cheaper materials"
     ],
     "correct": 1,
-    "why": "من الطرق الخمس في المحاضرة: تقليل إعادة العمل والمنتجات المرفوضة بتحسين الجودة، مع تقليل الهدر والصيانة الوقائية وكفاءة الطاقة وتحسين الإنتاجية.",
-    "ref": "أعمال 5 — إدارة التكاليف"
+    "why": "One of the five methods in the lecture is reducing rework and rejected products by improving quality, alongside reducing waste, preventive maintenance, energy efficiency and better productivity.",
+    "ref": "Business 5 — cost management"
    },
    {
     "id": "e4q23",
-    "stem": "شركة تنتج سلعة استهلاكية بسيطة وقررت خدمة السوق كله بعرض واحد. إيه نوع الاستهداف، وإيه مخاطرته؟",
+    "stem": "A firm making a simple consumer product decides to serve the whole market with one offer. What kind of targeting is that, and what is its risk?",
     "options": [
-     "استهداف مركّز، ومخاطرته صغر السوق",
-     "تموضع، ومخاطرته بطء التنفيذ",
-     "استهداف غير متمايز، ومخاطرته التعرض للمنافسة الشديدة لأن العرض لا يميزها عن غيرها",
-     "استهداف متمايز، ومخاطرته تعقيد العمليات"
+     "Focused targeting, whose risk is a small market",
+     "Positioning, whose risk is slow execution",
+     "Undifferentiated targeting, whose risk is exposure to heavy competition because the offer does not distinguish the firm",
+     "Differentiated targeting, whose risk is complex operations"
     ],
     "correct": 2,
-    "why": "المحاضرة تعرض الاستهداف غير المتمايز كأحد الأنواع الثلاثة (غير متمايز، متمايز، مركّز)، وهو مخاطرة تجارية لأنه لا يصنع تمييزًا في سوق مفتوح لكل المنافسين.",
-    "ref": "أعمال 3 — الاستهداف"
+    "why": "The lecture presents undifferentiated targeting as one of the three kinds (undifferentiated, differentiated, focused), and it is a commercial risk because it creates no distinction in a market open to every competitor.",
+    "ref": "Business 3 — targeting"
    },
    {
     "id": "e4q24",
-    "stem": "في تحليل المزيج التسويقي، أي عنصر عادة أسهل في التقليد، وأي عنصر يمكن أن يصنع فرقًا مستدامًا؟",
+    "stem": "In the marketing mix, which element is usually easiest to copy, and which can make a lasting difference?",
     "options": [
-     "كل العناصر متساوية في التقليد",
-     "السعر أسهل في التقليد، وعناصر التجربة مثل الناس والعملية أصعب في التقليد",
-     "الناس أسهل، والسعر أصعب",
-     "الترويج أصعب عنصر في التقليد"
+     "All elements are equally easy to copy",
+     "Price is easiest to copy, and experience elements such as people and process are harder to copy",
+     "People are easiest and price hardest",
+     "Promotion is the hardest element to copy"
     ],
     "correct": 1,
-    "why": "المحاضرة تطرح سؤال أي عنصر أسهل في التقليد وأي عنصر يصنع تمييزًا، وتشرح أن الـ 7Ps تخص تجربة العميل والتقديم، وهي جوانب تعتمد على التنفيذ والعلاقة فيصعب تقليدها، بينما السعر عنصر سهل النسخ.",
-    "ref": "أعمال 3 — مزيج التسويق"
+    "why": "The lecture raises the question of which element is easiest to copy and which makes a difference, explaining that the 7Ps concern the customer experience and delivery, aspects that rest on execution and relationship and are therefore hard to copy, whereas price is easily copied.",
+    "ref": "Business 3 — the marketing mix"
    }
   ]
  },
  {
   "id": "exam5",
-  "title": "امتحان 5: الورقة الشاملة",
-  "scope": "كل المحاضرات: الأخلاق من 1 إلى 9، والقوانين المصرية، والأعمال من 1 إلى 5",
+  "title": "Exam 5: the full paper",
+  "scope": "All lectures: ethics 1 to 9, the Egyptian laws, and business 1 to 5",
   "questions": [
    {
     "id": "e5q1",
-    "stem": "مهندس اكتشف أن أحد الموردين يبيع نفس القطعة المستخدمة في مشروعه بجودة أقل، لكن مدير المشتريات أصر على الشراء لأن السعر أرخص بـ 15%. المهندس أبلغ مديره، ولم يحدث شيء. إيه التصرف اللي يعبر عن مسؤولية مهنية حقيقية مش مجرد «إبلاغ»؟",
+    "stem": "An engineer finds that a supplier is selling the same component used on his project at lower quality, but the purchasing manager insists on buying because it is 15% cheaper. The engineer tells his manager and nothing happens. Which response expresses real professional responsibility rather than mere \"reporting\"?",
     "options": [
-     "توثيق المخاطرة كتابيًا وتحديد أثرها على السلامة والالتزام، ثم تصعيدها للمستوى المسؤول عن القرار",
-     "السكوت لأن القرار مش قراره",
-     "الموافقة لأن السعر أرخص",
-     "رفض التوقيع على المشروع كله والانسحاب"
+     "Document the risk in writing, set out its effect on safety and compliance, and escalate it to the level that owns the decision",
+     "Say nothing, because the decision is not his",
+     "Agree, because the price is lower",
+     "Refuse to sign for the whole project and withdraw"
     ],
     "correct": 0,
-    "why": "المسؤولية المهنية لا تنتهي بالإبلاغ الشفهي: تشمل توثيق الأثر الفني والمخاطر والتصعيد للمستوى المسؤول، لأن الأمانة والمسؤولية تجاه المستخدم والجمهور أسبق من الراحة الإدارية.",
-    "ref": "أخلاق 1 — المسؤولية المهنية"
+    "why": "Professional responsibility does not end with a verbal report: it includes documenting the technical effect and the risks and escalating to the level responsible for the decision, because honesty and responsibility towards users and the public outrank administrative comfort.",
+    "ref": "Ethics 1 — professional responsibility"
    },
    {
     "id": "e5q2",
-    "stem": "شركة طلبت من مهندس تعديل تقرير فني بحيث يبدو أن معدل الأمان أعلى من المسجل فعليًا. التقرير هيتقدم لجهة تنظيمية. إيه التقييم الصحيح؟",
+    "stem": "A firm asks an engineer to alter a technical report so that the safety factor appears higher than what was actually recorded. The report is going to a regulator. What is the right assessment?",
     "options": [
-     "مقبول لو المدير وافق",
-     "تزوير في وثيقة فنية يمس السلامة والثقة، وواجب المهندس رفضه وتوثيق الاعتراض",
-     "مقبول لأنه لا يضر أحدًا مباشرة",
-     "تعديل مقبول لأنه تحرير لغة"
+     "Acceptable if the manager agrees",
+     "Falsifying a technical document touches safety and trust, and the engineer must refuse and record his objection",
+     "Acceptable because it harms nobody directly",
+     "The change is acceptable as a language edit"
     ],
     "correct": 1,
-    "why": "الأخلاق المهنية تمنع تضليل الجمهور وتزييف الحقائق الفنية، والتقرير الفني وثيقة يعتمد عليها الغير في السلامة، فتعديل رقم الأمان تزييف لا تحرير.",
-    "ref": "أخلاق 1 و2 — الأمانة والصدق"
+    "why": "Professional ethics forbids misleading the public and falsifying technical facts, and a technical report is a document others rely on for safety, so changing the safety figure is falsification rather than editing.",
+    "ref": "Ethics 1 and 2 — honesty and truthfulness"
    },
    {
     "id": "e5q3",
-    "stem": "أي وصف يعبر عن الفرق بين الأخلاق والقانون في المحاضرة؟",
+    "stem": "Which description expresses the difference between ethics and law in the lecture?",
     "options": [
-     "الأخلاق ملزمة قضائيًا",
-     "القانون أوسع من الأخلاق دائمًا",
-     "القانون والأخلاق نفس الشيء",
-     "القانون يحدد الحد الأدنى الإلزامي، والأخلاق قد تطلب أكثر منه"
+     "Ethics is enforceable in court",
+     "The law is always wider than ethics",
+     "Law and ethics are the same thing",
+     "The law sets the compulsory minimum, and ethics may ask for more than that"
     ],
     "correct": 3,
-    "why": "المحاضرة تفرق بين القانون كإلزام خارجي بحد أدنى، والأخلاق كمعيار داخلي قد يتجاوز ما يفرضه القانون، وكثير من التصرفات قانونية لكنها غير أخلاقية.",
-    "ref": "أخلاق 1 — الأخلاق والقانون"
+    "why": "The lecture separates law as an external obligation at a minimum from ethics as an internal standard that may go beyond what the law requires, and many acts are legal yet unethical.",
+    "ref": "Ethics 1 — ethics and law"
    },
    {
     "id": "e5q4",
-    "stem": "مهندس في شركة مقاولات وجد أن الجدول الزمني مستحيل دون تجاوز إجراءات السلامة. إيه التصرف الذي يوازن بين الالتزام والمسؤولية؟",
+    "stem": "An engineer at a contracting firm finds the schedule impossible without breaching safety procedures. Which response balances obligation and responsibility?",
     "options": [
-     "تجاهل الأمر لأنه مسؤولية المقاول",
-     "رفع تعارض صريح بين الجدول وإجراءات السلامة وتقديم بديل زمني موثق",
-     "الانسحاب دون شرح",
-     "تنفيذ العمل بسرعة دون إجراءات"
+     "Ignore it, because it is the contractor's responsibility",
+     "Raise the conflict between the schedule and safety procedures explicitly and offer a documented alternative timetable",
+     "Withdraw without explanation",
+     "Execute the work quickly without the procedures"
     ],
     "correct": 1,
-    "why": "المهندس مسؤول عن السلامة العامة، والتصرف المهني هو إظهار التعارض بشكل موثق وتقديم بديل، لا كتمانه ولا تنفيذ ما يعرض الآخرين للخطر.",
-    "ref": "أخلاق 2 — السلامة العامة"
+    "why": "The engineer is responsible for public safety, and the professional response is to surface the conflict in writing and offer an alternative, not to bury it or execute work that endangers others.",
+    "ref": "Ethics 2 — public safety"
    },
    {
     "id": "e5q5",
-    "stem": "مهندس استلم هدية سفر من مورد قبل ترسية عقد. إيه التحليل الأخلاقي الأدق؟",
+    "stem": "An engineer accepts a travel gift from a supplier before a contract is awarded. What is the sharpest ethical analysis?",
     "options": [
-     "لا مشكلة لأنها هدية صغيرة",
-     "مقبولة لو المورد الأفضل فنيًا",
-     "قد تخلق تعارض مصالح وتشوه الحياد، فالأصل الإفصاح والامتناع بحسب سياسة الجهة",
-     "مقبولة لو لم تؤثر فعليًا"
+     "No problem, because it is a small gift",
+     "Acceptable if the supplier is technically the best",
+     "It may create a conflict of interest and distort neutrality, so the default is disclosure and abstention under the organisation's policy",
+     "Acceptable if it had no actual influence"
     ],
     "correct": 2,
-    "why": "تعارض المصالح يقاس باحتمال التأثير لا بوجود تأثير مثبت، والأصل الإفصاح والامتناع وفق سياسة جهة العمل، لأن الثقة في نزاهة القرار مكسب مهني.",
-    "ref": "أخلاق 2 و3 — تعارض المصالح"
+    "why": "A conflict of interest is measured by the possibility of influence, not by proven influence, and the default is disclosure and abstention under the employer's policy, because trust in the integrity of the decision is a professional asset.",
+    "ref": "Ethics 2 and 3 — conflict of interest"
    },
    {
     "id": "e5q6",
-    "stem": "في محاضرة أخلاقيات الهندسة، إيه الفرق بين «الخطأ» و«الإهمال»؟",
+    "stem": "In engineering ethics, what is the difference between an error and negligence?",
     "options": [
-     "الخطأ قد يقع مع بذل العناية المعتادة، والإهمال ترك للعناية الواجبة",
-     "الاثنان نفس الشيء",
-     "الخطأ دائمًا جريمة، والإهمال ليس كذلك",
-     "الإهمال يقع فقط في التصميم"
+     "An error may occur while ordinary care is taken, while negligence is a failure of the care owed",
+     "The two are the same",
+     "An error is always a crime and negligence is not",
+     "Negligence occurs in design only"
     ],
     "correct": 0,
-    "why": "المحاضرة تفرق بين الخطأ غير المتعمد مع بذل العناية، والإهمال كإخلال بالواجب المهني في العناية، وكلاهما يترتب عليه أثر مسؤولية لكن بدرجات مختلفة.",
-    "ref": "أخلاق 3 — الخطأ والإهمال"
+    "why": "The lecture separates the unintentional error made with due care from negligence as a breach of the professional duty of care, and both carry a liability consequence, in different degrees.",
+    "ref": "Ethics 3 — error and negligence"
    },
    {
     "id": "e5q7",
-    "stem": "مهندس نشر بيانات عميل في عرض تقديمي عام ليعرض نجاحه. إيه المشكلة الأخلاقية؟",
+    "stem": "An engineer publishes a client's data in a public presentation to show off his success. What is the ethical problem?",
     "options": [
-     "مشكلة فقط لو البيانات مالية",
-     "مشكلة فقط لو العميل اعترض",
-     "انتهاك السرية والخصوصية دون إذن، ويجب الحصول على موافقة أو إخفاء التعريف",
-     "لا مشكلة لأنه عمل يخصه"
+     "A problem only if the data is financial",
+     "A problem only if the client objects",
+     "A breach of confidentiality and privacy without permission, where consent or anonymisation is required",
+     "No problem, because the work is his"
     ],
     "correct": 2,
-    "why": "السرية واجب مهني، واستخدام بيانات العميل لأغراض التسويق يحتاج إذنًا أو إخفاءً للتعريف، لا يكفي أن العمل من تنفيذ المهندس.",
-    "ref": "أخلاق 3 و4 — السرية"
+    "why": "Confidentiality is a professional duty, and using client data for marketing needs consent or genuine anonymisation; the fact that the engineer did the work does not create a right to publish.",
+    "ref": "Ethics 3 and 4 — confidentiality"
    },
    {
     "id": "e5q8",
-    "stem": "أي وصف يعبر عن أخلاقيات المهنة كمعيار للقرار عند غياب نص صريح؟",
+    "stem": "Which description gives the standard for a decision where there is no explicit text?",
     "options": [
-     "الرجوع للعرف السائد في السوق",
-     "الرجوع لتعليمات المدير فقط",
-     "الرجوع إلى المبادئ والقيم المهنية والآثار على الآخرين والثقة العامة",
-     "الرجوع لرأي الأغلبية في الفريق"
+     "Return to the prevailing market custom",
+     "Return to the manager's instructions only",
+     "Return to the professional principles and values, and to the effects on others and on public trust",
+     "Return to the majority view in the team"
     ],
     "correct": 2,
-    "why": "عند غياب النص، المعيار هو المبادئ المهنية وتحليل الأثر على المستخدمين والجمهور والثقة العامة، لا مجرد الطاعة أو العرف.",
-    "ref": "أخلاق 4 — اتخاذ القرار الأخلاقي"
+    "why": "Where no text applies, the standard is the professional principles and an analysis of the effect on users, the public and public trust, not mere obedience or custom.",
+    "ref": "Ethics 4 — making an ethical decision"
    },
    {
     "id": "e5q9",
-    "stem": "مهندس يعمل في بلد تسمح قوانينه بمستوى انبعاثات أعلى من بلد الشركة الأم. إيه التصرف الذي يتفق مع المسؤولية المهنية؟",
+    "stem": "An engineer works in a country whose law permits a higher level of emissions than the firm's home country. Which response fits professional responsibility?",
     "options": [
-     "تطبيق معيار البلد الأم حرفيًا بلا نقاش",
-     "تطبيق الأدنى لأنه القانوني",
-     "تطبيق المعيار الأكثر حماية عند الإمكان وتوضيح الفرق والحد الأدنى الإلزامي",
-     "السكوت وترك القرار للإدارة"
+     "Apply the home standard literally without discussion",
+     "Apply the lower standard because it is legal",
+     "Apply the more protective standard where possible and explain the difference and the compulsory minimum",
+     "Say nothing and leave the decision to management"
     ],
     "correct": 2,
-    "why": "الالتزام القانوني حد أدنى، والمسؤولية المهنية تدفع لتطبيق معيار الحماية الأعلى عند الإمكان مع الإفصاح، فالمسؤولية تجاه الجمهور لا تتغير بتغير الحد القانوني.",
-    "ref": "أخلاق 5 — المسؤولية العامة"
+    "why": "Legal compliance is a minimum, and professional responsibility pushes towards the higher standard of protection where possible, with disclosure, because responsibility to the public does not change with the legal limit.",
+    "ref": "Ethics 5 — public responsibility"
    },
    {
     "id": "e5q10",
-    "stem": "أي سلوك يعبر عن النزاهة في الإبلاغ عن نتائج اختبار فاشلة؟",
+    "stem": "Which behaviour expresses integrity in reporting a failed test result?",
     "options": [
-     "الإبلاغ بالنتيجة كما هي مع تحليل الأسباب والخطوات التالية",
-     "تعديل الظروف حتى تنجح النتيجة",
-     "تأخير الإبلاغ لحين إعادة الاختبار",
-     "الإبلاغ عن النجاح فقط"
+     "Report the result as it is, with an analysis of the causes and the next steps",
+     "Alter the conditions until the result passes",
+     "Delay the report until the test is repeated",
+     "Report only the success"
     ],
     "correct": 0,
-    "why": "النزاهة تعني نقل النتيجة الحقيقية مع التحليل وخطة التصحيح، لأن كتمان الفشل يضلل القرار الهندسي ويضر السلامة.",
-    "ref": "أخلاق 5 — النزاهة"
+    "why": "Integrity means carrying the true result with the analysis and the correction plan, because concealing failure misleads the engineering decision and harms safety.",
+    "ref": "Ethics 5 — integrity"
    },
    {
     "id": "e5q11",
-    "stem": "مهندس طُلب منه التوقيع على مخطط لم يراجعه بنفسه. إيه الموقف المهني؟",
+    "stem": "An engineer is asked to sign a drawing he has not reviewed himself. What is the professional position?",
     "options": [
-     "التوقيع ثم المراجعة",
-     "رفض التوقيع قبل المراجعة، لأن التوقيع إقرار بالمسؤولية المهنية",
-     "التوقيع لأن الفريق راجعه",
-     "التوقيع بشرط لفظي"
+     "Sign first and review afterwards",
+     "Refuse to sign before reviewing, because a signature is an assertion of professional responsibility",
+     "Sign because the team reviewed it",
+     "Sign subject to a verbal condition"
     ],
     "correct": 1,
-    "why": "التوقيع المهني إقرار بالكفاءة والمراجعة، ولا يصح أن يشهد المهندس على ما لم يتحقق منه، وهو ما تعالجه محاضرات المسؤولية والأمانة.",
-    "ref": "أخلاق 6 — المسؤولية والتوقيع"
+    "why": "A professional signature asserts competence and review, and an engineer may not certify what he has not verified, which is what the lectures on responsibility and honesty address.",
+    "ref": "Ethics 6 — responsibility and signature"
    },
    {
     "id": "e5q12",
-    "stem": "شركة تريد تسويق منتج بوصف «صديق للبيئة» دون أي قياس. إيه التحليل الأخلاقي؟",
+    "stem": "A firm wants to market a product as \"environmentally friendly\" with no measurement behind it. What is the ethical analysis?",
     "options": [
-     "مقبول لو المنافسون يفعلون",
-     "مقبول لأنه لغة تسويقية",
-     "مقبول لأنه لا يضر الصحة",
-     "ادعاء غير مدعوم بمقياس يضلل المستهلك، ولا يصح نشره دون إثبات"
+     "Acceptable if competitors do the same",
+     "Acceptable as marketing language",
+     "Acceptable because it does no harm to health",
+     "An unmeasured claim that misleads the consumer, and it should not be published without proof"
     ],
     "correct": 3,
-    "why": "الادعاء البيئي بلا قياس تضليل للمستهلك، والأمانة في التسويق تقتضي دليلًا قابلًا للتحقق أو تعديل الوصف، وهو ما تعالجه أخلاقيات المسؤولية تجاه الجمهور.",
-    "ref": "أخلاق 9 — المسؤولية تجاه المستهلك"
+    "why": "An environmental claim without measurement misleads the consumer, and honesty in marketing requires verifiable evidence or a change to the description, which is what responsibility towards the public addresses.",
+    "ref": "Ethics 9 — responsibility towards the consumer"
    },
    {
     "id": "e5q13",
-    "stem": "أي عبارة تعبر عن مبدأ «الكفاءة المهنية» في المحاضرات؟",
+    "stem": "Which statement expresses the principle of professional competence in the lectures?",
     "options": [
-     "قبول أي عمل لأن الخبرة تأتي بالممارسة",
-     "أداء العمل في حدود الكفاءة المثبتة وطلب المساعدة عند تجاوزها",
-     "الاعتماد على زملاء بلا إفصاح",
-     "قبول العمل لتجنب خسارة العميل"
+     "Accepting any work because experience comes with practice",
+     "Doing work within proven competence and seeking help where it goes beyond it",
+     "Relying on colleagues without disclosing it",
+     "Accepting the work to avoid losing the client"
     ],
     "correct": 1,
-    "why": "الكفاءة المهنية تعني عدم قبول عمل يتجاوز قدرة المهندس المثبتة، وطلب المساعدة أو الإحالة، لأن تجاوز الكفاءة خطر على المستخدم والسلامة.",
-    "ref": "أخلاق 6 — الكفاءة"
+    "why": "Professional competence means not accepting work beyond the engineer's proven capability, and seeking help or referring it on, because exceeding competence endangers the user and safety.",
+    "ref": "Ethics 6 — competence"
    },
    {
     "id": "e5q14",
-    "stem": "مهندس يعمل في جهة حكومية وله صلة بمورد يتقدم بعطاء. إيه التصرف الأصح؟",
+    "stem": "An engineer at a government body has a relationship with a supplier bidding for a contract. What is the right response?",
     "options": [
-     "المشاركة مع إبلاغ زميل شفهيًا",
-     "الإفصاح عن الصلة والامتناع عن المشاركة في التقييم",
-     "الامتناع بصمت دون إفصاح",
-     "المشاركة لأنه لن يتحيز"
+     "Take part and tell a colleague verbally",
+     "Disclose the relationship and abstain from taking part in the evaluation",
+     "Abstain silently without disclosure",
+     "Take part because he will not be biased"
     ],
     "correct": 1,
-    "why": "تعارض المصالح يعالج بالإفصاح والامتناع عن القرار، فمجرد الثقة في الحياد الشخصي لا تكفي لحماية نزاهة الإجراء وثقة الآخرين.",
-    "ref": "أخلاق 7 — تعارض المصالح"
+    "why": "A conflict of interest is handled by disclosure and abstaining from the decision, since personal confidence in one's own neutrality does not protect the integrity of the process or the trust of others.",
+    "ref": "Ethics 7 — conflict of interest"
    },
    {
     "id": "e5q15",
-    "stem": "في محاضرات أخلاقيات العمل، إيه دور مدونات السلوك المهني؟",
+    "stem": "What is the role of professional codes of conduct in the ethics lectures?",
     "options": [
-     "استبدال الحكم الأخلاقي",
-     "تنظيم العلاقات العامة",
-     "حماية الشركة قانونيًا فقط",
-     "توجيه السلوك وتوضيح المسؤوليات مع بقاء الحكم الأخلاقي على الحالة"
+     "Replacing ethical judgement",
+     "Managing public relations",
+     "Protecting the firm legally only",
+     "Guiding conduct and clarifying responsibilities, while the ethical judgement of the case remains"
     ],
     "correct": 3,
-    "why": "المدونة توجه وتوضح المسؤوليات وتضع إطارًا للقرار، لكنها لا تلغي الحاجة للحكم الأخلاقي في الحالة الواقعية، وقد تكون الحد الأدنى.",
-    "ref": "أخلاق 7 — مدونات السلوك"
+    "why": "A code guides, clarifies responsibilities and frames the decision, but it does not remove the need for ethical judgement in the actual case, and it may be only the minimum.",
+    "ref": "Ethics 7 — codes of conduct"
    },
    {
     "id": "e5q16",
-    "stem": "أي حالة تعبر عن «الغش الأكاديمي» في سياق مهني؟",
+    "stem": "Which case expresses academic dishonesty in a professional setting?",
     "options": [
-     "تقديم عمل غيره كعمله في تقرير مهني",
-     "طلب مراجعة من زميل",
-     "الاستعانة بمرجع مع ذكر مصدره",
-     "استخدام برنامج تحليل"
+     "Presenting someone else's work as his own in a professional report",
+     "Asking a colleague for a review",
+     "Using a reference and citing it",
+     "Using an analysis program"
     ],
     "correct": 0,
-    "why": "الغش هو نسبة عمل الغير لنفسه أو الاستعانة بما لا يُسمح به، أما الاستشهاد بالمراجع وطلب المراجعة فسلوك مهني سليم.",
-    "ref": "أخلاق 8 — النزاهة الأكاديمية"
+    "why": "Dishonesty is claiming another's work as your own, or using what is not permitted, whereas citing sources and asking for review are sound professional behaviour.",
+    "ref": "Ethics 8 — academic integrity"
    },
    {
     "id": "e5q17",
-    "stem": "شركة تريد استخدام صورة عامل في إعلان دون موافقته. إيه المشكلة؟",
+    "stem": "A firm wants to use a worker's photograph in an advertisement without his consent. What is the problem?",
     "options": [
-     "مشكلة لو الصورة واضحة فقط",
-     "لا مشكلة لأن الشركة تملك الكاميرا",
-     "لا مشكلة لأنها في مكان عام",
-     "استخدام صورة شخص دون موافقة يمس الخصوصية والكرامة ويحتاج إذنًا"
+     "A problem only if the photograph is clear",
+     "No problem, because the firm owns the camera",
+     "No problem, because it was taken in a public place",
+     "Using a person's image without consent touches privacy and dignity and requires permission"
     ],
     "correct": 3,
-    "why": "الموافقة على استخدام الصورة أساس في حماية الخصوصية والكرامة، وملكية الكاميرا أو عمومية المكان لا تنشئ حق نشر.",
-    "ref": "أخلاق 8 — الخصوصية"
+    "why": "Consent to use an image is basic to protecting privacy and dignity, and owning the camera or being in a public place creates no right to publish.",
+    "ref": "Ethics 8 — privacy"
    },
    {
     "id": "e5q18",
-    "stem": "أي عبارة تعبر عن أخلاقيات الاستدامة كما في المحاضرات؟",
+    "stem": "Which statement expresses the ethics of sustainability as the lectures give it?",
     "options": [
-     "الالتزام بالحد القانوني فقط",
-     "تلبية احتياج الحاضر دون الإضرار بقدرة الأجيال القادمة على تلبية احتياجاتها",
-     "زيادة الإنتاج بأي ثمن",
-     "تقليل التكلفة دائمًا"
+     "Meeting the legal minimum only",
+     "Meeting the needs of the present without compromising the ability of future generations to meet their own needs",
+     "Increasing production at any price",
+     "Cutting cost always"
     ],
     "correct": 1,
-    "why": "الاستدامة تعني تلبية احتياجات الحاضر دون المساس بقدرة الأجيال القادمة، وهي إطار أخلاقي أوسع من الالتزام القانوني.",
-    "ref": "أخلاق 9 — الاستدامة"
+    "why": "Sustainability means meeting present needs without compromising the ability of future generations to meet theirs, a moral frame wider than legal compliance.",
+    "ref": "Ethics 9 — sustainability"
    },
    {
     "id": "e5q19",
-    "stem": "مهندس يجد أن مشروعًا يضر بمجتمع محلي لكنه قانوني. إيه التحليل الأخلاقي؟",
+    "stem": "An engineer finds that a project harms a local community although it is legal. What is the ethical analysis?",
     "options": [
-     "المشروعية تكفي",
-     "الضرر شأن سياسي لا مهني",
-     "المشروعية القانونية لا تكفي، ويجب وزن الضرر على المجتمع والبحث عن بديل يقلله",
-     "القرار للإدارة وحدها"
+     "Legality is enough",
+     "Harm is a political matter, not a professional one",
+     "Legal compliance is not enough: the harm to the community must be weighed and an alternative sought that reduces it",
+     "The decision belongs to management alone"
     ],
     "correct": 2,
-    "why": "المحاضرات تفرق بين القانون والأخلاق، والمسؤولية تجاه المجتمع تفرض وزن الضرر والبحث عن بدائل حتى مع المشروعية القانونية.",
-    "ref": "أخلاق 9 — المسؤولية المجتمعية"
+    "why": "The lectures separate law from ethics, and responsibility towards the community requires weighing the harm and looking for alternatives even where the project is legal.",
+    "ref": "Ethics 9 — community responsibility"
    },
    {
     "id": "e5q20",
-    "stem": "في القوانين المصرية المنظمة للمهنة كما في المادة المتاحة، إيه الغرض الأساسي من التسجيل والترخيص؟",
+    "stem": "In the Egyptian laws regulating the profession, as far as the available text shows, what is the basic purpose of registration and licensing?",
     "options": [
-     "تقييد المنافسة",
-     "ضمان كفاءة ومسؤولية الممارس وحماية الجمهور",
-     "تنظيم الإعلان",
-     "زيادة الرسوم"
+     "Restricting competition",
+     "Securing the competence and responsibility of the practitioner and protecting the public",
+     "Regulating advertising",
+     "Raising fees"
     ],
     "correct": 1,
-    "why": "منطق التنظيم القانوني للمهنة هو حماية الجمهور بضمان كفاءة الممارس ومسؤوليته، وهو ما تعكسه مواد التسجيل والتأديب في النص المتاح من القانون.",
-    "ref": "قوانين مصرية — التسجيل والمسؤولية"
+    "why": "The logic of legal regulation of the profession is protecting the public by securing the competence and responsibility of the practitioner, which is what the registration and disciplinary provisions in the available text reflect.",
+    "ref": "Egyptian laws — registration and responsibility"
    },
    {
     "id": "e5q21",
-    "stem": "مهندس ارتكب مخالفة مهنية جسيمة في مشروع. أي نوع من المساءلة يجمع بين القانون والأخلاق؟",
+    "stem": "An engineer commits a serious professional violation on a project. Which kinds of accountability combine law and ethics?",
     "options": [
-     "لا مساءلة لو الشركة تحملت التعويض",
-     "مساءلة إدارية فقط",
-     "مساءلة تأديبية مهنية وقد تكون مدنية أو جنائية بحسب الضرر، مع مسؤولية أخلاقية",
-     "مساءلة أخلاقية فقط"
+     "None, if the firm paid the compensation",
+     "Administrative accountability only",
+     "Professional discipline, and possibly civil or criminal liability according to the harm, alongside moral responsibility",
+     "Moral accountability only"
     ],
     "correct": 2,
-    "why": "المساءلة المهنية تتعدد مستوياتها: تأديبية من الجهة المنظمة، ومدنية أو جنائية بحسب الضرر، إضافة إلى المسؤولية الأخلاقية، ولا يمحوها تحمل الشركة للتعويض.",
-    "ref": "قوانين مصرية — المسؤولية المهنية"
+    "why": "Professional accountability has several levels: discipline by the regulator, civil or criminal liability according to the harm, and moral responsibility on top, none of which the firm paying compensation erases.",
+    "ref": "Egyptian laws — professional responsibility"
    },
    {
     "id": "e5q22",
-    "stem": "شركة ناشئة تبيع خدمة اشتراك شهري، وأرادت معرفة إيرادها المتوقع. إيه البند الأقرب في القوائم؟",
+    "stem": "A startup sells a monthly subscription service and wants to know its expected revenue. Which line in the statements comes closest?",
     "options": [
-     "الالتزامات طويلة الأجل",
-     "حقوق الملكية",
-     "الأصول الثابتة",
-     "الإيرادات من الاشتراكات، وترتبط بالتكاليف التشغيلية للخدمة"
+     "Long-term liabilities",
+     "Equity",
+     "Fixed assets",
+     "Revenue from subscriptions, tied to the operating costs of the service"
     ],
     "correct": 3,
-    "why": "القوائم المالية تفرق بين الإيراد والتكلفة والأصول والالتزامات، وإيراد الاشتراك بند إيرادي يقابل تكاليف تشغيل الخدمة، وهو ما تشرحه محاضرة القوائم المالية.",
-    "ref": "أعمال 4 — القوائم المالية"
+    "why": "The financial statements separate revenue, cost, assets and liabilities, and subscription revenue is a revenue line matched against the operating costs of the service, as the lecture on statements explains.",
+    "ref": "Business 4 — the financial statements"
    },
    {
     "id": "e5q23",
-    "stem": "مدير قال: «مبيعاتنا زادت 30% يبقى إحنا ناجحون». إيه الاعتراض التحليلي الصحيح؟",
+    "stem": "A manager says: \"Our sales rose 30%, so we are successful.\" What is the right analytical objection?",
     "options": [
-     "المهم عدد العملاء فقط",
-     "المهم حصة السوق فقط",
-     "زيادة المبيعات نجاح دائمًا",
-     "لا يكفي حجم المبيعات، لازم مقارنة التكاليف والربح والتدفق النقدي"
+     "Only the number of customers matters",
+     "Only market share matters",
+     "Rising sales are always success",
+     "Sales volume is not enough; costs, profit and cash flow have to be compared"
     ],
     "correct": 3,
-    "why": "المحاضرة تشدد على أن الحكم على الأداء يحتاج تحليل القوائم لا مجرد نمو المبيعات، لأن النمو مع تكاليف أعلى قد يقلل الربحية.",
-    "ref": "أعمال 4 — تحليل القوائم"
+    "why": "The lecture insists that judging performance needs the statements analysed, not sales growth alone, because growth with higher costs can reduce profitability.",
+    "ref": "Business 4 — reading the statements"
    },
    {
     "id": "e5q24",
-    "stem": "مهندس في شركة تصنيع طُلب منه تقليل تكلفة منتج دون الإخلال بالجودة. إيه الترتيب المنطقي للخطوات؟",
+    "stem": "An engineer at a manufacturer is asked to cut a product's cost without harming quality. What is the logical order of steps?",
     "options": [
-     "تقليل العمالة أولًا",
-     "شراء مواد أرخص أولًا",
-     "فهم فئات التكلفة وتحديد الهدر ثم تحسين العملية والصيانة والإنتاجية",
-     "إلغاء الفحص أولًا"
+     "Cut labour first",
+     "Buy cheaper materials first",
+     "Understand the cost categories and identify the waste, then improve the process, maintenance and productivity",
+     "Cancel inspection first"
     ],
     "correct": 2,
-    "why": "إدارة التكاليف تبدأ بفهم فئات التكلفة وتحديد مصادر الهدر، ثم تحسين العملية والصيانة الوقائية وكفاءة الطاقة والإنتاجية وتقليل المعيب، دون تقليل الجودة.",
-    "ref": "أعمال 5 — إدارة التكاليف"
+    "why": "Cost management starts from understanding the cost categories and identifying the sources of waste, then improving the process, preventive maintenance, energy efficiency and productivity and reducing rejects, without cutting quality.",
+    "ref": "Business 5 — cost management"
    },
    {
     "id": "e5q25",
-    "stem": "شركة تريد دخول سوق جديد بمنتج مختلف عن منافسيها. إيه الترتيب الصحيح لخطوات التخطيط التسويقي؟",
+    "stem": "A firm wants to enter a new market with a product different from its competitors. What is the correct order of marketing planning?",
     "options": [
-     "التموضع ثم تحليل السوق",
-     "المزيج التسويقي ثم التجزئة",
-     "الإعلان ثم التجزئة",
-     "تحليل السوق والتجزئة ثم الاستهداف ثم التموضع ثم المزيج التسويقي"
+     "Positioning, then market analysis",
+     "The marketing mix, then segmentation",
+     "Advertising, then segmentation",
+     "Market analysis and segmentation, then targeting, then positioning, then the marketing mix"
     ],
     "correct": 3,
-    "why": "المحاضرات تعرض إطار STP ثم مزيج التسويق: تجزئة السوق ثم استهداف الشرائح ثم التموضع، وبعده تحديد عناصر المزيج المناسبة.",
-    "ref": "أعمال 2 و3 — التخطيط التسويقي"
+    "why": "The lectures present the STP frame followed by the marketing mix: segmenting the market, targeting segments, positioning, and then setting the elements of the mix.",
+    "ref": "Business 2 and 3 — marketing planning"
    },
    {
     "id": "e5q26",
-    "stem": "مهندس صمم منتجًا ممتازًا لكنه أغلى من قدرة السوق المستهدف. إيه الخلل في المزيج التسويقي؟",
+    "stem": "An engineer designs an excellent product, but it costs more than the target market can pay. What is the fault in the marketing mix?",
     "options": [
-     "عدم اتساق السعر مع الشريحة والتموضع",
-     "الترويج غير كافٍ فقط",
-     "التوزيع غير مهم",
-     "المنتج نفسه خاطئ دائمًا"
+     "The price is inconsistent with the segment and the positioning",
+     "Promotion alone is insufficient",
+     "Distribution does not matter",
+     "The product itself is always wrong"
     ],
     "correct": 0,
-    "why": "عناصر المزيج التسويقي تعمل كنظام متكامل، فالسعر يجب أن يتسق مع الشريحة والتموضع والقيمة المدركة، وإلا فشل العرض رغم جودة المنتج.",
-    "ref": "أعمال 3 — مزيج التسويق"
+    "why": "The elements of the mix work as one system, so the price has to be consistent with the segment, the positioning and the perceived value, otherwise the offer fails despite product quality.",
+    "ref": "Business 3 — the marketing mix"
    },
    {
     "id": "e5q27",
-    "stem": "مصنع قرر شراء ماكينة جديدة توفر عمالة لكن تزيد إهلاكها السنوي. إيه التحليل السليم؟",
+    "stem": "A plant decides to buy a new machine that saves labour but raises its annual depreciation. What is the sound analysis?",
     "options": [
-     "مقارنة التكلفة الكلية والأثر على الجودة والإنتاجية لا فرق الأجر فقط",
-     "القرار على أساس سعر الماكينة فقط",
-     "الرفض دائمًا لأن الإهلاك عبء",
-     "الشراء دائمًا أفضل لأن العمالة أقل"
+     "Compare total cost and the effect on quality and productivity, not the wage difference alone",
+     "Decide on the machine price alone",
+     "Always refuse because depreciation is a burden",
+     "Buying is always better because labour falls"
     ],
     "correct": 0,
-    "why": "قرارات التكلفة تحتاج مقارنة شاملة: تكلفة الاستحواذ والتشغيل والإهلاك مقابل الإنتاجية والجودة، لا بندًا واحدًا معزولًا.",
-    "ref": "أعمال 5 — قرارات التكلفة"
+    "why": "Cost decisions need a full comparison: acquisition and operating cost and depreciation against productivity and quality, not one item in isolation.",
+    "ref": "Business 5 — cost decisions"
    },
    {
     "id": "e5q28",
-    "stem": "مهندس وجد تعارضًا بين متطلب عميل ومتطلب سلامة في كود البناء. إيه التصرف المهني؟",
+    "stem": "An engineer finds a conflict between a client requirement and a safety requirement in the building code. What is the professional response?",
     "options": [
-     "تنفيذ طلب العميل مع تحذير شفهي",
-     "ترك القرار للمقاول",
-     "تنفيذ طلب العميل لأنه يدفع",
-     "توضيح أن متطلب السلامة غير قابل للتفاوض وتقديم بديل يحقق هدف العميل"
+     "Carry out the request with a verbal warning",
+     "Leave the decision to the contractor",
+     "Carry out the client's request because he pays",
+     "Make clear that the safety requirement is not negotiable and offer an alternative that meets the client's goal"
     ],
     "correct": 3,
-    "why": "السلامة العامة أولوية لا تخضع للتفاوض التجاري، والتصرف المهني هو الإفصاح وتقديم بديل يحقق المصلحة المشروعة للعميل دون مخالفة الكود.",
-    "ref": "أخلاق 2 و5 — السلامة"
+    "why": "Public safety is a priority that is not open to commercial bargaining, and the professional response is disclosure plus an alternative that meets the client's legitimate interest without breaching the code.",
+    "ref": "Ethics 2 and 5 — safety"
    },
    {
     "id": "e5q29",
-    "stem": "شركة تسويق استخدمت تعليقات عملاء مزيفة على منتج. إيه التقييم الأخلاقي؟",
+    "stem": "A marketing firm uses fake customer reviews for a product. What is the ethical assessment?",
     "options": [
-     "مقبول لو المنتج جيد",
-     "مقبول لأنه لا يضر أحدًا",
-     "مقبول لأنه أسلوب شائع",
-     "تضليل للمستهلك يضر الثقة ويخالف الصدق في التسويق"
+     "Acceptable if the product is good",
+     "Acceptable because it harms nobody",
+     "Acceptable because it is a common practice",
+     "It misleads the consumer, damages trust and breaches truthfulness in marketing"
     ],
     "correct": 3,
-    "why": "التسويق الأخلاقي يقوم على الصدق وعدم التضليل، والتعليقات المزيفة تخدع المستهلك وتضر الثقة في السوق كله حتى لو كان المنتج جيدًا.",
-    "ref": "أخلاق 9 وأعمال 2 — الصدق في التسويق"
+    "why": "Ethical marketing rests on truthfulness and the absence of deception, and fake reviews deceive the consumer and damage trust in the whole market even when the product is good.",
+    "ref": "Ethics 9 and Business 2 — truthfulness in marketing"
    },
    {
     "id": "e5q30",
-    "stem": "في محاضرات الأعمال، إيه الفرق الجوهري بين توجه الإنتاج وتوجه التسويق؟",
+    "stem": "In the business lectures, what is the essential difference between the production orientation and the marketing orientation?",
     "options": [
-     "التسويق يبدأ من المخزون",
-     "الإنتاج يبدأ من الكفاءة والكم، والتسويق يبدأ من حاجة العميل",
-     "الاثنان يبدآن من السعر",
-     "الإنتاج يبدأ من العميل"
+     "Marketing starts from inventory",
+     "Production starts from efficiency and volume, and marketing starts from the customer's need",
+     "Both start from price",
+     "Production starts from the customer"
     ],
     "correct": 1,
-    "why": "توجه الإنتاج يركز على الكفاءة والكم وتوفير السلع، بينما توجه التسويق يبدأ من فهم حاجة العميل ثم بناء العرض عليها.",
-    "ref": "أعمال 2 — التوجهات التسويقية"
+    "why": "The production orientation focuses on efficiency, volume and making goods available, while the marketing orientation starts from understanding the customer's need and builds the offer on it.",
+    "ref": "Business 2 — the marketing orientations"
    },
    {
     "id": "e5q31",
-    "stem": "مهندس اكتشف بعد التسليم عيبًا في التصميم لم يظهر في الاختبارات. إيه الموقف المهني؟",
+    "stem": "After handover an engineer discovers a design defect that the tests did not reveal. What is the professional position?",
     "options": [
-     "تحميل المسؤولية للمورد",
-     "الانتظار حتى يشتكي العميل",
-     "إصلاحه بصمت",
-     "إبلاغ العميل بالعيب وخطة المعالجة فورًا"
+     "Put the responsibility on the supplier",
+     "Wait until the client complains",
+     "Fix it silently",
+     "Tell the client about the defect and the plan to deal with it at once"
     ],
     "correct": 3,
-    "why": "الأمانة والمسؤولية تقتضيان الإبلاغ الفوري عن عيب معروف وخطة معالجة، لا الانتظار أو الإصلاح الصامت الذي يخفي المخاطرة.",
-    "ref": "أخلاق 5 و6 — المسؤولية بعد التسليم"
+    "why": "Honesty and responsibility require immediate disclosure of a known defect with a plan to deal with it, not waiting or a silent repair that hides the risk.",
+    "ref": "Ethics 5 and 6 — responsibility after handover"
    },
    {
     "id": "e5q32",
-    "stem": "أي عبارة تعبر عن «تعارض المصالح» بدقة؟",
+    "stem": "Which statement expresses a conflict of interest accurately?",
     "options": [
-     "أي خلاف مع العميل",
-     "أي خلاف فني مع زميل",
-     "أي قرار غير مربح",
-     "مصلحة شخصية قد تؤثر أو تبدو مؤثرة في قرار مهني"
+     "Any disagreement with a client",
+     "Any technical disagreement with a colleague",
+     "Any unprofitable decision",
+     "A personal interest that may influence, or may appear to influence, a professional decision"
     ],
     "correct": 3,
-    "why": "تعارض المصالح هو وجود مصلحة شخصية قد تؤثر فعليًا أو تبدو مؤثرة على القرار، ويشمل احتمال التأثير لا التأثير المثبت.",
-    "ref": "أخلاق 3 و7 — تعارض المصالح"
+    "why": "A conflict of interest is a personal interest that may actually influence, or may appear to influence, the decision, covering the possibility of influence rather than proven influence.",
+    "ref": "Ethics 3 and 7 — conflict of interest"
    },
    {
     "id": "e5q33",
-    "stem": "شركة قررت توزيع أرباح كبيرة رغم حاجة المصنع لصيانة عاجلة. إيه الملاحظة الإدارية؟",
+    "stem": "A firm decides on a large dividend although the plant needs urgent maintenance. What is the managerial observation?",
     "options": [
-     "الموازنة والتخطيط المالي يجب أن يوازنا التوزيع مع احتياجات التشغيل والمخاطر",
-     "الصيانة بند ثانوي",
-     "التوزيع دائمًا صحيح",
-     "الأرباح مقياس كافٍ للصحة"
+     "Budgeting and financial planning must balance distribution against operating needs and risk",
+     "Maintenance is a secondary item",
+     "Distribution is always right",
+     "Profit is a sufficient measure of health"
     ],
     "correct": 0,
-    "why": "الموازنة خطة مالية تضبط الإنفاق وتوازن بين التوزيع واحتياجات التشغيل، وإهمال الصيانة يرفع المخاطر والتكلفة لاحقًا، والربح وحده ليس مقياسًا كافيًا.",
-    "ref": "أعمال 5 — الموازنة"
+    "why": "A budget is a financial plan that controls spending and balances distribution against operating needs, while neglecting maintenance raises risk and cost later, and profit alone is not a sufficient measure.",
+    "ref": "Business 5 — budgets"
    },
    {
     "id": "e5q34",
-    "stem": "مهندس نشر بحثًا يحتوي بيانات من مشروع عميل دون إذن، وذكر أنه «بحث علمي». إيه التحليل؟",
+    "stem": "An engineer publishes research containing data from a client project without permission, describing it as \"scientific research\". What is the analysis?",
     "options": [
-     "النشر لا يبرر كسر السرية، ويلزم إذن العميل أو إخفاء التعريف",
-     "لا مشكلة لو البيانات قديمة",
-     "البحث العلمي يبرر النشر",
-     "لا مشكلة لو حُذف اسم العميل من العنوان فقط"
+     "Publishing does not justify breaking confidentiality, and the client's consent or anonymisation is required",
+     "No problem if the data is old",
+     "Scientific research justifies publication",
+     "No problem if the client's name is removed from the title only"
     ],
     "correct": 0,
-    "why": "السرية لا تسقط بوصف النشر بأنه علمي، ويجب إذن أو تعمية حقيقية تمنع التعريف، وذكر الغرض العلمي لا ينشئ حق نشر.",
-    "ref": "أخلاق 3 و8 — السرية والنشر"
+    "why": "Confidentiality does not fall away because publication is called scientific, and consent or genuine anonymisation preventing identification is required; a scientific purpose creates no right to publish.",
+    "ref": "Ethics 3 and 8 — confidentiality and publication"
    },
    {
     "id": "e5q35",
-    "stem": "في تحليل السوق، إيه الفرق بين B2B وB2C؟",
+    "stem": "In market analysis, what is the difference between B2B and B2C?",
     "options": [
-     "لا فرق حقيقي",
-     "B2B بين شركتين، وB2C بين شركة ومستهلك نهائي",
-     "B2B أونلاين وB2C بالمحلات",
-     "B2B حكومي وB2C خاص"
+     "There is no real difference",
+     "B2B is between two businesses, and B2C is between a business and a final consumer",
+     "B2B is online and B2C is in shops",
+     "B2B is government and B2C is private"
     ],
     "correct": 1,
-    "why": "المحاضرة تفرق بين أسواق B2B حيث المشتري شركة أو مؤسسة، وأسواق B2C حيث المشتري مستهلك نهائي، ويختلف في كل منهما حجم الشراء ودورة القرار.",
-    "ref": "أعمال 2 — أنواع الأسواق"
+    "why": "The lecture separates B2B markets, where the buyer is a firm or institution, from B2C markets, where the buyer is a final consumer, and purchase size and the decision cycle differ between them.",
+    "ref": "Business 2 — kinds of markets"
    },
    {
     "id": "e5q36",
-    "stem": "مهندس طُلب منه التوصية بمورد يعمل عنده قريبه. إيه التصرف السليم؟",
+    "stem": "An engineer is asked to recommend a supplier where a relative works. What is the sound response?",
     "options": [
-     "الإفصاح عن العلاقة وترك القرار لجهة مستقلة مع مقارنة موضوعية",
-     "التوصية دون إفصاح لأنه الأفضل",
-     "رفض العمل كله",
-     "التوصية مع إخفاء العلاقة"
+     "Disclose the relationship and leave the decision to an independent party, with an objective comparison",
+     "Recommend without disclosure because it is the best",
+     "Refuse the whole job",
+     "Recommend while hiding the relationship"
     ],
     "correct": 0,
-    "why": "الإفصاح يحمي نزاهة القرار، ويبقى التقييم موضوعيًا بمعايير معلنة، فلا يكفي حسن النية ولا يصح كتمان العلاقة.",
-    "ref": "أخلاق 7 — تعارض المصالح"
+    "why": "Disclosure protects the integrity of the decision, and the assessment stays objective against published criteria, since good faith is not enough and hiding the relationship is never right.",
+    "ref": "Ethics 7 — conflict of interest"
    },
    {
     "id": "e5q37",
-    "stem": "أي عنصر من الـ 7Ps يصف طريقة تقديم الخدمة خطوة بخطوة؟",
+    "stem": "Which element of the 7Ps describes how the service is delivered step by step?",
     "options": [
-     "الترويج",
-     "العملية",
-     "الدليل المادي",
-     "الناس"
+     "Promotion",
+     "Process",
+     "Physical evidence",
+     "People"
     ],
     "correct": 1,
-    "why": "العملية (Process) تصف كيف تُقدَّم الخدمة وتسلسل الخطوات، والناس من يقدمها، والدليل المادي الإشارات الملموسة للجودة.",
-    "ref": "أعمال 3 — مزيج التسويق"
+    "why": "Process describes how the service is delivered and the sequence of steps, people are who delivers it, and physical evidence is the tangible signals of quality.",
+    "ref": "Business 3 — the marketing mix"
    },
    {
     "id": "e5q38",
-    "stem": "مصنع أنتج 200 وحدة بتكلفة تصنيع إجمالية 180 ألفًا، وباعها بـ 250 ألفًا. إيه تكلفة الوحدة والربح المبسط؟",
+    "stem": "A plant produces 200 units at a total manufacturing cost of 180 thousand and sells them for 250 thousand. What is the unit cost and the simple profit?",
     "options": [
-     "1250 جنيهًا للوحدة، و70 ألف ربح",
-     "900 جنيه للوحدة، و70 ألف ربح",
-     "1250 جنيهًا للوحدة، و250 ألف ربح",
-     "900 جنيه للوحدة، و180 ألف ربح"
+     "1,250 pounds per unit, and 70 thousand profit",
+     "900 pounds per unit, and 70 thousand profit",
+     "1,250 pounds per unit, and 250 thousand profit",
+     "900 pounds per unit, and 180 thousand profit"
     ],
     "correct": 1,
-    "why": "تكلفة الوحدة = 180,000 ÷ 200 = 900، والربح المبسط = المبيعات ناقص التكاليف = 250,000 − 180,000 = 70,000.",
-    "ref": "أعمال 5 — تكلفة المنتج"
+    "why": "Unit cost is 180,000 divided by 200, which is 900, and simple profit is sales minus costs, 250,000 minus 180,000, which is 70,000.",
+    "ref": "Business 5 — product cost"
    },
    {
     "id": "e5q39",
-    "stem": "مهندس في لجنة تقييم عطاء وجد أن أقل عرض سعرًا يخالف مواصفة سلامة أساسية. إيه القرار السليم؟",
+    "stem": "An engineer on a bid evaluation committee finds the lowest-priced offer breaches an essential safety specification. What is the sound decision?",
     "options": [
-     "استبعاد العرض المخالف للمواصفة وتوثيق سبب الاستبعاد",
-     "طلبه للتفاوض على السعر فقط",
-     "اختياره لأنه الأرخص",
-     "تأجيل القرار بلا سبب"
+     "Exclude the non-compliant offer and document the reason for exclusion",
+     "Call it in to negotiate the price only",
+     "Choose it because it is cheapest",
+     "Postpone the decision with no reason"
     ],
     "correct": 0,
-    "why": "المواصفة الفنية والسلامة شرط أساسي في التقييم، ولا يصح تفضيل السعر على مخالفة فنية، مع توثيق سبب الاستبعاد لحماية نزاهة الإجراء.",
-    "ref": "أخلاق 5 وأعمال 5 — قرارات الشراء"
+    "why": "The technical specification and safety are a basic condition of the evaluation, and price may not be preferred over a technical breach, with the reason for exclusion recorded to protect the integrity of the process.",
+    "ref": "Ethics 5 and Business 5 — purchasing decisions"
    },
    {
     "id": "e5q40",
-    "stem": "شركة تريد بناء سمعة طويلة الأجل مع عملائها. أي ممارسة تخدم ذلك أكثر؟",
+    "stem": "A firm wants to build a long-term reputation with its customers. Which practice serves that best?",
     "options": [
-     "إخفاء العيوب الصغيرة",
-     "تخفيض السعر دائمًا",
-     "حملات إعلانية كبيرة فقط",
-     "الصدق في الوعود والشفافية في الأخطاء والالتزام بالجودة"
+     "Hiding small defects",
+     "Cutting the price always",
+     "Large advertising campaigns only",
+     "Truthfulness in promises, transparency about mistakes, and commitment to quality"
     ],
     "correct": 3,
-    "why": "السمعة تُبنى بالثقة: صدق الوعد وشفافية الخطأ والالتزام بالجودة، أما الإعلان وحده أو إخفاء العيوب فيهدم الثقة على المدى الطويل.",
-    "ref": "أخلاق 9 وأعمال 2 — الثقة والسمعة"
+    "why": "Reputation is built on trust: a promise kept, transparency about error and commitment to quality, whereas advertising alone or hiding defects destroys trust over the long run.",
+    "ref": "Ethics 9 and Business 2 — trust and reputation"
    }
   ]
  }
