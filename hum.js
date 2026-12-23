@@ -1,4 +1,4 @@
-import { lessons, examsList } from './hum-data.js';
+import { lessons, examsList } from './e0.js';
 
 const LETTERS = 'ABCD';
 const app = document.getElementById('app');
