@@ -1,4 +1,4 @@
-import { lessons, examsList } from './e0.js';
+import { lessons, examsList, tfSets } from './e0.js';
 
 const LETTERS = 'ABCD';
 const app = document.getElementById('app');
@@ -28,6 +28,7 @@ const examKey = (id) => `hum.v1.exam.${id}`;
 const lessonKey = (id) => `hum.v1.lesson.${id}`;
 const THEME_KEY = 'hum:theme';
 const QC_KEY = 'hum:qc';
+const tfKey = (id) => `hum.v1.tf.${id}`;
 
 /* ------------------------------------------------------------------- utils */
 
@@ -89,6 +90,62 @@ function examScore(exam) {
         if (answers[i] === LETTERS[q.correct]) correct += 1;
     });
     return { correct, total: exam.questions.length, seconds: state.s || 0 };
+}
+
+/* ------------------------------------------------------- true / false bank */
+
+function tfCount() {
+    return tfSets.reduce((n, set) => n + set.items.length, 0);
+}
+
+function tfState(set) {
+    const total = set.items.length;
+    const state = load(tfKey(set.id), { a: '-'.repeat(total), d: 0 });
+    const answers = pad(state.a, total, '-');
+    let correct = 0;
+    let answered = 0;
+    set.items.forEach((item, i) => {
+        if (answers[i] === '-') return;
+        answered += 1;
+        if ((answers[i] === 'T') === item.answer) correct += 1;
+    });
+    return { answers, answered, correct, wrong: answered - correct, total, done: !!state.d };
+}
+
+function tfItemHTML(item, no, total, chosen) {
+    const answered = chosen !== '-';
+    const isRight = answered && (chosen === 'T') === item.answer;
+    const options = [
+        ['T', 'True'],
+        ['F', 'False'],
+    ]
+        .map(([key, label]) => {
+            let state = '';
+            if (answered) {
+                if ((key === 'T') === item.answer) state = 'right';
+                else if (key === chosen) state = 'wrong';
+                else state = 'fade';
+            }
+            return `<button type="button" class="opt ${state}" data-tf="${key}" ${answered ? 'disabled' : ''}>
+                <span class="letter">${key}</span><span class="opt-text">${label}</span></button>`;
+        })
+        .join('');
+    const tag = answered
+        ? `<span class="tag ${isRight ? 'ok' : 'bad'}">${isRight ? 'Correct' : 'Wrong'}</span>`
+        : '<span class="tag">Not answered</span>';
+    const feedback = answered
+        ? `<div class="fb ${isRight ? 'ok' : 'bad'}">
+             <p class="fb-title">${isRight ? 'Correct answer' : `Wrong - the statement is ${item.answer ? 'true' : 'false'}`}</p>
+             <p class="fb-why">${esc(item.why)}</p>
+             <p class="fb-ref">${esc(item.ref)}</p>
+           </div>`
+        : '';
+    return `<div class="q">
+        <div class="q-top"><span class="q-no">Statement ${no} of ${total}</span>${tag}</div>
+        <p class="q-stem">${esc(item.stem)}</p>
+        <div class="opts">${options}</div>
+        ${feedback}
+      </div>`;
 }
 
 /* ------------------------------------------------------------------- theme */
@@ -198,6 +255,7 @@ function topbar(active) {
         ['#/', 'Overview', 'home'],
         ['#/lectures', 'Lectures', 'lectures'],
         ['#/exams', 'Exams', 'exams'],
+        ['#/tf', 'True/False', 'tf'],
     ];
     return `<header class="topbar">
         <button type="button" class="iconbtn menu" data-act="drawer" aria-label="Open the lecture list">${icon('menu')}</button>
@@ -241,6 +299,7 @@ function sidebarHTML(activeId) {
         <div class="side-list" style="margin-top:14px">${rows}</div>
         <hr class="hr">
         <a class="side-item" href="#/exams"><span class="side-num">${icon('exam')}</span><span class="side-title">Exams</span><span class="side-count">${examsList.length}</span></a>
+        <a class="side-item" href="#/tf"><span class="side-num">${icon('check')}</span><span class="side-title">True/False practice</span><span class="side-count">${tfCount()}</span></a>
     </div>`;
 }
 
@@ -345,6 +404,7 @@ function renderHome() {
             <p class="eyebrow">HUM x71 · final on Wednesday 30 December</p>
             <h1 class="h1">Engineering Law, Ethics and Business Foundations</h1>
             <p class="lead">Sixteen lectures as study pages, questions after every part marked on the spot with an explanation, and five exams that end with a score. Everything is written from your own course files.</p>
+            <p class="p">Paper shape, from your own practice books: the finals run 90 questions, 60 True/False on Ethics and Law plus 30 multiple choice on Business; the midterm-2 papers run 40 questions, 25 True/False on Ethics and Law plus 15 multiple choice on Business.</p>
             <hr class="hr">
             <div class="stats">
                 <div class="stat"><span class="stat-n">${lessons.length}</span><span class="stat-l">Lectures</span></div>
@@ -367,6 +427,21 @@ function renderHome() {
                     <div class="exam-meta">
                         <span class="chip">${exam.questions.length} questions</span>
                         ${score ? `<span class="chip ok">Previous score ${score.correct}/${score.total}</span>` : '<span class="chip amber">Not taken yet</span>'}
+                    </div>
+                </a>`;
+            })
+            .join('')}
+        <h2 class="h2" style="margin:26px 0 12px">True/False practice</h2>
+        <p class="muted" style="font-size:14px;margin:0 0 12px">${tfCount()} statements on Ethics and Law, in four sets of ${tfSets[0].items.length}. Each one answers True or False, locks as you pick, and shows the reason and its slide at once. Separate from the five exams, with its own progress.</p>
+        ${tfSets
+            .map((set) => {
+                const row = tfState(set);
+                return `<a class="exam-card" href="#/tf/${set.id}">
+                    <p class="lec-title">${esc(set.title)}</p>
+                    <p class="lec-meta">${esc(set.scope)}</p>
+                    <div class="exam-meta">
+                        <span class="chip">${set.items.length} statements</span>
+                        ${row.answered ? `<span class="chip ok">${row.answered} answered · ${row.correct} correct</span>` : '<span class="chip amber">Not started</span>'}
                     </div>
                 </a>`;
             })
@@ -672,6 +747,183 @@ function bindExam(id, total, exam, done) {
     };
 }
 
+/* ------------------------------------------------------------ true / false */
+
+let tfIndex = 0;
+
+function renderTfIndex() {
+    app.innerHTML = shell(
+        'tf',
+        `<div class="card">
+            <p class="eyebrow">True / False practice</p>
+            <h1 class="h1">${tfCount()} statements, marked as you pick</h1>
+            <p class="lead">The half of the paper that the lectures never gave you practice on. Each statement is written from the course decks and the Egyptian laws file, in the shapes the real papers use: absolutes that fail, statute numbers moved, one wrong clause in a long sentence, and two terms that look alike.</p>
+            <p class="p">Four sets of ${tfSets[0].items.length}, each the length of a True/False section. An answer locks when you pick it, the reason and its slide appear straight away, and once you finish a set you can retry just the ones you missed. Progress is kept.</p>
+            <p class="muted" style="font-size:13px;margin:0">Its own store, separate from the five exams, so no lecture question, exam, score or progress record moves.</p>
+        </div>
+        ${tfSets
+            .map((set) => {
+                const row = tfState(set);
+                const pct = row.total ? Math.round((row.answered / row.total) * 100) : 0;
+                return `<a class="exam-card" href="#/tf/${set.id}">
+                    <p class="lec-title">${esc(set.title)}</p>
+                    <p class="lec-meta">${esc(set.scope)}</p>
+                    <div class="exam-meta">
+                        <span class="chip">${set.items.length} statements</span>
+                        ${row.answered ? `<span class="chip ok">${row.correct} of ${row.answered} correct</span>` : '<span class="chip amber">Not started</span>'}
+                    </div>
+                    <div class="lec-bar" style="margin-top:12px"><i style="width:${pct}%"></i></div>
+                </a>`;
+            })
+            .join('')}`
+    );
+}
+
+function renderTfSet(id) {
+    const set = tfSets.find((item) => item.id === id);
+    if (!set) return renderMissing();
+    const total = set.items.length;
+    const keys = set.items.map((item) => (item.answer ? 'T' : 'F'));
+    const row = tfState(set);
+
+    if (row.done) {
+        const review = set.items
+            .map((item, i) => {
+                const a = row.answers[i] || '-';
+                const right = a === keys[i];
+                const tag =
+                    a === '-'
+                        ? '<span class="tag">Unanswered</span>'
+                        : right
+                        ? '<span class="tag ok">Correct</span>'
+                        : `<span class="tag bad">Wrong - you chose ${a === 'T' ? 'True' : 'False'}</span>`;
+                return `<div class="rev"><div class="q-top"><span class="q-no">Statement ${i + 1}</span>${tag}</div>
+                    <p class="rev-stem">${esc(item.stem)}</p>
+                    <p class="rev-right">Answer: ${item.answer ? 'True' : 'False'}</p>
+                    <p class="rev-why">${esc(item.why)}</p>
+                    <p class="fb-ref">${esc(item.ref)}</p></div>`;
+            })
+            .join('');
+        app.innerHTML = shell(
+            'tf',
+            `<div class="card">
+                <p class="eyebrow">${esc(set.scope)}</p>
+                <h1 class="h1">${esc(set.title)}</h1>
+                <p class="lead">${total} statements, finished</p>
+            </div>
+            <div class="card">
+                ${scoreHTML('Score for this set', row.correct, row.wrong, total - row.answered, 'Retry only the ones I got wrong')}
+                ${total - row.answered > 0 ? `<p class="p" style="margin-top:14px">${total - row.answered} statements are still unanswered. You can go back and finish them.</p>` : ''}
+                <div class="bar"><button type="button" class="btn" data-act="resume">Back to the set to finish</button></div>
+            </div>
+            <h2 class="h2" style="margin:22px 0 12px">Every statement, with the reason</h2>
+            <div class="review">${review}</div>`,
+            id
+        );
+        bindTf(id, true);
+        return;
+    }
+
+    const cursor = Math.min(tfIndex, total - 1);
+    const grid = set.items
+        .map((item, i) => {
+            const a = row.answers[i] || '-';
+            const stateName = a === '-' ? '' : a === keys[i] ? 'ok' : 'bad';
+            return `<button type="button" class="gn ${stateName} ${i === cursor ? 'cur' : ''}" data-jump="${i}">${i + 1}</button>`;
+        })
+        .join('');
+    app.innerHTML = shell(
+        'tf',
+        `<div class="card">
+            <p class="eyebrow">${esc(set.scope)}</p>
+            <h1 class="h1">${esc(set.title)}</h1>
+            <p class="lead">${total} statements. Answer True or False, then finish for the score.</p>
+        </div>
+        <div class="exam-top">
+            <span class="exam-count">Answered ${row.answered} of ${total} · ${row.correct} correct so far</span>
+        </div>
+        <div class="grid-wrap">
+            <div class="grid-head"><span>Statement grid</span><span>${row.answered} of ${total}</span></div>
+            <div class="grid">${grid}</div>
+            <p class="legend"><span><i class="dot ok"></i> Correct</span><span><i class="dot bad"></i> Wrong</span><span><i class="dot"></i> Left</span></p>
+        </div>
+        <div id="q-slot">${tfItemHTML(set.items[cursor], cursor + 1, total, row.answers[cursor] || '-')}</div>
+        <div class="bar">
+            <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
+            <button type="button" class="btn" data-act="next" ${cursor === total - 1 ? 'disabled' : ''}>Next</button>
+            <button type="button" class="btn" data-act="skip">Skip</button>
+            <button type="button" class="btn primary" data-act="finish">Finish set</button>
+        </div>
+        <p class="muted" style="font-size:13px;margin-top:14px">An answer locks as soon as you pick it, and the reason shows immediately. Progress saves itself.</p>`,
+        id
+    );
+    bindTf(id, false);
+}
+
+function bindTf(id, done) {
+    const main = document.getElementById('main');
+    const set = tfSets.find((item) => item.id === id);
+    if (!main || !set) return;
+    const total = set.items.length;
+    const keys = set.items.map((item) => (item.answer ? 'T' : 'F'));
+    main.onclick = (event) => {
+        const target = event.target.closest('button');
+        if (!target || target.disabled) return;
+        const state = load(tfKey(id), { a: '-'.repeat(total), d: 0 });
+        const answers = pad(state.a, total, '-');
+        const cursor = Math.min(tfIndex, total - 1);
+
+        if (target.dataset.jump !== undefined) {
+            tfIndex = Number(target.dataset.jump);
+            return renderTfSet(id);
+        }
+        if (target.dataset.act === 'resume') {
+            save(tfKey(id), { ...state, d: 0 });
+            return renderTfSet(id);
+        }
+        if (target.dataset.act === 'retry') {
+            const kept = answers
+                .split('')
+                .map((a, i) => (a !== '-' && a === keys[i] ? a : '-'))
+                .join('');
+            save(tfKey(id), { a: kept, d: 0 });
+            tfIndex = Math.max(0, kept.split('').findIndex((a) => a === '-'));
+            return renderTfSet(id);
+        }
+        if (done) return;
+        if (target.dataset.tf !== undefined) {
+            if (answers[cursor] !== '-') return;
+            const next = answers.split('');
+            next[cursor] = target.dataset.tf;
+            save(tfKey(id), { a: next.join(''), d: 0 });
+            return renderTfSet(id);
+        }
+        if (target.dataset.act === 'next') {
+            tfIndex = Math.min(total - 1, cursor + 1);
+            return renderTfSet(id);
+        }
+        if (target.dataset.act === 'prev') {
+            tfIndex = Math.max(0, cursor - 1);
+            return renderTfSet(id);
+        }
+        if (target.dataset.act === 'skip') {
+            for (let step = 1; step <= total; step += 1) {
+                const next = (cursor + step) % total;
+                if (answers[next] === '-') {
+                    tfIndex = next;
+                    return renderTfSet(id);
+                }
+            }
+            tfIndex = (cursor + 1) % total;
+            return renderTfSet(id);
+        }
+        if (target.dataset.act === 'finish') {
+            save(tfKey(id), { a: answers, d: 1 });
+            return renderTfSet(id);
+        }
+    };
+}
+
 /* ------------------------------------------------------------ lesson clicks */
 
 function bindLesson(id) {
@@ -831,6 +1083,9 @@ function route() {
     if (parts.length === 0) renderHome();
     else if (parts[0] === 'lectures') renderLecturesIndex();
     else if (parts[0] === 'exams') renderExamsIndex();
+    else if (parts[0] === 'tf' && parts[1]) {
+        renderTfSet(parts[1]);
+    } else if (parts[0] === 'tf') renderTfIndex();
     else if (parts[0] === 'lecture' && parts[1]) {
         renderLesson(parts[1]);
         bindLesson(parts[1]);
@@ -849,6 +1104,7 @@ function route() {
 
 window.addEventListener('hashchange', () => {
     examIndex = 0;
+    tfIndex = 0;
     showGrid = true;
     route();
 });
