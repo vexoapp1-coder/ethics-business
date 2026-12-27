@@ -1,4 +1,4 @@
-import { lessons, examsList, tfSets } from './e0.js';
+import { lessons, examsList, tfSets, mixedBank } from './e0.js';
 
 const LETTERS = 'ABCD';
 const app = document.getElementById('app');
@@ -29,6 +29,7 @@ const lessonKey = (id) => `hum.v1.lesson.${id}`;
 const THEME_KEY = 'hum:theme';
 const QC_KEY = 'hum:qc';
 const tfKey = (id) => `hum.v1.tf.${id}`;
+const mixedKey = 'hum.v1.mixed.m1';
 
 /* ------------------------------------------------------------------- utils */
 
@@ -202,7 +203,8 @@ function blocksHTML(blocks) {
 function questionHTML(q, no, total, chosen) {
     const answered = chosen !== '-';
     const isRight = chosen === LETTERS[q.correct];
-    const options = q.options
+    const labels = q.tf ? ['True', 'False'] : q.options;
+    const options = labels
         .map((option, index) => {
             let state = '';
             if (answered) {
@@ -211,7 +213,7 @@ function questionHTML(q, no, total, chosen) {
                 else state = 'fade';
             }
             return `<button type="button" class="opt ${state}" data-pick="${index}" ${answered ? 'disabled' : ''}>
-                <span class="letter">${LETTERS[index]}</span><span class="opt-text">${esc(option)}</span></button>`;
+                <span class="letter">${q.tf ? (index === 0 ? 'T' : 'F') : LETTERS[index]}</span><span class="opt-text">${esc(option)}</span></button>`;
         })
         .join('');
     const tag = answered
@@ -219,7 +221,7 @@ function questionHTML(q, no, total, chosen) {
         : '<span class="tag">Not answered</span>';
     const feedback = answered
         ? `<div class="fb ${isRight ? 'ok' : 'bad'}">
-             <p class="fb-title">${isRight ? 'Correct answer' : `Wrong - the answer is ${LETTERS[q.correct]}`}</p>
+             <p class="fb-title">${isRight ? 'Correct answer' : q.tf ? `Wrong - the statement is ${q.correct === 0 ? 'true' : 'false'}` : `Wrong - the answer is ${LETTERS[q.correct]}`}</p>
              <p class="fb-why">${esc(q.why)}</p>
              <p class="fb-ref">${esc(q.ref)}</p>
            </div>`
@@ -256,6 +258,7 @@ function topbar(active) {
         ['#/lectures', 'Lectures', 'lectures'],
         ['#/exams', 'Exams', 'exams'],
         ['#/tf', 'True/False', 'tf'],
+        ['#/mixed', 'Mixed', 'mixed'],
     ];
     return `<header class="topbar">
         <button type="button" class="iconbtn menu" data-act="drawer" aria-label="Open the lecture list">${icon('menu')}</button>
@@ -300,6 +303,7 @@ function sidebarHTML(activeId) {
         <hr class="hr">
         <a class="side-item" href="#/exams"><span class="side-num">${icon('exam')}</span><span class="side-title">Exams</span><span class="side-count">${examsList.length}</span></a>
         <a class="side-item" href="#/tf"><span class="side-num">${icon('check')}</span><span class="side-title">True/False practice</span><span class="side-count">${tfCount()}</span></a>
+        <a class="side-item" href="#/mixed"><span class="side-num">${icon('exam')}</span><span class="side-title">Mixed bank</span><span class="side-count">${mixedBank.questions.length}</span></a>
     </div>`;
 }
 
@@ -317,7 +321,8 @@ function quickCheckHTML() {
     const chosen = typeof state.a === 'string' ? state.a : '-';
     const answered = chosen !== '-';
     const isRight = answered && chosen === LETTERS[item.q.correct];
-    const options = item.q.options
+    const qcLabels = item.q.tf ? ['True', 'False'] : item.q.options;
+    const options = qcLabels
         .map((option, i) => {
             let cls = '';
             if (answered) {
@@ -326,12 +331,12 @@ function quickCheckHTML() {
                 else cls = 'fade';
             }
             return `<button type="button" class="opt ${cls}" data-qc="${i}" ${answered ? 'disabled' : ''}>
-                <span class="letter">${LETTERS[i]}</span><span class="opt-text">${esc(option)}</span></button>`;
+                <span class="letter">${item.q.tf ? (i === 0 ? 'T' : 'F') : LETTERS[i]}</span><span class="opt-text">${esc(option)}</span></button>`;
         })
         .join('');
     const fb = answered
         ? `<div class="qc-fb ${isRight ? 'ok' : 'bad'}">
-             <b>${isRight ? 'Correct' : `Wrong - the answer is ${LETTERS[item.q.correct]}`}</b>
+             <b>${isRight ? 'Correct' : item.q.tf ? `Wrong - the statement is ${item.q.correct === 0 ? 'true' : 'false'}` : `Wrong - the answer is ${LETTERS[item.q.correct]}`}</b>
              <p class="fb-why" style="margin-top:5px">${esc(item.q.why)}</p>
              <a class="qc-src" href="#/lecture/${item.lesson.id}">Open ${esc(item.lesson.no)} · ${esc(item.lesson.title)}</a>
            </div>`
@@ -380,6 +385,7 @@ function renderHome() {
     const all = overall();
     const pct = all.total ? Math.round((all.answered / all.total) * 100) : 0;
     const examTotal = examsList.reduce((n, exam) => n + exam.questions.length, 0);
+    const mixedRow = mixedState();
     const lectureRows = lessons
         .map((lesson, index) => {
             const row = answeredIn(lesson);
@@ -403,7 +409,7 @@ function renderHome() {
         `<div class="card">
             <p class="eyebrow">HUM x71 · final on Wednesday 30 December</p>
             <h1 class="h1">Engineering Law, Ethics and Business Foundations</h1>
-            <p class="lead">Sixteen lectures as study pages, questions after every part marked on the spot with an explanation, and five exams that end with a score. Everything is written from your own course files.</p>
+            <p class="lead">Sixteen lectures as study pages, questions after every part marked on the spot with an explanation, five exams that end with a score, and a mixed bank across all sixteen at paper difficulty. Everything is written from your own course files.</p>
             <p class="p">Paper shape, from your own practice books: the finals run 90 questions, 60 True/False on Ethics and Law plus 30 multiple choice on Business; the midterm-2 papers run 40 questions, 25 True/False on Ethics and Law plus 15 multiple choice on Business.</p>
             <hr class="hr">
             <div class="stats">
@@ -446,6 +452,16 @@ function renderHome() {
                 </a>`;
             })
             .join('')}
+        <h2 class="h2" style="margin:26px 0 12px">Mixed practice bank</h2>
+        <p class="muted" style="font-size:14px;margin:0 0 12px">${mixedBank.questions.length} questions across all sixteen lectures, at the difficulty of the real paper: long scenario stems, options that are half true, and the traps that catch a half-remembered fact. It has its own store and its own score, and it is separate from the five exams and the True/False sets.</p>
+        <a class="exam-card" href="#/mixed">
+            <p class="lec-title">${esc(mixedBank.title)}</p>
+            <p class="lec-meta">${esc(mixedBank.scope)}</p>
+            <div class="exam-meta">
+                <span class="chip">${mixedBank.questions.length} questions</span>
+                ${mixedRow.answered ? `<span class="chip ok">${mixedRow.correct} of ${mixedRow.answered} correct${mixedRow.done ? ' · finished' : ''}</span>` : '<span class="chip amber">Not started</span>'}
+            </div>
+        </a>
         <div class="card" style="margin-top:20px">
             <p class="eyebrow">Gaps in the source</p>
             <p class="p">The Egyptian laws file is entirely scanned images in Arabic with no text layer, so the text coming out of it is thin. I read it by OCR and its pages cover arbitration, labour, the environment (Law 4 of 1994), intellectual property, the regulation of companies (Law 159 of 1981), contracting by public bodies, and trade unions. The lecture is written at the level of headings and concepts, without article numbers, because OCR distorts numbers.</p>
@@ -924,6 +940,187 @@ function bindTf(id, done) {
     };
 }
 
+
+/* ------------------------------------------------------------- mixed bank */
+
+let mixedIndex = -1;
+let mixedGrid = false;
+
+function mixedState() {
+    const total = mixedBank.questions.length;
+    const state = load(mixedKey, { a: '-'.repeat(total), d: 0 });
+    const answers = pad(state.a, total, '-');
+    let correct = 0;
+    let answered = 0;
+    mixedBank.questions.forEach((q, i) => {
+        if (answers[i] === '-') return;
+        answered += 1;
+        if (answers[i] === LETTERS[q.correct]) correct += 1;
+    });
+    return { answers, answered, correct, wrong: answered - correct, total, done: !!state.d };
+}
+
+function mixedReviewHTML(answers) {
+    return mixedBank.questions
+        .map((q, i) => {
+            const a = answers[i] || '-';
+            const right = a === LETTERS[q.correct];
+            const tag =
+                a === '-'
+                    ? '<span class="tag">Unanswered</span>'
+                    : right
+                    ? '<span class="tag ok">Correct</span>'
+                    : `<span class="tag bad">Wrong - you chose ${a}</span>`;
+            const answer = q.tf ? (q.correct === 0 ? 'True' : 'False') : `${LETTERS[q.correct]}: ${q.options[q.correct]}`;
+            return `<div class="rev"><div class="q-top"><span class="q-no">Question ${i + 1}</span>${tag}</div>
+                <p class="rev-stem">${esc(q.stem)}</p>
+                <p class="rev-right">Answer ${esc(answer)}</p>
+                <p class="rev-why">${esc(q.why)}</p>
+                <p class="fb-ref">${esc(q.ref)}</p></div>`;
+        })
+        .join('');
+}
+
+function renderMixed() {
+    const total = mixedBank.questions.length;
+    const keys = mixedBank.questions.map((q) => LETTERS[q.correct]);
+    const row = mixedState();
+    const answers = row.answers;
+
+    if (row.done) {
+        app.innerHTML = shell(
+            'mixed',
+            `<div class="card">
+                <p class="eyebrow">${esc(mixedBank.scope)}</p>
+                <h1 class="h1">${esc(mixedBank.title)}</h1>
+                <p class="lead">${total} questions, finished</p>
+            </div>
+            <div class="card">
+                ${scoreHTML('Score in the mixed bank', row.correct, row.wrong, total - row.answered, 'Retry only the questions I got wrong')}
+                ${total - row.answered > 0 ? `<p class="p" style="margin-top:14px">${total - row.answered} questions are still unanswered. You can go back and finish them.</p>` : ''}
+                <div class="bar"><button type="button" class="btn" data-act="resume">Back to the bank to finish</button></div>
+            </div>
+            <h2 class="h2" style="margin:22px 0 12px">Every question, with the reason</h2>
+            <div class="review">${mixedReviewHTML(answers)}</div>`,
+            null
+        );
+        bindMixed(true);
+        return;
+    }
+
+    if (mixedIndex < 0) {
+        const first = answers.split('').findIndex((a) => a === '-');
+        mixedIndex = first < 0 ? 0 : first;
+    }
+    const cursor = Math.min(Math.max(0, mixedIndex), total - 1);
+    const grid = mixedBank.questions
+        .map((q, i) => {
+            const a = answers[i] || '-';
+            const stateName = a === '-' ? '' : a === keys[i] ? 'ok' : 'bad';
+            return `<button type="button" class="gn ${stateName} ${i === cursor ? 'cur' : ''}" data-jump="${i}">${i + 1}</button>`;
+        })
+        .join('');
+    app.innerHTML = shell(
+        'mixed',
+        `<div class="card">
+            <p class="eyebrow">${esc(mixedBank.scope)}</p>
+            <h1 class="h1">${esc(mixedBank.title)}</h1>
+            <p class="lead">${total} questions. Long scenarios, half-true options and traps, drawn from all sixteen lectures. Every answer locks as you pick it, and the reason and its slide appear at once.</p>
+            <p class="muted" style="font-size:13px;margin:0">${esc(mixedBank.note)}</p>
+        </div>
+        <div class="exam-top">
+            <span class="exam-count">Answered ${row.answered} of ${total} · ${row.correct} correct so far</span>
+            <button type="button" class="btn small" data-act="grid">${mixedGrid ? 'Hide grid' : 'Question grid'}</button>
+        </div>
+        ${mixedGrid
+            ? `<div class="grid-wrap">
+                 <div class="grid-head"><span>Question grid</span><span>${row.answered} of ${total}</span></div>
+                 <div class="grid" style="max-height:320px;overflow:auto">${grid}</div>
+                 <p class="legend"><span><i class="dot ok"></i> Correct</span><span><i class="dot bad"></i> Wrong</span><span><i class="dot"></i> Left</span></p>
+               </div>`
+            : ''}
+        <div id="q-slot">${questionHTML(mixedBank.questions[cursor], cursor + 1, total, answers[cursor] || '-')}</div>
+        <div class="bar">
+            <button type="button" class="btn" data-act="prev" ${cursor === 0 ? 'disabled' : ''}>Previous</button>
+            <button type="button" class="btn" data-act="next" ${cursor === total - 1 ? 'disabled' : ''}>Next</button>
+            <button type="button" class="btn" data-act="skip">Skip</button>
+            <button type="button" class="btn primary" data-act="finish">Finish and see the score</button>
+        </div>
+        <p class="muted" style="font-size:13px;margin-top:14px">Progress saves itself. Finish whenever you like: the score screen lists every question with its answer and slide, and the ones you got wrong can be retried.</p>`,
+        null
+    );
+    bindMixed(false);
+}
+
+function bindMixed(done) {
+    const main = document.getElementById('main');
+    if (!main) return;
+    const total = mixedBank.questions.length;
+    const keys = mixedBank.questions.map((q) => LETTERS[q.correct]);
+    main.onclick = (event) => {
+        const target = event.target.closest('button');
+        if (!target || target.disabled) return;
+        const state = load(mixedKey, { a: '-'.repeat(total), d: 0 });
+        const answers = pad(state.a, total, '-');
+        const cursor = Math.min(Math.max(0, mixedIndex), total - 1);
+
+        if (target.dataset.jump !== undefined) {
+            mixedIndex = Number(target.dataset.jump);
+            return renderMixed();
+        }
+        if (target.dataset.act === 'resume') {
+            save(mixedKey, { ...state, d: 0 });
+            return renderMixed();
+        }
+        if (target.dataset.act === 'retry') {
+            const kept = answers
+                .split('')
+                .map((a, i) => (a !== '-' && a === keys[i] ? a : '-'))
+                .join('');
+            save(mixedKey, { a: kept, d: 0 });
+            const first = kept.split('').findIndex((a) => a === '-');
+            mixedIndex = first < 0 ? 0 : first;
+            return renderMixed();
+        }
+        if (target.dataset.act === 'grid') {
+            mixedGrid = !mixedGrid;
+            return renderMixed();
+        }
+        if (done) return;
+        if (target.dataset.pick !== undefined) {
+            if (answers[cursor] !== '-') return;
+            const next = answers.split('');
+            next[cursor] = LETTERS[Number(target.dataset.pick)];
+            save(mixedKey, { a: next.join(''), d: 0 });
+            mixedIndex = cursor;
+            return renderMixed();
+        }
+        if (target.dataset.act === 'next') {
+            mixedIndex = Math.min(total - 1, cursor + 1);
+            return renderMixed();
+        }
+        if (target.dataset.act === 'prev') {
+            mixedIndex = Math.max(0, cursor - 1);
+            return renderMixed();
+        }
+        if (target.dataset.act === 'skip') {
+            for (let step = 1; step <= total; step += 1) {
+                const next = (cursor + step) % total;
+                if (answers[next] === '-') {
+                    mixedIndex = next;
+                    return renderMixed();
+                }
+            }
+            mixedIndex = (cursor + 1) % total;
+            return renderMixed();
+        }
+        if (target.dataset.act === 'finish') {
+            save(mixedKey, { a: answers, d: 1 });
+            return renderMixed();
+        }
+    };
+}
+
 /* ------------------------------------------------------------ lesson clicks */
 
 function bindLesson(id) {
@@ -1086,6 +1283,7 @@ function route() {
     else if (parts[0] === 'tf' && parts[1]) {
         renderTfSet(parts[1]);
     } else if (parts[0] === 'tf') renderTfIndex();
+    else if (parts[0] === 'mixed') renderMixed();
     else if (parts[0] === 'lecture' && parts[1]) {
         renderLesson(parts[1]);
         bindLesson(parts[1]);
@@ -1105,6 +1303,7 @@ function route() {
 window.addEventListener('hashchange', () => {
     examIndex = 0;
     tfIndex = 0;
+    mixedIndex = -1;
     showGrid = true;
     route();
 });
