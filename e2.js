@@ -47,6 +47,19 @@ export const L2 = [
       "correct": 3,
       "why": "The lecture calls it an eternal dilemma and branches it into two questions, what the standards are and whether we need them, and whether they are tied to culture, religion and other factors, with examples such as capital punishment, ending a patient's life and using resources for the present generation.",
       "ref": "Lecture 5 — slide 4"
+     },
+     {
+      "id": "lec5x1",
+      "stem": "The lecture describes ethical theories as attempts to provide:",
+      "options": [
+       "clarity and consistency, systematic understanding, and practical guidance in moral matters",
+       "one rule that settles every case",
+       "the legal definition of professional ethics",
+       "a list of virtues to memorise"
+      ],
+      "correct": 0,
+      "why": "The slide defines ethical theories as attempts at clarity and consistency, systematic and comprehensive understanding, and helpful practical guidance.",
+      "ref": "Lecture 5 — slide 3"
      }
     ]
    },
@@ -94,6 +107,27 @@ export const L2 = [
       ],
       "correct": 0,
       "why": "The lecture explains that the two theories are mirror images of each other and gives both examples: the right to life matched by the duty not to kill, and the duty not to deceive matched by the right not to be deceived.",
+      "ref": "Lecture 5 — slide 5"
+     },
+     {
+      "id": "lec5x2",
+      "stem": "Which theory holds that we ought to respect individuals' autonomy?",
+      "options": [
+       "Duty ethics",
+       "Rights ethics",
+       "Virtue ethics",
+       "Self-realization ethics"
+      ],
+      "correct": 0,
+      "why": "Duty ethics rests on principles of duty that respect autonomy; rights ethics rests on respecting human rights, which is why the lecture calls the two mirror images.",
+      "ref": "Lecture 5 — slide 5"
+     },
+     {
+      "id": "lec5x3",
+      "stem": "The lecture calls rights ethics and duty ethics mirror images of each other.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide says so and gives the example: because you have a right to life, I have a duty not to kill you.",
       "ref": "Lecture 5 — slide 5"
      }
     ]
@@ -181,6 +215,19 @@ export const L2 = [
       "correct": 1,
       "why": "The lecture places that principle under utilitarianism for engineers, since it is the working form of maximising the good for everyone affected, and the public is the party most affected by a product or project.",
       "ref": "Lecture 5 — slide 7"
+     },
+     {
+      "id": "lec5x4",
+      "stem": "How does the lecture express utilitarianism for engineers?",
+      "options": [
+       "Engineers shall hold paramount the safety, health and welfare of the public",
+       "Engineers shall maximise the profit of their employer",
+       "Engineers shall obey the law of their country",
+       "Engineers shall respect the autonomy of their client"
+      ],
+      "correct": 0,
+      "why": "The slide gives that sentence as utilitarianism applied to the engineer's professional duties.",
+      "ref": "Lecture 5 — slide 7"
      }
     ]
    },
@@ -250,6 +297,19 @@ export const L2 = [
       "correct": 2,
       "why": "The lecture defines it: right actions are those required by principles of duty in respecting the autonomy (self-determination) of individuals.",
       "ref": "Lecture 5 — slide 12"
+     },
+     {
+      "id": "lec5x5",
+      "stem": "Which of these appears on the lecture's suggested list of important duties?",
+      "options": [
+       "Don't deceive",
+       "Maximise profit",
+       "Obey your employer in all things",
+       "Protect the reputation of the firm"
+      ],
+      "correct": 0,
+      "why": "The list runs from don't kill, don't cause pain and don't disable through don't deceive, keep your promise, don't cheat and obey the law, to do your duty.",
+      "ref": "Lecture 5 — slide 13"
      }
     ]
    },
@@ -323,6 +383,32 @@ export const L2 = [
       "correct": 2,
       "why": "The slide lists the four: (1) a supporting motive for being moral, (2) stimulating moral thought and giving practical guidance with constant questioning, (3) a higher moral standard than usual, (4) above all, providing standards.",
       "ref": "Lecture 5 — slide 20"
+     },
+     {
+      "id": "lec5x6",
+      "stem": "Which of these is a virtue on the lecture's list?",
+      "options": [
+       "Humility",
+       "Arrogance",
+       "Cowardliness",
+       "Dishonesty"
+      ],
+      "correct": 0,
+      "why": "The virtues given are competence, honesty, courage, fairness, loyalty and humility; the vices are their opposites, including arrogance, cowardliness and dishonesty.",
+      "ref": "Lecture 5 — slide 14"
+     },
+     {
+      "id": "lec5x7",
+      "stem": "Two of the four virtues in engineering concern the engineer's relationship with others, public well-being and cooperative practices. What are the other two?",
+      "options": [
+       "Professional competence and personal integrity",
+       "Loyalty and obedience",
+       "Courage and fairness",
+       "Honesty and humility"
+      ],
+      "correct": 0,
+      "why": "The slide splits the four: public well-being and cooperative practices relate to others, professional competence and personal integrity relate to the engineer himself.",
+      "ref": "Lecture 5 — slide 15"
      }
     ]
    },
@@ -369,6 +455,19 @@ export const L2 = [
       "correct": 1,
       "why": "The lecture says virtue ethics gives guidance on loyalty as a virtue, but when different loyalties conflict (the public, the firm, colleagues) it is utilitarianism that gives the guidance. Claiming virtue ethics guides the conflict itself mixes the two cases.",
       "ref": "Lecture 5 — slide 25"
+     },
+     {
+      "id": "lec5x8",
+      "stem": "What is the lecture's answer to the question of which ethical theory is best?",
+      "options": [
+       "No theory has won consensus; they complement each other and usually agree on the right action",
+       "Utilitarianism, because its results can be measured",
+       "Virtue ethics, because character comes first",
+       "Duty ethics, because it gives clear rules"
+      ],
+      "correct": 0,
+      "why": "The slide says none of the five has won consensus, each has versions, and they complement and enrich each other, usually agreeing in particular situations.",
+      "ref": "Lecture 5 — slide 24"
      }
     ]
    }
@@ -455,6 +554,40 @@ export const L2 = [
       "correct": 1,
       "why": "The lecture says licensing gives the public the assurance that qualified people are doing or supervising the engineering work, with legal responsibility resting on the licensed engineer.",
       "ref": "Lecture 6 — slide 6"
+     },
+     {
+      "id": "lec6x1",
+      "stem": "Regulations require that only a licensed engineer may sign, seal or stamp which of these?",
+      "options": [
+       "Reports, plans, drawings and calculations for study estimate or valuation",
+       "Any internal memorandum",
+       "The contract of sale of a plant",
+       "The minutes of site meetings"
+      ],
+      "correct": 0,
+      "why": "The slide lists technical documentation: reports, plans, engineering drawings and calculations for study estimate or valuation, plus design analysis, repair, servicing, maintenance and supervision.",
+      "ref": "Lecture 6 — slide 5"
+     },
+     {
+      "id": "lec6x2",
+      "stem": "A licensed engineer takes legal responsibility for engineering work, products or projects.",
+      "tf": true,
+      "correct": 0,
+      "why": "That is the first line of the licensure slide, and it is why the signature is restricted to the licensed.",
+      "ref": "Lecture 6 — slide 5"
+     },
+     {
+      "id": "lec6x3",
+      "stem": "Which set of enforcement measures does the lecture give for breaches of engineering law?",
+      "options": [
+       "Suspension or loss of license and financial penalties, and imprisonment where gross negligence caused loss of life",
+       "A written warning from the employer",
+       "Transfer to another project",
+       "Removal from the professional society only"
+      ],
+      "correct": 0,
+      "why": "The slide lists suspension or loss of license and financial penalties, and adds imprisonment where gross negligence is shown in a loss of human life.",
+      "ref": "Lecture 6 — slide 6"
      }
     ]
    },
@@ -510,6 +643,27 @@ export const L2 = [
       ],
       "correct": 3,
       "why": "The lecture separates minimal legal compliance from the substance of ethics and uses the D-grade comparison to show that resting on the minimum is not a professional goal.",
+      "ref": "Lecture 6 — slide 14"
+     },
+     {
+      "id": "lec6x4",
+      "stem": "The lecture says laws set the rules for minimal compliance rather than providing the full substance of engineering ethics.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide makes exactly that point, and adds that engineering as social experimentation, that is ethics, fills the gap.",
+      "ref": "Lecture 6 — slide 14"
+     },
+     {
+      "id": "lec6x5",
+      "stem": "Which example does the lecture give of a law that fixes a limit without prescribing the procedure?",
+      "options": [
+       "A maximum permitted value for certain pollutants in the atmosphere",
+       "A requirement to register a company",
+       "A rule on arbitration clauses",
+       "A tax on carbon emissions"
+      ],
+      "correct": 0,
+      "why": "The example is a pollutant limit that does not specify the procedures to fulfil it.",
       "ref": "Lecture 6 — slide 14"
      }
     ]
@@ -570,6 +724,32 @@ export const L2 = [
       ],
       "correct": 2,
       "why": "The lecture defines a regulatory body as an organisation set up to regulate and promote aspects such as safety, auditing, equality and industry standards, issuing publications and guidance and imposing requirements, with the function of protecting the public and supporting trust.",
+      "ref": "Lecture 6 — slide 15"
+     },
+     {
+      "id": "lec6x6",
+      "stem": "Why does the lecture say a regulatory body has to be autonomous?",
+      "options": [
+       "Because it needs to be independent from other branches or arms of the government",
+       "Because it must report to the ministry it regulates",
+       "Because the firms it regulates fund it",
+       "Because the professional society runs it"
+      ],
+      "correct": 0,
+      "why": "The slide says a regulatory body is an autonomous authority and needs independence from the other arms of government.",
+      "ref": "Lecture 6 — slide 15"
+     },
+     {
+      "id": "lec6x7",
+      "stem": "Which pair does the lecture give as the regulatory function?",
+      "options": [
+       "Protect the public and uphold public confidence",
+       "Raise revenue and set prices",
+       "Train engineers and license them",
+       "Write standards and publish them"
+      ],
+      "correct": 0,
+      "why": "The slide closes the definition of a regulatory body with the function: protect the public, uphold public confidence.",
       "ref": "Lecture 6 — slide 15"
      }
     ]
@@ -643,6 +823,27 @@ export const L2 = [
       "correct": 1,
       "why": "The lecture lists the benefits of standards: easier interchange of components, ready-made substitutes for long design specifications, and lower production costs, for manufacturer, client and public.",
       "ref": "Lecture 6 — slide 22"
+     },
+     {
+      "id": "lec6x8",
+      "stem": "Standards, as the lecture defines them, are:",
+      "options": [
+       "explicit specifications that, when followed with care, ensure stated criteria for interchangeability and quality are attained",
+       "laws passed by the national parliament",
+       "codes enacted by a regulatory body",
+       "guidance notes issued by a professional society"
+      ],
+      "correct": 0,
+      "why": "That is the definition on the standards slide; a code is the separate thing, a standard enacted into law by an authority.",
+      "ref": "Lecture 6 — slide 22"
+     },
+     {
+      "id": "lec6x9",
+      "stem": "Product standards facilitate the interchange of components and decrease production costs.",
+      "tf": true,
+      "correct": 0,
+      "why": "Both are on the benefits list, together with standards serving as ready-made substitutes for lengthy design specifications.",
+      "ref": "Lecture 6 — slide 22"
      }
     ]
    },
@@ -713,6 +914,27 @@ export const L2 = [
       "correct": 2,
       "why": "The lecture states that no standard is developed by one person, and that collective cooperation and consensus are required.",
       "ref": "Lecture 6 — slide 31"
+     },
+     {
+      "id": "lec6x10",
+      "stem": "In which year was the first edition of the ASME A17 standard, the safety code for elevators, issued?",
+      "options": [
+       "1921",
+       "1914",
+       "1915",
+       "1963"
+      ],
+      "correct": 0,
+      "why": "A17, the American Standard Safety Code for Elevators, was issued in 1921; 1914 and 1915 belong to the first edition of the Boiler and Pressure Vessel Code, and 1963 to its nuclear section.",
+      "ref": "Lecture 6 — slide 29"
+     },
+     {
+      "id": "lec6x11",
+      "stem": "On the IEEE lifecycle, no standard is developed by one person alone: group collaboration and consensus are required.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide says standards projects start when an idea needs standardising, and that collaboration and consensus are ultimately required.",
+      "ref": "Lecture 6 — slide 31"
      }
     ]
    }
@@ -778,6 +1000,19 @@ export const L2 = [
       "correct": 0,
       "why": "The lecture lists the kinds of engineering law: contracts, intellectual property, workplace (employment, safety and health, discrimination, sick leave, workers' rights), the consequences of non-compliance, and tort arising from negligence.",
       "ref": "Lecture 7 — slides 8-9"
+     },
+     {
+      "id": "lec7x1",
+      "stem": "Which set does the lecture give as the possible outcomes of neglecting engineering laws?",
+      "options": [
+       "Professional censure, license revocation, fines and legal liability",
+       "A warning from the client and nothing more",
+       "Automatic promotion inside the firm",
+       "Loss of the employer's insurance cover"
+      ],
+      "correct": 0,
+      "why": "The slide lists professional censure such as demotion or job loss, revocation of the license, heavy fines, and legal liability with a lawsuit depending on the violation.",
+      "ref": "Lecture 7 — slide 5"
      }
     ]
    },
@@ -819,6 +1054,27 @@ export const L2 = [
       "correct": 1,
       "why": "The lecture says some laws apply internally, such as conflict of interest, confidentiality and whistleblowing, while others (labour, environment, arbitration) are state laws.",
       "ref": "Lecture 7 — slide 7"
+     },
+     {
+      "id": "lec7x2",
+      "stem": "Which of these does the lecture give as a law applied internally inside the engineering organisation?",
+      "options": [
+       "Confidentiality",
+       "The law of contract",
+       "Intellectual property law",
+       "Tort law"
+      ],
+      "correct": 0,
+      "why": "Internal laws are conflict of interest, confidentiality, whistleblowing and similar; contracts, intellectual property and tort are external business laws.",
+      "ref": "Lecture 7 — slide 7"
+     },
+     {
+      "id": "lec7x3",
+      "stem": "Tort, as the lecture defines it, covers civil injuries resulting from negligence, and the courts measure the damages in money, which is liability.",
+      "tf": true,
+      "correct": 0,
+      "why": "That is the slide's definition of tort, and it is the source of the monetary meaning of liability.",
+      "ref": "Lecture 7 — slide 9"
      }
     ]
    },
@@ -901,6 +1157,19 @@ export const L2 = [
       "correct": 1,
       "why": "The lecture gives among the valid reasons: circumstances preventing progress or completion, natural disasters, and breach or default by one party, with the handling stated.",
       "ref": "Lecture 7 — slide 15"
+     },
+     {
+      "id": "lec7x4",
+      "stem": "What share of a project's success does the lecture attribute to careful preparation during contract negotiations?",
+      "options": [
+       "50%",
+       "25%",
+       "75%",
+       "90%"
+      ],
+      "correct": 0,
+      "why": "The slide splits it in half: 50% from careful preparation in contract negotiations, 50% from managing the implementation of the contracts.",
+      "ref": "Lecture 7 — slide 11"
      }
     ]
    },
@@ -985,6 +1254,40 @@ export const L2 = [
       "correct": 2,
       "why": "The lecture says BOT is a financing model in which a private entity builds and operates a facility for a set period and then transfers ownership to government or the public sector, and that BOOT is similar but includes ownership during the operating stage.",
       "ref": "Lecture 7 — slide 21"
+     },
+     {
+      "id": "lec7x5",
+      "stem": "Which contract type quotes a specific rate for each individual unit of work, with the total set by the actual quantities completed?",
+      "options": [
+       "Unit price, or item rate",
+       "Lump sum",
+       "Cost plus",
+       "Time and materials"
+      ],
+      "correct": 0,
+      "why": "The unit price contract quotes a rate per unit, such as per cubic metre of concrete, and is suited to projects where the exact quantities are uncertain at the outset.",
+      "ref": "Lecture 7 — slide 19"
+     },
+     {
+      "id": "lec7x6",
+      "stem": "In a time-and-materials contract, the contractor is paid:",
+      "options": [
+       "for the actual hours worked and the cost of materials used",
+       "a fixed price for the whole project",
+       "all project costs plus a fee",
+       "a rate for each finished unit of work"
+      ],
+      "correct": 0,
+      "why": "The slide defines time and materials as payment for actual hours and materials, suited to an unknown or changing workload but needing accurate tracking.",
+      "ref": "Lecture 7 — slide 20"
+     },
+     {
+      "id": "lec7x7",
+      "stem": "In an internal contract, both the principal and the contractor belong to the same organisation.",
+      "tf": true,
+      "correct": 0,
+      "why": "That is the slide's definition, set against subcontracts, where a specialist firm takes work the main contractor lacks expertise for.",
+      "ref": "Lecture 7 — slide 18"
      }
     ]
    },
@@ -1071,6 +1374,40 @@ export const L2 = [
       ],
       "correct": 3,
       "why": "The lecture lists under the engineer's role and authority: supervising or inspecting the works, issuing certificates, evaluating variations, evaluating and responding to time and money claims, and following the contractor's programme.",
+      "ref": "Lecture 7 — slide 25"
+     },
+     {
+      "id": "lec7x8",
+      "stem": "Which FIDIC book is the short form of contract?",
+      "options": [
+       "The Green Book",
+       "The Red Book",
+       "The Yellow Book",
+       "The Silver Book"
+      ],
+      "correct": 0,
+      "why": "The Green Book created the short form; the Red Book covers employer-designed works, the Yellow design-build, and the Silver EPC and turnkey.",
+      "ref": "Lecture 7 — slide 24"
+     },
+     {
+      "id": "lec7x9",
+      "stem": "The FIDIC Red Book dates back to which year?",
+      "options": [
+       "1957",
+       "1914",
+       "1921",
+       "1963"
+      ],
+      "correct": 0,
+      "why": "The slide dates the Red Book to 1957.",
+      "ref": "Lecture 7 — slide 24"
+     },
+     {
+      "id": "lec7x10",
+      "stem": "The role and authority of the engineer is one of FIDIC's non-project-specific clauses, which should not be modified.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide lists it first among the non-project-specific clauses, with oversight and inspection, issuing certificates, valuing variations and determining claims.",
       "ref": "Lecture 7 — slide 25"
      }
     ]
@@ -1170,6 +1507,45 @@ export const L2 = [
       "correct": 1,
       "why": "The lecture presents dispute management as covering the different resolution methods, and says proactive measures such as clear contracts, risk management and effective communication help manage disputes.",
       "ref": "Lecture 8 — slide 5"
+     },
+     {
+      "id": "lec8x1",
+      "stem": "Which set does the lecture give as the causes of failure in engineering projects?",
+      "options": [
+       "Poor communication, inadequate planning, budget overruns, and technical errors such as material selection and design flaws",
+       "Wrong calculations only",
+       "Adverse weather only",
+       "Dishonesty of the contractor only"
+      ],
+      "correct": 0,
+      "why": "The slide lists a combination: communication, planning, budget, and technical errors including material selection, design flaws and lack of maintenance.",
+      "ref": "Lecture 8 — slide 3"
+     },
+     {
+      "id": "lec8x2",
+      "stem": "Which of these is one of the common causes of disputes that the lecture lists?",
+      "options": [
+       "Payment issues",
+       "The nationality of the contractor",
+       "The size of the contractor's firm",
+       "The currency of the country"
+      ],
+      "correct": 0,
+      "why": "The causes are delays, payment issues, scope and variation, design problems, quality and safety, and contractual issues.",
+      "ref": "Lecture 8 — slide 6"
+     },
+     {
+      "id": "lec8x3",
+      "stem": "In which order does the lecture present the methods of dispute resolution?",
+      "options": [
+       "Negotiation, mediation, arbitration, litigation",
+       "Litigation, arbitration, mediation, negotiation",
+       "Arbitration, negotiation, litigation, mediation",
+       "Mediation, negotiation, litigation, arbitration"
+      ],
+      "correct": 0,
+      "why": "The slide goes from negotiation as the direct initial step, to mediation by a neutral third party, to arbitration as a private judge, to litigation in court as the last resort.",
+      "ref": "Lecture 8 — slide 7"
      }
     ]
    },
@@ -1229,6 +1605,40 @@ export const L2 = [
       "correct": 3,
       "why": "The lecture states that arbitration cannot happen unless it is stipulated in the contract or agreed by the parties.",
       "ref": "Lecture 8 — slide 19"
+     },
+     {
+      "id": "lec8x4",
+      "stem": "Arbitration can take place only if it is provided for in a contract, or agreed upon by the parties.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide states that condition plainly, which is why the arbitration clause is written into the original contract.",
+      "ref": "Lecture 8 — slide 19"
+     },
+     {
+      "id": "lec8x5",
+      "stem": "How is the decision-maker chosen in arbitration, compared with litigation?",
+      "options": [
+       "The parties choose the arbitrator, while the court assigns the judge",
+       "The court assigns both",
+       "The parties choose both",
+       "A government ministry assigns both"
+      ],
+      "correct": 0,
+      "why": "The slide contrasts selecting a subject matter expert: the parties pick the arbitrator, often for expertise, while the litigation judge is assigned without their input.",
+      "ref": "Lecture 8 — slide 22"
+     },
+     {
+      "id": "lec8x6",
+      "stem": "The litigation process begins with which step?",
+      "options": [
+       "Filing a claim",
+       "Discovery",
+       "Expert testimony",
+       "The judgment"
+      ],
+      "correct": 0,
+      "why": "The six steps run: filing a claim, pleadings, discovery, expert testimony, trial, judgment.",
+      "ref": "Lecture 8 — slide 12"
      }
     ]
    },
@@ -1313,6 +1723,40 @@ export const L2 = [
       "correct": 2,
       "why": "The lecture says practices such as obtaining third-party reviews on large projects, keeping written contracts and creating a detailed record of decisions help reduce liability.",
       "ref": "Lecture 8 — slide 26"
+     },
+     {
+      "id": "lec8x7",
+      "stem": "Engineering civil liability is defined in the lecture as:",
+      "options": [
+       "the legal responsibility engineers have for their work, including mistakes, errors or failures that lead to harm or damages",
+       "the duty to pay tax on a project",
+       "the employer's responsibility for its employees",
+       "the obligation to follow the building code"
+      ],
+      "correct": 0,
+      "why": "The slide defines it as legal responsibility for work, covering mistakes, errors or failures in designs or services that lead to harm, with lawsuits, penalties and license revocation as consequences.",
+      "ref": "Lecture 8 — slide 24"
+     },
+     {
+      "id": "lec8x8",
+      "stem": "Liability is often determined by whether the engineer met:",
+      "options": [
+       "the standard of care expected of a reasonably prudent professional in the field",
+       "the letter of the contract",
+       "the minimum of the code",
+       "whatever the client expected"
+      ],
+      "correct": 0,
+      "why": "The key aspects slide sets the standard of care as the test: what a reasonably prudent professional in that field would do.",
+      "ref": "Lecture 8 — slide 26"
+     },
+     {
+      "id": "lec8x9",
+      "stem": "Professional liability insurance covers legal defence costs and settlements even if the allegations are untrue.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide says so, and adds that the premium depends on the number of employees, the type of project and revenue.",
+      "ref": "Lecture 8 — slide 26"
      }
     ]
    },
@@ -1392,6 +1836,40 @@ export const L2 = [
       ],
       "correct": 0,
       "why": "The lecture lists assisting unlicensed persons to practise engineering among the areas of criminal liability, describing it as an ethical breach and possibly a crime because it endangers public safety.",
+      "ref": "Lecture 8 — slide 31"
+     },
+     {
+      "id": "lec8x10",
+      "stem": "Criminal liability requires a guilty mind, which the lecture describes as the engineer having acted:",
+      "options": [
+       "intentionally, knowingly cutting corners, or with willful disregard for safety",
+       "by accident",
+       "on a manager's instruction",
+       "without knowing the law"
+      ],
+      "correct": 0,
+      "why": "The slide contrasts criminal with civil liability exactly on that point: intent, knowing corner-cutting, or willful and intentional disregard for safety and property rights.",
+      "ref": "Lecture 8 — slide 29"
+     },
+     {
+      "id": "lec8x11",
+      "stem": "Negligent homicide is given in the lecture as a charge that can follow from:",
+      "options": [
+       "gross negligence leading to serious injury or death",
+       "a breach of contract",
+       "late delivery of a project",
+       "a dispute over payment"
+      ],
+      "correct": 0,
+      "why": "Under key areas of criminal liability, gross negligence that leads to serious injury or death, as in a structural collapse, can bring charges such as negligent homicide.",
+      "ref": "Lecture 8 — slide 30"
+     },
+     {
+      "id": "lec8x12",
+      "stem": "Environmental crimes, including illegal dumping or pollution during a project, can lead to criminal prosecution.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide lists environmental crimes among the key areas of criminal liability, next to worksite safety violations and aiding unlawful practice.",
       "ref": "Lecture 8 — slide 31"
      }
     ]

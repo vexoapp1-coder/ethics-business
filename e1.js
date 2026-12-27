@@ -69,6 +69,27 @@ export const L1 = [
       "correct": 3,
       "why": "The slide says \"Moving from one group to another is NOT allowed\" while also saying attendance is not tracked. Not tracking attendance is not permission to switch groups; the two rules are separate.",
       "ref": "Lecture 1 — slide 6"
+     },
+     {
+      "id": "lec1x1",
+      "stem": "The first midterm is worth 25 marks and the second is worth 20. Which statement gives the two weights the right way round?",
+      "options": [
+       "First 25, second 20",
+       "First 20, second 25",
+       "First 30, second 20",
+       "First 25, second 15"
+      ],
+      "correct": 0,
+      "why": "The evaluation slide gives the first midterm 25 marks and the second 20, with the final at 50 and attendance at 5.",
+      "ref": "Lecture 1 — slide 6"
+     },
+     {
+      "id": "lec1x2",
+      "stem": "The two midterms put ethics, law and marketing on one paper rather than splitting the paper by topic.",
+      "tf": true,
+      "correct": 0,
+      "why": "The evaluation slide says the two midterms include ethics, laws and marketing in one exam.",
+      "ref": "Lecture 1 — slide 6"
      }
     ]
    },
@@ -114,6 +135,27 @@ export const L1 = [
       ],
       "correct": 3,
       "why": "The slide poses the question as a group discussion and follows it with five applied questions: whether it can be applied, by whom, when, how, and what the challenges are. The lecture does not conclude that character is enough, nor that it cannot be learned; it moves the argument to application.",
+      "ref": "Lecture 1 — slide 16"
+     },
+     {
+      "id": "lec1x3",
+      "stem": "According to the lecture, engineering ethics is a real issue above all because:",
+      "options": [
+       "engineering projects cost a lot of money",
+       "large projects affect large numbers of people",
+       "engineers are not trained in ethics at university",
+       "the law requires an ethics statement on every project"
+      ],
+      "correct": 1,
+      "why": "The lecture's reason is the reach of the work: large projects affect large numbers of people, which is what makes the ethics of the engineer a real issue.",
+      "ref": "Lecture 1 — slide 11"
+     },
+     {
+      "id": "lec1x4",
+      "stem": "The lecture opens the subject with a group discussion on whether an ethical person can be an ethical engineer without guidance.",
+      "tf": true,
+      "correct": 0,
+      "why": "The group-discussion slide puts that question first, then adds the applied questions: can it be applied, by whom, when, how, and what the challenges are.",
       "ref": "Lecture 1 — slide 16"
      }
     ]
@@ -164,6 +206,27 @@ export const L1 = [
       ],
       "correct": 3,
       "why": "The third element on the slide is \"Actively promoting the public's well-being\". The student's answer covers the first two only, which turns the definition into a passive one.",
+      "ref": "Lecture 1 — slide 23"
+     },
+     {
+      "id": "lec1x5",
+      "stem": "Promoting the well-being of the public is defined on the slide as three elements. Which one is the element of preventing harm?",
+      "options": [
+       "Not engaging in acts the profession forbids",
+       "Preventing harm to the public",
+       "Obeying the law of the country",
+       "Reporting to the professional body"
+      ],
+      "correct": 1,
+      "why": "The three elements are: not engaging in professionally prohibited actions, preventing harm to the public, and actively promoting the public's well-being.",
+      "ref": "Lecture 1 — slide 23"
+     },
+     {
+      "id": "lec1x6",
+      "stem": "An engineer who avoids every act the profession forbids has, by that alone, promoted the public's well-being as the lecture defines it.",
+      "tf": true,
+      "correct": 1,
+      "why": "Avoiding prohibited acts is only the first of three elements; preventing harm and actively promoting well-being are the other two.",
       "ref": "Lecture 1 — slide 23"
      }
     ]
@@ -226,6 +289,40 @@ export const L1 = [
       ],
       "correct": 3,
       "why": "The slide says attention went to products and their impact on society rather than to the human drama behind producing them, and that engineers as people were not the focus. Any explanation resting on absent laws or on the number of engineers is not in the lecture; the stated cause is the focus on products at the expense of the people behind them.",
+      "ref": "Lecture 1 — slide 26"
+     },
+     {
+      "id": "lec1x7",
+      "stem": "Which of these engineering organisations was founded in 1884?",
+      "options": [
+       "The Boston Society of Civil Engineers",
+       "The IEEE",
+       "The American Association of Engineers",
+       "The NSPE"
+      ],
+      "correct": 1,
+      "why": "The slide dates the IEEE to 1884; the Boston Society of Civil Engineers is 1848, the American Association of Engineers 1915, and the NSPE 1934.",
+      "ref": "Lecture 1 — slide 30"
+     },
+     {
+      "id": "lec1x8",
+      "stem": "The American steamboat code of 1838 provided for inspecting the safety features of ships and their boilers and engines.",
+      "tf": true,
+      "correct": 0,
+      "why": "That is exactly the scope the slide gives the steamboat code.",
+      "ref": "Lecture 1 — slide 29"
+     },
+     {
+      "id": "lec1x9",
+      "stem": "Engineering ethics became an interdisciplinary discipline, drawing on philosophy, social science, law and business theory, from which decade?",
+      "options": [
+       "The 1840s",
+       "The 1880s",
+       "The 1930s",
+       "The 1970s"
+      ],
+      "correct": 3,
+      "why": "Systematic attention to engineering ethics begins in the 1970s, and that is when it is described as interdisciplinary.",
       "ref": "Lecture 1 — slide 26"
      }
     ]
@@ -290,6 +387,35 @@ export const L1 = [
       "correct": 0,
       "why": "Competence is the engineer as a knowledge expert, which is the power, and responsibility is the requirement to use that power wisely. Safety is a separate third concept: awareness of possible harm and avoiding it.",
       "ref": "Lecture 1 — slide 32"
+     },
+     {
+      "id": "lec1x10",
+      "stem": "Competence, as one of the three key concepts of professional behaviour, means that:",
+      "options": [
+       "the engineer is a knowledge expert",
+       "the engineer avoids all risk",
+       "the engineer answers to a court",
+       "the engineer shares decisions with the public"
+      ],
+      "correct": 0,
+      "why": "The slide defines competence as being a knowledge expert, and adds that this is what the engineering degree gives you.",
+      "ref": "Lecture 1 — slide 32"
+     },
+     {
+      "id": "lec1x11",
+      "stem": "Safety, as a key concept of professional behaviour, means passing the safety course in the engineering curriculum.",
+      "tf": true,
+      "correct": 1,
+      "why": "The slide says safety is awareness of, sensitivity to, and striving to avoid the potential for harm, and adds that it is not just the safety course.",
+      "ref": "Lecture 1 — slide 32"
+     },
+     {
+      "id": "lec1x12",
+      "stem": "The lecture calls responsibility the concept that knowledge has power and must be used wisely, and notes that it can be practised through any group work as a student.",
+      "tf": true,
+      "correct": 0,
+      "why": "Both halves are on the key-concepts slide: responsibility is the wise use of the power that knowledge carries, and group work in study is where it is practised.",
+      "ref": "Lecture 1 — slide 32"
      }
     ]
    },
@@ -314,6 +440,19 @@ export const L1 = [
       ],
       "correct": 3,
       "why": "The slide denies that a rulebook of do's and don'ts exists and says the student must learn analytical tools and apply them to experience in order to judge whether actions are fitting. Turning the discussion into private conscience also misses the point, since conscience alone is not a tool of analysis.",
+      "ref": "Lecture 1 — slide 35"
+     },
+     {
+      "id": "lec1x13",
+      "stem": "Since there is no ethics rulebook of do's and don'ts, what does the lecture say students must learn instead?",
+      "options": [
+       "The full text of the Egyptian laws",
+       "Analytical tools applied to experience",
+       "The code of their own engineering society",
+       "The decisions of past disciplinary cases"
+      ],
+      "correct": 1,
+      "why": "The slide says students need analytical tools, applied to the experience needed to judge actions and decisions in professional life.",
       "ref": "Lecture 1 — slide 35"
      }
     ]
@@ -376,6 +515,19 @@ export const L1 = [
       "correct": 2,
       "why": "Under simulation and prototyping the lecture lists testing the prototype only under the best conditions, or not completing the testing. A closed workshop on flat ground is exactly \"the best conditions\".",
       "ref": "Lecture 2 — slide 7"
+     },
+     {
+      "id": "lec2x1",
+      "stem": "Which task stands at the start of the progression of engineering tasks?",
+      "options": [
+       "Conceptual design",
+       "Detailed analysis",
+       "Simulation and prototyping",
+       "Scheduling of tasks"
+      ],
+      "correct": 0,
+      "why": "The progression begins with conceptual design, then goals, detailed analysis, simulation and prototyping, scheduling, purchasing, fabrication, and so on to recycling.",
+      "ref": "Lecture 2 — slides 4-5"
      }
     ]
    },
@@ -513,6 +665,19 @@ export const L1 = [
       "correct": 2,
       "why": "Under scheduling the lecture lists promising an unrealistic completion date based on insufficient data. Pressing the team is the consequence; the origin of the problem is the promise made at the scheduling stage.",
       "ref": "Lecture 2 — slide 7"
+     },
+     {
+      "id": "lec2x2",
+      "stem": "In the lecture's list, inadequate testing of purchased parts is an ethical problem attached to which task?",
+      "options": [
+       "Purchasing",
+       "Conceptual design",
+       "Assembly and construction",
+       "Quality control"
+      ],
+      "correct": 0,
+      "why": "Purchasing carries the problem of inadequate testing of bought-in parts; the other tasks have their own problems on the same slide.",
+      "ref": "Lecture 2 — slide 7"
      }
     ]
    },
@@ -571,6 +736,27 @@ export const L1 = [
       ],
       "correct": 1,
       "why": "The lecture raises \"dishonesty and management pressure for shortcuts: what is your bottom line?\". The question is neither the code nor the chain of command; it is the line you will not cross.",
+      "ref": "Lecture 2 — slide 10"
+     },
+     {
+      "id": "lec2x3",
+      "stem": "Which cause of engineering problems does the lecture describe as compartmentalised information?",
+      "options": [
+       "A silo mentality",
+       "Group thinking",
+       "Incompetence",
+       "Inattention to performance"
+      ],
+      "correct": 0,
+      "why": "The silo mentality is defined as compartmentalised information, and the remedy given is information sharing.",
+      "ref": "Lecture 2 — slide 10"
+     },
+     {
+      "id": "lec2x4",
+      "stem": "The lecture treats group thinking and shared values as the same thing.",
+      "tf": true,
+      "correct": 1,
+      "why": "The slide says group thinking is different from shared values: group thinking promotes acceptance at the expense of critical thinking.",
       "ref": "Lecture 2 — slide 10"
      }
     ]
@@ -631,6 +817,32 @@ export const L1 = [
       "correct": 2,
       "why": "The slide glosses it as optimism with caution. Any answer that lands on one side only, pure optimism or pure caution, misses the point, because the lecture holds the two together.",
       "ref": "Lecture 2 — slide 14"
+     },
+     {
+      "id": "lec2x5",
+      "stem": "Theme 4 of the seven themes states that:",
+      "options": [
+       "promoting responsible conduct matters more than punishing wrongdoing",
+       "punishing wrongdoing is the only effective deterrent",
+       "legal concerns are more important than ethical concerns",
+       "ethics applies only where the law is silent"
+      ],
+      "correct": 0,
+      "why": "Theme 4 says promoting responsible conduct is even more important than punishing wrongdoings, and that ethical concerns are more important than legal concerns.",
+      "ref": "Lecture 2 — slide 13"
+     },
+     {
+      "id": "lec2x6",
+      "stem": "Theme 7 calls for cautious optimism about technological development. What does that mean?",
+      "options": [
+       "Optimism with caution",
+       "Optimism without any caution",
+       "Caution without any optimism",
+       "Refusing new technology until it is proven"
+      ],
+      "correct": 0,
+      "why": "The slide glosses the phrase as optimism with caution, so it keeps both halves.",
+      "ref": "Lecture 2 — slide 14"
      }
     ]
    },
@@ -689,6 +901,27 @@ export const L1 = [
       "correct": 2,
       "why": "Ethical relativism holds that an act is right within a society when that society's law, custom or tradition accepts it. Relying on \"there is no law\" applies it directly. The lecture raises it as a discussion question (\"Do you approve ethical relativism?\") and presents it as a contested position, not a solution.",
       "ref": "Lecture 2 — slide 20"
+     },
+     {
+      "id": "lec2x7",
+      "stem": "Stakeholder theory, as the lecture presents it, holds that a corporation has responsibilities to:",
+      "options": [
+       "its shareholders only",
+       "every group with a vital stake, including employees, customers, suppliers, local communities and the public",
+       "the government and the regulators",
+       "the engineering profession alone"
+      ],
+      "correct": 1,
+      "why": "The slide lists employees, customers, dealers, suppliers, local communities and the general public as stakeholders the corporation answers to.",
+      "ref": "Lecture 2 — slide 19"
+     },
+     {
+      "id": "lec2x8",
+      "stem": "On stakeholders, the lecture stresses the difference between involving them and merely informing them.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide ends with \"Involving vs. informing !!!\", which is the distinction it wants noticed.",
+      "ref": "Lecture 2 — slide 19"
      }
     ]
    },
@@ -737,6 +970,19 @@ export const L1 = [
       "correct": 3,
       "why": "The slide places the question under step four: being informed about the options and considering every real option available, and only then asking about group thinking.",
       "ref": "Lecture 2 — slide 23"
+     },
+     {
+      "id": "lec2x9",
+      "stem": "Which step of resolving an ethical dilemma comes immediately after moral clarity?",
+      "options": [
+       "Conceptual clarity",
+       "Being informed about the facts",
+       "Being informed about the options",
+       "A well-reasoned decision"
+      ],
+      "correct": 0,
+      "why": "The five steps run: moral clarity, conceptual clarity, informed about the facts, informed about the options, then a well-reasoned decision.",
+      "ref": "Lecture 2 — slides 22-23"
      }
     ]
    },
@@ -782,6 +1028,27 @@ export const L1 = [
       ],
       "correct": 1,
       "why": "The slide sets out the analogy in detail: optimisation and feedback, permissible alternatives, integrating multiple values, unacceptable solutions, uncertainty and ambiguity, a dynamic process, and it states that engineering design does not have only one solution.",
+      "ref": "Lecture 2 — slide 26"
+     },
+     {
+      "id": "lec2x10",
+      "stem": "Why did the focus shift from the ethics of individual engineers to the ethics of corporations?",
+      "options": [
+       "Because large projects needed large organisations, demand for engineers exploded, and training became science-based",
+       "Because corporations became legally responsible persons",
+       "Because individual engineers stopped carrying any responsibility",
+       "Because professional codes of ethics were abolished"
+      ],
+      "correct": 0,
+      "why": "The slide gives three drivers: large projects only big organisations could undertake, exploding demand for engineers, and the demand for science- and mathematics-based training. The shift in focus follows from them.",
+      "ref": "Lecture 2 — slide 24"
+     },
+     {
+      "id": "lec2x11",
+      "stem": "The design analogy says an engineering design has only one solution, which is why a moral decision also has one right answer.",
+      "tf": true,
+      "correct": 1,
+      "why": "The slide insists the opposite: design does not have only one solution, and moral choice likewise involves alternative permissible solutions, uncertainties and feedback.",
       "ref": "Lecture 2 — slide 26"
      }
     ]
@@ -834,6 +1101,19 @@ export const L1 = [
       ],
       "correct": 3,
       "why": "The lecture asks for the concept to be widened to engineering itself: an experiment on a social scale involving human subjects. That idea underpins the rest of the lecture: informed consent, shared responsibility, and monitoring.",
+      "ref": "Lecture 3-1 — slide 5"
+     },
+     {
+      "id": "lec3ax1",
+      "stem": "The lecture enlarges the iterative design process into which idea?",
+      "options": [
+       "Engineering as an experiment on a social scale involving human subjects",
+       "Engineering as a purely commercial activity",
+       "Engineering as a branch of the law",
+       "Engineering as a mathematical proof"
+      ],
+      "correct": 0,
+      "why": "The slide takes the normal iterative design process, with modifications made on test feedback, and enlarges it into engineering as an experiment on a social scale involving human subjects.",
       "ref": "Lecture 3-1 — slide 5"
      }
     ]
@@ -890,6 +1170,27 @@ export const L1 = [
       "correct": 2,
       "why": "The second resemblance is \"Have uncertain outcomes\". The point that a project is not made to produce knowledge belongs to the fourth difference, not to the resemblances.",
       "ref": "Lecture 3-1 — slides 6 and 15"
+     },
+     {
+      "id": "lec3ax2",
+      "stem": "Which similarity between engineering projects and experiments does the lecture list first?",
+      "options": [
+       "Both are carried out in partial ignorance",
+       "Both have fully certain outcomes",
+       "Both need no monitoring",
+       "Both are conducted only in a laboratory"
+      ],
+      "correct": 0,
+      "why": "The three similarities are partial ignorance, uncertain outcomes, and the need for monitoring and feedback, in that order.",
+      "ref": "Lecture 3-1 — slide 6"
+     },
+     {
+      "id": "lec3ax3",
+      "stem": "The lecture says the engineer's talent lies in the ability to accomplish tasks safely with only partial knowledge of scientific laws about nature and society.",
+      "tf": true,
+      "correct": 0,
+      "why": "That sentence sits under partial ignorance, and it is why the safety factor matters.",
+      "ref": "Lecture 3-1 — slide 6"
      }
     ]
    },
@@ -950,6 +1251,19 @@ export const L1 = [
       "correct": 2,
       "why": "The lecture says engineers need to visit workshops and construction sites to learn from workers and testers how far client wishes are met, and that they need an alert, questioning attitude.",
       "ref": "Lecture 3-1 — slides 8-9"
+     },
+     {
+      "id": "lec3ax4",
+      "stem": "Where does the lecture say engineers must go to learn how well the customers' wishes were met?",
+      "options": [
+       "To shop floors and construction sites",
+       "To handbooks and tables",
+       "To computer programs alone",
+       "To the project contract"
+      ],
+      "correct": 0,
+      "why": "The slide sends engineers to shop floors and construction sites to learn from workers and testers.",
+      "ref": "Lecture 3-1 — slide 8"
      }
     ]
    },
@@ -997,6 +1311,19 @@ export const L1 = [
       ],
       "correct": 1,
       "why": "The lecture puts human factors first and notes under design defects that many of them come from unethical practices, so the link between ethics and failure is explicit.",
+      "ref": "Lecture 3-1 — slide 13"
+     },
+     {
+      "id": "lec3ax5",
+      "stem": "Which primary cause of engineering disasters does the lecture put first?",
+      "options": [
+       "Human factors",
+       "Materials failures",
+       "Extreme conditions",
+       "Combinations of causes"
+      ],
+      "correct": 0,
+      "why": "The list opens with human factors, including both ethical failure and accidents, then design flaws, materials failures, extreme conditions, and combinations.",
       "ref": "Lecture 3-1 — slide 13"
      }
     ]
@@ -1068,6 +1395,27 @@ export const L1 = [
       "correct": 3,
       "why": "The last condition of informed consent allows consent by proxy through a group representing a large number of people with the relevant interests and exposure to risk. An announcement is not consent and does not replace it.",
       "ref": "Lecture 3-1 — slide 16"
+     },
+     {
+      "id": "lec3ax6",
+      "stem": "Which of these is not one of the conditions for informed consent that the lecture lists?",
+      "options": [
+       "Consent was given voluntarily",
+       "Consent was based on information a rational person would want",
+       "Consent was offered by a proxy group representing those exposed to the risk",
+       "Consent was obtained after the project had been completed"
+      ],
+      "correct": 3,
+      "why": "The conditions are voluntary consent, informed consent in understandable form, a competent consenter, wide dissemination, and consent by a representative proxy group. Consent after completion is not on the list, and it would defeat the purpose.",
+      "ref": "Lecture 3-1 — slide 16"
+     },
+     {
+      "id": "lec3ax7",
+      "stem": "One contrast the lecture draws is that engineering projects are not necessarily designed to produce very much knowledge.",
+      "tf": true,
+      "correct": 0,
+      "why": "The fourth contrast says exactly that, which separates a project from an experiment whose aim is knowledge.",
+      "ref": "Lecture 3-1 — slide 15"
      }
     ]
    },
@@ -1148,6 +1496,27 @@ export const L1 = [
       ],
       "correct": 1,
       "why": "The lecture lists exactly these three under the difficulties of accountability: fragmentation of work, diffusion of accountability, and pressure to move on before the current project has run long enough to be monitored.",
+      "ref": "Lecture 3-1 — slide 20"
+     },
+     {
+      "id": "lec3ax8",
+      "stem": "The lecture's proper definition of being accountable has three parts. Two are being willing to submit one's actions to moral inspection and being open. What is the third?",
+      "options": [
+       "Being responsive to the assessments of others",
+       "Being loyal to the employer in public",
+       "Being silent about the failures of colleagues",
+       "Being protected by the professional body"
+      ],
+      "correct": 0,
+      "why": "The slide defines accountability as willingness to submit one's actions to moral inspection, being open, and being responsive to the assessments of others. Being blameworthy is the usual, narrower understanding it corrects.",
+      "ref": "Lecture 3-1 — slide 20"
+     },
+     {
+      "id": "lec3ax9",
+      "stem": "The fragmentation of work on large projects makes accountability easier.",
+      "tf": true,
+      "correct": 1,
+      "why": "Fragmentation of work, the diffusion of accountability within large institutions, and pressure to move to the next project are the lecture's difficulties for accountability.",
       "ref": "Lecture 3-1 — slide 20"
      }
     ]
@@ -1235,6 +1604,40 @@ export const L1 = [
       "correct": 1,
       "why": "The lecture presents the case as an accepted or unavoidable conflict, since the inspector comes from the very industry he regulates, so the answer is to manage it rather than deny it. The other explanations are not in the lecture.",
       "ref": "Lecture 3-2 — slide 8"
+     },
+     {
+      "id": "lec3bx1",
+      "stem": "A conflict of interest, as the lecture defines it, is a situation in which:",
+      "options": [
+       "a professional has an interest that, if pursued, might keep him from meeting his obligations to employers or clients",
+       "two engineers disagree about a design decision",
+       "the client and the contractor disagree about the price",
+       "an engineer is employed by two firms at the same time"
+      ],
+      "correct": 0,
+      "why": "The definition turns on the professional's own interest competing with his obligations, not on a disagreement between parties.",
+      "ref": "Lecture 3-2 — slide 5"
+     },
+     {
+      "id": "lec3bx2",
+      "stem": "Working in one's spare time for another company is called, in the lecture's list of conflict-of-interest examples:",
+      "options": [
+       "Moonlighting",
+       "A kickback",
+       "Insider information",
+       "A bribe"
+      ],
+      "correct": 0,
+      "why": "The slide names moonlighting as working in one's spare time for another company, alongside gifts, bribes, kickbacks and insider information.",
+      "ref": "Lecture 3-2 — slide 5"
+     },
+     {
+      "id": "lec3bx3",
+      "stem": "Accepting gifts, bribes and kickbacks is given in the lecture as an example of a conflict of interest.",
+      "tf": true,
+      "correct": 0,
+      "why": "The examples on the definition slide begin with accepting gifts, bribes and kickbacks.",
+      "ref": "Lecture 3-2 — slide 5"
      }
     ]
    },
@@ -1309,6 +1712,40 @@ export const L1 = [
       "correct": 3,
       "why": "The lecture says plainly \"When in doubt, check first\", after listing the wide scope of a non-disclosure agreement, which covers product information, the production process, proprietary code and any third-party information.",
       "ref": "Lecture 3-2 — slide 12"
+     },
+     {
+      "id": "lec3bx4",
+      "stem": "Confidentiality is defined in the lecture as keeping secret the information:",
+      "options": [
+       "specified by an employer or client, especially proprietary information and trade secrets",
+       "that the engineer himself judges to be sensitive",
+       "that a government body has classified",
+       "that appears in the contract price"
+      ],
+      "correct": 0,
+      "why": "The definition keys confidentiality to information specified by the employer or client, proprietary information and trade secrets, plus privileged project information.",
+      "ref": "Lecture 3-2 — slide 10"
+     },
+     {
+      "id": "lec3bx5",
+      "stem": "Which of these does the lecture give as a justification for confidentiality?",
+      "options": [
+       "Respect for the autonomy of individuals and corporations",
+       "Protecting the company from prosecution",
+       "Keeping salaries out of the public eye",
+       "Avoiding the competition law"
+      ],
+      "correct": 0,
+      "why": "The justifications are respect for autonomy, an atmosphere of trustworthiness, and the public benefit of encouraging investment in development.",
+      "ref": "Lecture 3-2 — slide 11"
+     },
+     {
+      "id": "lec3bx6",
+      "stem": "The lecture sets no limits to confidentiality: whatever the employer specifies stays secret.",
+      "tf": true,
+      "correct": 1,
+      "why": "The slide gives a limit: confidentiality cannot be used to hide misdeeds, which is where the line has to be drawn and what can force employees to whistleblow.",
+      "ref": "Lecture 3-2 — slide 11"
      }
     ]
    },
@@ -1415,6 +1852,40 @@ export const L1 = [
       "correct": 0,
       "why": "The sound procedures include promptness, a calm manner focused on the issue rather than personal criticism, keeping supervisors informed, and accuracy in notes with formal records kept.",
       "ref": "Lecture 3-2 — slides 20-22"
+     },
+     {
+      "id": "lec3bx7",
+      "stem": "Whistleblowing, as the lecture defines it, means conveying information about a significant moral problem to someone able to act on it, and doing so:",
+      "options": [
+       "outside approved organisational channels, or against strong pressure",
+       "through the approved channels and nowhere else",
+       "only after leaving the organisation",
+       "only with the employer's written consent"
+      ],
+      "correct": 0,
+      "why": "The definition's last element is that it happens outside approved channels or against strong pressure to stay silent; going through approved channels is not whistleblowing on this definition.",
+      "ref": "Lecture 3-2 — slide 14"
+     },
+     {
+      "id": "lec3bx8",
+      "stem": "An employee conveys the information to someone inside the organisation, but outside the approved channels. Which type of whistleblowing is that?",
+      "options": [
+       "Internal",
+       "External",
+       "Open",
+       "Anonymous"
+      ],
+      "correct": 0,
+      "why": "Internal whistleblowing stays inside the organisation; external goes outside it, and open or anonymous describes whether identity is revealed.",
+      "ref": "Lecture 3-2 — slide 15"
+     },
+     {
+      "id": "lec3bx9",
+      "stem": "One of the conditions for permissible whistleblowing is that the concerns have been reported to immediate superiors.",
+      "tf": true,
+      "correct": 0,
+      "why": "Condition 3 is reporting to immediate superiors, and condition 4 takes the regular channels up to the highest levels of management.",
+      "ref": "Lecture 3-2 — slide 17"
      }
     ]
    },
@@ -1479,6 +1950,40 @@ export const L1 = [
       "correct": 0,
       "why": "The closing slide lists laws, engineering associations and employee groups, the government accountability project, and the public sharing responsibility and calling for laws protecting whistleblowers.",
       "ref": "Lecture 3-2 — slide 23"
+     },
+     {
+      "id": "lec3bx10",
+      "stem": "Which of these does the lecture list as a commonsense procedure before going outside the organisation?",
+      "options": [
+       "Consult the ethics committee of your professional society",
+       "Publish the documents to the press at once",
+       "Resign from the organisation first",
+       "Wait until the project is finished"
+      ],
+      "correct": 0,
+      "why": "Procedure 7 says to consult the ethics committee of your professional society before going outside, and procedure 8 to consult a lawyer about legal liability.",
+      "ref": "Lecture 3-2 — slide 22"
+     },
+     {
+      "id": "lec3bx11",
+      "stem": "Who protects a whistleblower, according to the lecture's closing list?",
+      "options": [
+       "Laws, engineering associations and employee groups, government accountability projects, and the public",
+       "The employer's own management",
+       "The client whose project is affected",
+       "No one, which is why whistleblowing is discouraged"
+      ],
+      "correct": 0,
+      "why": "The protection slide lists laws, engineering associations and employee groups, the government accountability project, and the public, which shares responsibility and calls for protective laws.",
+      "ref": "Lecture 3-2 — slide 23"
+     },
+     {
+      "id": "lec3bx12",
+      "stem": "Being accurate in one's observations and claims, and keeping formal records of relevant events, is one of the lecture's commonsense procedures.",
+      "tf": true,
+      "correct": 0,
+      "why": "Procedure 5 asks for accuracy and formal records, and procedure 4 for keeping supervisors informed.",
+      "ref": "Lecture 3-2 — slide 21"
      }
     ]
    }
@@ -1548,6 +2053,35 @@ export const L1 = [
       "correct": 3,
       "why": "The lecture lists those three failures (underestimation, overestimation, no judgement at all) as the problems with Lowrance's definition, and they are exactly why the better definition is needed.",
       "ref": "Lecture 4 — slide 5"
+     },
+     {
+      "id": "lec4x1",
+      "stem": "The lecture quotes a definition: a thing is safe if its risks are judged to be acceptable. Who is credited with it?",
+      "options": [
+       "William W. Lowrance",
+       "Thomas Donaldson",
+       "Martin and Schinzinger",
+       "The ASME"
+      ],
+      "correct": 0,
+      "why": "The concept-of-safety slide attributes the definition to William W. Lowrance, then improves on it because people misjudge risks or make no judgment at all.",
+      "ref": "Lecture 4 — slide 5"
+     },
+     {
+      "id": "lec4x2",
+      "stem": "The lecture prefers a definition under which a thing is safe if its risks, were they fully known, would be judged acceptable by a reasonable person in light of their settled value principles.",
+      "tf": true,
+      "correct": 0,
+      "why": "That is the better definition the slide gives after pointing out that risks are under- or over-estimated, or never judged at all.",
+      "ref": "Lecture 4 — slide 5"
+     },
+     {
+      "id": "lec4x3",
+      "stem": "The lecture illustrates settled value principles by contrasting Japanese business ethics, defined in terms of loyalty, with the American emphasis on liberty and individual freedom.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide takes the contrast from Donaldson's article on values in tension, and uses it to show that what a reasonable person accepts depends on settled values.",
+      "ref": "Lecture 4 — slide 6"
      }
     ]
    },
@@ -1590,6 +2124,14 @@ export const L1 = [
       ],
       "correct": 1,
       "why": "The lecture says absolute safety cannot be achieved or financed, because no activity is entirely free of risk and no degree of safety satisfies everyone in every circumstance. Reducing safety to a numerical factor is not in the lecture: a factor lowers risk, it does not guarantee zero.",
+      "ref": "Lecture 4 — slide 8"
+     },
+     {
+      "id": "lec4x4",
+      "stem": "The lecture states that absolute safety is neither attainable nor affordable.",
+      "tf": true,
+      "correct": 0,
+      "why": "The slide asks whether absolute safety is easy, then answers that it is neither attainable nor affordable, because no product is entirely risk-free and no degree of safety satisfies everyone in all conditions.",
       "ref": "Lecture 4 — slide 8"
      }
     ]
@@ -1673,6 +2215,19 @@ export const L1 = [
       "correct": 3,
       "why": "The fifth factor: whether the likely victims can be identified in advance, and that familiar things which have not hurt us and which we control are not felt as a real risk. That explains the gap between public perception and expert assessment which the lecture points to.",
       "ref": "Lecture 4 — slides 11-12"
+     },
+     {
+      "id": "lec4x5",
+      "stem": "Which factor affecting the acceptability of risk does the lecture list first?",
+      "options": [
+       "Whether the risk is accepted voluntarily",
+       "Whether the potential victims can be identified beforehand",
+       "Whether the effects are immediate or distant",
+       "How the probabilities of harm are presented"
+      ],
+      "correct": 0,
+      "why": "Voluntary acceptance comes first, followed by the effect of knowledge, job-related pressure, whether effects are close at hand, and whether victims are identifiable.",
+      "ref": "Lecture 4 — slide 11"
      }
     ]
    },
@@ -1729,6 +2284,19 @@ export const L1 = [
       "correct": 2,
       "why": "The lecture says risk is seldom intentionally designed into a product and arises because of the many uncertainties facing the three roles: design, manufacturing, and sales and applications.",
       "ref": "Lecture 4 — slide 16"
+     },
+     {
+      "id": "lec4x6",
+      "stem": "Which of these does the lecture name as a secondary cost of an unsafe product, beyond production cost?",
+      "options": [
+       "Litigation and loss of customer goodwill",
+       "The cost of direct materials",
+       "The salary of the design engineer",
+       "The rent of the factory"
+      ],
+      "correct": 0,
+      "why": "The secondary costs listed are warranty expenses, loss of customers after injuries, litigation, downtime in manufacturing, and loss of goodwill.",
+      "ref": "Lecture 4 — slide 15"
      }
     ]
    },
@@ -1789,6 +2357,19 @@ export const L1 = [
       "correct": 1,
       "why": "The third gap: new applications of old technologies, or material and component substitution, render available information less useful. Historical experience helps with standard products and loses its value in a new application.",
       "ref": "Lecture 4 — slide 17"
+     },
+     {
+      "id": "lec4x7",
+      "stem": "Which of these is one of the four gaps the lecture gives in the information available about safety?",
+      "options": [
+       "Problems and causes are not revealed after a legal settlement that carries a nondisclosure condition",
+       "Engineers refuse to read handbooks",
+       "Historical data is always shared between competitors",
+       "New applications always use brand-new materials"
+      ],
+      "correct": 0,
+      "why": "The four gaps are information not freely shared, settlement with nondisclosure, new applications of old technology or material substitution, and safety issues simply not reported.",
+      "ref": "Lecture 4 — slide 17"
      }
     ]
    },
@@ -1848,6 +2429,19 @@ export const L1 = [
       "correct": 3,
       "why": "The lecture says that if risk and benefit can both be readily expressed in a common set of units (lives, dollars), it is relatively easy to carry out a risk-benefit analysis.",
       "ref": "Lecture 4 — slide 19"
+     },
+     {
+      "id": "lec4x8",
+      "stem": "How does the lecture distinguish cost-benefit analysis from risk-benefit analysis?",
+      "options": [
+       "Cost-benefit analysis studies which design has the greatest merit, not the risk",
+       "Cost-benefit analysis always includes the risk",
+       "Cost-benefit analysis is the same thing under another name",
+       "Cost-benefit analysis deals only with environmental damage"
+      ],
+      "correct": 0,
+      "why": "The slide says cost-benefit analysis studies which design, that is which benefit, has the greatest merit, and explicitly adds \"Not the risk\".",
+      "ref": "Lecture 4 — slide 19"
      }
     ]
    },
@@ -1906,6 +2500,14 @@ export const L1 = [
       "correct": 3,
       "why": "The second requirement in the lecture is channels letting employees report dangerous conditions freely without resorting to whistleblowing, which connects the safe exit idea to the protection of whistleblowers in the previous lecture.",
       "ref": "Lecture 4 — slide 22"
+     },
+     {
+      "id": "lec4x9",
+      "stem": "Designing the safe exit is the responsibility of the design engineer.",
+      "tf": true,
+      "correct": 0,
+      "why": "The safe-exits slide ends by placing that design responsibility on the design engineer, with lifeboats and fire escapes as examples.",
+      "ref": "Lecture 4 — slide 21"
      }
     ]
    }
