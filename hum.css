@@ -346,3 +346,29 @@ html[dir="ltr"] .drawer { }
     .grid { grid-template-columns: repeat(6, 1fr); }
     body { font-size: 16.5px; }
 }
+
+/* ------------------------------------------------- spoken lecture summary */
+
+.lesson-bar {
+    display: flex; align-items: center; gap: 8px; flex-wrap: nowrap;
+    margin: 16px 0 6px;
+}
+.listen-mini {
+    flex: 0 0 auto; cursor: pointer; display: inline-flex; align-items: center; gap: 7px;
+    border: 1px solid var(--primary); background: var(--primary); color: #fff;
+    border-radius: 9px; padding: 0 12px; height: 36px; font-size: 13px; font-weight: 600;
+    font-variant-numeric: tabular-nums; position: relative; overflow: hidden;
+    transition: background 180ms, border-color 180ms;
+}
+.listen-mini::before {
+    content: ""; position: absolute; inset-inline-start: 0; top: 0; bottom: 0;
+    width: var(--p, 0%); background: rgba(255, 255, 255, .22); pointer-events: none;
+}
+html[data-theme="dark"] .listen-mini { color: #06201D; }
+.listen-mini:hover { background: var(--primary-hover); border-color: var(--primary-hover); }
+.listen-mini svg { width: 15px; height: 15px; flex: 0 0 auto; }
+.listen-mini.on { background: var(--primary-hover); border-color: var(--primary-hover); }
+.lm-time { position: relative; }
+@media (max-width: 620px) {
+    .listen-mini { padding: 0 10px; font-size: 12px; }
+}

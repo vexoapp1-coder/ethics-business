@@ -175,11 +175,96 @@ const ICONS = {
     exam: '<path d="M7 3h10a2 2 0 0 1 2 2v16l-7-3-7 3V5a2 2 0 0 1 2-2z"/>',
     resume: '<path d="M8 5v14l11-7z"/>',
     close: '<path d="M6 6l12 12M18 6 6 18"/>',
+    play: '<path d="M8 5v14l11-7z"/>',
+    pause: '<path d="M9 5v14M15 5v14"/>',
 };
 
 function icon(name, cls = '') {
     return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="${cls}" aria-hidden="true">${ICONS[name] || ''}</svg>`;
 }
+
+/* ------------------------------------------------- spoken lecture summary */
+
+/* Arabic spoken summary, one file per lecture, in course order. A lecture with
+   no entry simply shows no player. */
+const AUDIO = {
+    lec1: 'audio/hum-01.m4a',
+    lec2: 'audio/hum-02.m4a',
+    lec3a: 'audio/hum-03.m4a',
+    lec3b: 'audio/hum-04.m4a',
+    lec4: 'audio/hum-05.m4a',
+    lec5: 'audio/hum-06.m4a',
+    lec6: 'audio/hum-07.m4a',
+    lec7: 'audio/hum-08.m4a',
+    lec8: 'audio/hum-09.m4a',
+    lec9: 'audio/hum-10.m4a',
+    leclaws: 'audio/hum-11.m4a',
+    bus1: 'audio/hum-12.m4a',
+    bus2: 'audio/hum-13.m4a',
+    bus3: 'audio/hum-14.m4a',
+    bus4: 'audio/hum-15.m4a',
+    bus5: 'audio/hum-16.m4a',
+};
+
+let lessonAudio = null;
+let lessonAudioFor = null;
+
+function audioPill(lessonId) {
+    const live = lessonAudio && lessonAudioFor === lessonId;
+    const playing = live && !lessonAudio.paused;
+    const known = live && Number.isFinite(lessonAudio.duration) && lessonAudio.duration > 0;
+    const pct = known ? (lessonAudio.currentTime / lessonAudio.duration) * 100 : 0;
+    const label = playing ? clock(lessonAudio.currentTime) : known ? clock(lessonAudio.duration) : 'Listen';
+    return `<button type="button" class="listen-mini${playing ? ' on' : ''}" data-listen="${lessonId}" aria-label="Listen to the Arabic summary of this lecture" style="--p:${pct.toFixed(1)}%">${icon(playing ? 'pause' : 'play')}<span class="lm-time">${label}</span></button>`;
+}
+
+function paintPill(pill) {
+    if (!pill || !lessonAudio) return;
+    const playing = !lessonAudio.paused;
+    const known = Number.isFinite(lessonAudio.duration) && lessonAudio.duration > 0;
+    const pct = known ? (lessonAudio.currentTime / lessonAudio.duration) * 100 : 0;
+    pill.classList.toggle('on', playing);
+    pill.style.setProperty('--p', pct.toFixed(1) + '%');
+    const label = playing ? clock(lessonAudio.currentTime) : known ? clock(lessonAudio.duration) : 'Listen';
+    pill.innerHTML = icon(playing ? 'pause' : 'play') + `<span class="lm-time">${label}</span>`;
+}
+
+function pillFor(lessonId) {
+    return document.querySelector(`.listen-mini[data-listen="${lessonId}"]`);
+}
+
+function toggleListen(lessonId) {
+    if (!AUDIO[lessonId]) return;
+    if (!lessonAudio || lessonAudioFor !== lessonId) {
+        if (lessonAudio) lessonAudio.pause();
+        lessonAudio = new Audio();
+        lessonAudio.preload = 'metadata';
+        lessonAudio.src = AUDIO[lessonId];
+        lessonAudioFor = lessonId;
+        lessonAudio.addEventListener('loadedmetadata', () => paintPill(pillFor(lessonAudioFor)));
+        lessonAudio.addEventListener('timeupdate', () => paintPill(pillFor(lessonAudioFor)));
+        lessonAudio.addEventListener('ended', () => {
+            const pill = pillFor(lessonAudioFor);
+            if (!pill) return;
+            pill.classList.remove('on');
+            pill.style.setProperty('--p', '0%');
+            pill.innerHTML = icon('play') + `<span class="lm-time">${clock(lessonAudio.duration || 0)}</span>`;
+        });
+        lessonAudio.play();
+    } else if (lessonAudio.paused) {
+        lessonAudio.play();
+    } else {
+        lessonAudio.pause();
+    }
+    paintPill(pillFor(lessonId));
+}
+
+document.addEventListener('click', (event) => {
+    const pill = event.target.closest('.listen-mini');
+    if (!pill) return;
+    event.preventDefault();
+    toggleListen(pill.dataset.listen);
+});
 
 /* --------------------------------------------------------------- rendering */
 
@@ -546,6 +631,7 @@ function renderLesson(id) {
             <div class="side-head"><span class="side-count">${row.answered} of ${total} questions</span><span class="side-count">${p}%</span></div>
             <div class="side-progress"><i style="width:${p}%"></i></div>
         </div>
+        ${AUDIO[lesson.id] ? `<div class="lesson-bar">${audioPill(lesson.id)}</div>` : ''}
         ${lesson.gap ? `<div class="gap-note"><b>Missing from the source</b>${esc(lesson.gap)}</div>` : ''}
         ${partsHTML}
         <div class="card">
