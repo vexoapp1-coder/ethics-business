@@ -449,7 +449,14 @@ function quickCheckHTML() {
     </div>`;
 }
 
-function shell(active, mainHTML, activeId) {
+function shell(active, mainHTML, activeId, bare = false) {
+    app.classList.toggle('bare', !!bare);
+    if (bare) {
+        return `${topbar(active)}
+    <div class="shell shell-bare">
+        <main id="main">${mainHTML}</main>
+    </div>`;
+    }
     return `${topbar(active)}
     <div class="shell">
         <aside class="sidebar">${sidebarHTML(activeId)}</aside>
@@ -1352,66 +1359,70 @@ function revItemHTML(lecId, item, index, total, chosen) {
       </div>`;
 }
 
-function revSectionHTML(id, title, items, emptyText, intro, open) {
-    const answers = revAnswers(id);
-    const answered = items.filter((item, i) => answers[i]).length;
-    const body = items.length
-        ? items.map((item, i) => revItemHTML(id, item, i, items.length, answers[i] || '-')).join('')
-        : `<p class="p">${esc(emptyText)}</p>`;
-    return `<details class="part" data-rev-part="${id}" ${open ? 'open' : ''}>
-        <summary>
-            ${icon('chev', 'part-chev')}
-            <span class="part-title">${esc(title)}</span>
-            <span class="part-count">${items.length}</span>
-        </summary>
-        <div class="part-body">
-            ${id === 'extra' ? '' : `<div class="lesson-bar">${audioPill(id)}</div>`}
-            ${intro && items.length ? `<p class="p">${esc(intro)}</p>` : ''}
-            ${items.length ? `<div class="side-head" style="margin-top:12px"><span class="side-count rev-count">${answered} of ${items.length} answered</span></div>` : ''}
-            ${body}
-        </div>
-    </details>`;
+/* A revision group is one lecture's questions, or the closing group that the
+   source files under no lecture. The grid lists them; each opens on its own
+   page, full width, questions one after another like an exam paper. */
+function revGroups() {
+    const rows = lessons
+        .map((lesson) => ({ id: lesson.id, no: lesson.no, title: lesson.title, items: revision[lesson.id] || [] }))
+        .filter((row) => row.items.length > 0);
+    rows.push({ id: 'extra', no: 'Closing group', title: 'From the same papers, no lecture given', items: revisionExtra });
+    return rows;
+}
+
+function revCardHTML(group) {
+    const answers = revAnswers(group.id);
+    const answered = group.items.filter((item, i) => answers[i]).length;
+    const pct = group.items.length ? Math.round((answered / group.items.length) * 100) : 0;
+    return `<a class="rev-card" href="#/revision/${group.id}">
+        <p class="eyebrow" style="margin:0 0 6px">${esc(group.no)}</p>
+        <p class="rev-card-title">${esc(group.title)}</p>
+        <p class="rev-card-meta">${group.items.length} ${group.items.length === 1 ? 'question' : 'questions'}${answered ? ` · ${answered} answered` : ''}</p>
+        <div class="lec-bar"><i style="width:${pct}%"></i></div>
+    </a>`;
 }
 
 function renderRevision() {
-    const rows = lessons.map((lesson) => ({ lesson, items: revision[lesson.id] || [] }));
-    const total = rows.reduce((n, row) => n + row.items.length, 0);
-    const filled = rows.filter((row) => row.items.length).length;
-    const firstFilled = rows.findIndex((row) => row.items.length > 0);
-
-    const sections = rows
-        .map((row, index) =>
-            revSectionHTML(
-                row.lesson.id,
-                `${row.lesson.no} · ${row.lesson.title}`,
-                row.items,
-                'The papers carry no question labelled for this lecture, so there is nothing from them to put here.',
-                '',
-                index === firstFilled || Object.keys(revAnswers(row.lesson.id)).length > 0
-            )
-        )
-        .join('');
-
-    const extra = revSectionHTML(
-        'extra',
-        'From the same papers, no lecture given',
-        revisionExtra,
-        '',
-        'The source does not say which lecture these belong to, so they are not filed under any lecture above. Each one still shows the paper it came from.',
-        false
-    );
-
+    const groups = revGroups();
+    const lectures = groups.filter((group) => group.id !== 'extra');
+    const total = groups.reduce((n, group) => n + group.items.length, 0);
+    const quiet = lessons.filter((lesson) => !(revision[lesson.id] || []).length).map((lesson) => `${lesson.no} (${lesson.title})`);
     app.innerHTML = shell(
         'revision',
         `<div class="card">
             <p class="eyebrow">Revision</p>
             <h1 class="h1">Revision by lecture</h1>
-            <p class="lead">Every question from the full-exam papers, under the lecture it belongs to. The Arabic summary for the lecture sits at the top of its section, then its questions. An answer locks as soon as you pick it, and the reason and the paper it came from show straight away.</p>
-            <p class="muted" style="font-size:13px;margin:0">${total} questions across ${filled} lectures, plus ${revisionExtra.length} more from the same papers that name no lecture, in the last section.</p>
+            <p class="lead">Every question from the exam papers, one lecture at a time. Open a lecture, answer its questions, then close it and open the next.</p>
+            <p class="muted" style="font-size:13px;margin:0">${total} questions: ${total - revisionExtra.length} across ${lectures.length} lectures, plus ${revisionExtra.length} from the same papers that name no lecture.</p>
         </div>
-        ${sections}
-        ${extra}`,
-        null
+        <div class="rev-grid">${groups.map(revCardHTML).join('')}</div>
+        ${quiet.length ? `<p class="muted" style="font-size:13px;margin:16px 0 0">The papers carry no question labelled for ${esc(quiet.join(', '))}, so those lectures have no box here.</p>` : ''}`,
+        null,
+        true
+    );
+}
+
+function renderRevisionLecture(id) {
+    const group = revGroups().find((row) => row.id === id);
+    if (!group) return renderMissing();
+    const answers = revAnswers(id);
+    const answered = group.items.filter((item, i) => answers[i]).length;
+    const body = group.items.map((item, i) => revItemHTML(id, item, i, group.items.length, answers[i] || '-')).join('');
+    app.innerHTML = shell(
+        'revision',
+        `<div class="rev-head">
+            <a class="btn small rev-back" href="#/revision">${icon('chev', 'rev-back-ic')} <span>All lectures</span></a>
+            <div class="rev-head-text">
+                <p class="eyebrow" style="margin:0 0 4px">${esc(group.no)}</p>
+                <h1 class="h1" style="margin:0 0 6px">${esc(group.title)}</h1>
+                <p class="muted" style="font-size:13px;margin:0"><span class="rev-count">${answered} of ${group.items.length} answered</span> · pick an answer and it locks, with the reason and the paper it came from</p>
+            </div>
+        </div>
+        ${AUDIO[id] ? `<div class="lesson-bar">${audioPill(id)}</div>` : ''}
+        <div class="rev-paper">${body}</div>
+        <div class="rev-foot"><a class="btn primary" href="#/revision">${icon('close')} <span>Close and back to all lectures</span></a></div>`,
+        null,
+        true
     );
     bindRevision();
 }
@@ -1435,8 +1446,7 @@ function bindRevision() {
         answers[index] = LETTERS[Number(target.dataset.pick)];
         save(revKey(lecId), answers);
         box.outerHTML = revItemHTML(lecId, item, index, items.length, answers[index]);
-        const part = document.querySelector(`.part[data-rev-part="${lecId}"]`);
-        const counter = part && part.querySelector('.rev-count');
+        const counter = document.querySelector('.rev-count');
         if (counter) counter.textContent = `${Object.keys(answers).length} of ${items.length} answered`;
     };
 }
@@ -1520,6 +1530,7 @@ function route() {
         renderTfSet(parts[1]);
     } else if (parts[0] === 'tf') renderTfIndex();
     else if (parts[0] === 'mixed') renderMixed();
+    else if (parts[0] === 'revision' && parts[1]) renderRevisionLecture(parts[1]);
     else if (parts[0] === 'revision') renderRevision();
     else if (parts[0] === 'lecture' && parts[1]) {
         renderLesson(parts[1]);
