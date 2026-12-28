@@ -1,4 +1,5 @@
 import { lessons, examsList, tfSets, mixedBank } from './e0.js';
+import { revision, revisionExtra } from './revision.js';
 
 const LETTERS = 'ABCD';
 const app = document.getElementById('app');
@@ -344,6 +345,7 @@ function topbar(active) {
         ['#/exams', 'Exams', 'exams'],
         ['#/tf', 'True/False', 'tf'],
         ['#/mixed', 'Mixed', 'mixed'],
+        ['#/revision', 'Revision', 'revision'],
     ];
     return `<header class="topbar">
         <button type="button" class="iconbtn menu" data-act="drawer" aria-label="Open the lecture list">${icon('menu')}</button>
@@ -1291,6 +1293,154 @@ function renderMissing() {
     );
 }
 
+/* ---------------------------------------------------------------- revision */
+
+const revKey = (id) => `hum.v1.rev.${id}`;
+
+function revAnswers(id) {
+    const stored = load(revKey(id), {});
+    return stored && typeof stored === 'object' ? stored : {};
+}
+
+function revItems(id) {
+    if (id === 'extra') return revisionExtra;
+    return revision[id] || [];
+}
+
+function revContextHTML(item) {
+    if (!item.ctx) return '';
+    const lines = String(item.ctx).split(' • ');
+    const [start, ...rest] = lines;
+    return `<div class="note"><p class="p"${item.ar ? ' dir="rtl"' : ''}>${esc(start)}</p>${
+        rest.length ? `<ul class="bullets">${rest.map((line) => `<li${item.ar ? ' dir="rtl"' : ''}>${esc(line)}</li>`).join('')}</ul>` : ''
+    }</div>`;
+}
+
+function revItemHTML(lecId, item, index, total, chosen) {
+    const answered = chosen !== '-';
+    const isRight = chosen === LETTERS[item.correct];
+    const dir = item.ar ? ' dir="rtl"' : '';
+    const options = item.options
+        .map((option, i) => {
+            let state = '';
+            if (answered) {
+                if (i === item.correct) state = 'right';
+                else if (LETTERS[i] === chosen) state = 'wrong';
+                else state = 'fade';
+            }
+            return `<button type="button" class="opt ${state}" data-pick="${i}" ${answered ? 'disabled' : ''}>
+                <span class="letter">${item.tf ? (i === 0 ? 'T' : 'F') : LETTERS[i]}</span><span class="opt-text"${dir}>${esc(option)}</span></button>`;
+        })
+        .join('');
+    const tag = answered
+        ? `<span class="tag ${isRight ? 'ok' : 'bad'}">${isRight ? 'Correct' : 'Wrong'}</span>`
+        : '<span class="tag">Not answered</span>';
+    const feedback = answered
+        ? `<div class="fb ${isRight ? 'ok' : 'bad'}">
+             <p class="fb-title">${isRight ? 'Correct answer' : item.tf ? `Wrong - the statement is ${item.correct === 0 ? 'true' : 'false'}` : `Wrong - the answer is ${LETTERS[item.correct]}`}</p>
+             <p class="fb-why"${dir}>${esc(item.why)}</p>
+             ${item.note ? `<p class="fb-why"${dir}><b>Study note</b> · ${esc(item.note)}</p>` : ''}
+             <p class="fb-ref">${esc(item.ref)}</p>
+           </div>`
+        : '';
+    return `<div class="q rev-item" data-rev-lec="${lecId}" data-rev-i="${index}">
+        <div class="q-top"><span class="q-no">Question ${index + 1} of ${total}</span>${tag}</div>
+        ${revContextHTML(item)}
+        <p class="q-stem"${dir}>${esc(item.stem)}</p>
+        <div class="opts">${options}</div>
+        ${feedback}
+      </div>`;
+}
+
+function revSectionHTML(id, title, items, emptyText, intro, open) {
+    const answers = revAnswers(id);
+    const answered = items.filter((item, i) => answers[i]).length;
+    const body = items.length
+        ? items.map((item, i) => revItemHTML(id, item, i, items.length, answers[i] || '-')).join('')
+        : `<p class="p">${esc(emptyText)}</p>`;
+    return `<details class="part" data-rev-part="${id}" ${open ? 'open' : ''}>
+        <summary>
+            ${icon('chev', 'part-chev')}
+            <span class="part-title">${esc(title)}</span>
+            <span class="part-count">${items.length}</span>
+        </summary>
+        <div class="part-body">
+            ${id === 'extra' ? '' : `<div class="lesson-bar">${audioPill(id)}</div>`}
+            ${intro && items.length ? `<p class="p">${esc(intro)}</p>` : ''}
+            ${items.length ? `<div class="side-head" style="margin-top:12px"><span class="side-count rev-count">${answered} of ${items.length} answered</span></div>` : ''}
+            ${body}
+        </div>
+    </details>`;
+}
+
+function renderRevision() {
+    const rows = lessons.map((lesson) => ({ lesson, items: revision[lesson.id] || [] }));
+    const total = rows.reduce((n, row) => n + row.items.length, 0);
+    const filled = rows.filter((row) => row.items.length).length;
+    const firstFilled = rows.findIndex((row) => row.items.length > 0);
+
+    const sections = rows
+        .map((row, index) =>
+            revSectionHTML(
+                row.lesson.id,
+                `${row.lesson.no} · ${row.lesson.title}`,
+                row.items,
+                'The papers carry no question labelled for this lecture, so there is nothing from them to put here.',
+                '',
+                index === firstFilled || Object.keys(revAnswers(row.lesson.id)).length > 0
+            )
+        )
+        .join('');
+
+    const extra = revSectionHTML(
+        'extra',
+        'From the same papers, no lecture given',
+        revisionExtra,
+        '',
+        'The source does not say which lecture these belong to, so they are not filed under any lecture above. Each one still shows the paper it came from.',
+        false
+    );
+
+    app.innerHTML = shell(
+        'revision',
+        `<div class="card">
+            <p class="eyebrow">Revision</p>
+            <h1 class="h1">Revision by lecture</h1>
+            <p class="lead">Every question from the full-exam papers, under the lecture it belongs to. The Arabic summary for the lecture sits at the top of its section, then its questions. An answer locks as soon as you pick it, and the reason and the paper it came from show straight away.</p>
+            <p class="muted" style="font-size:13px;margin:0">${total} questions across ${filled} lectures, plus ${revisionExtra.length} more from the same papers that name no lecture, in the last section.</p>
+        </div>
+        ${sections}
+        ${extra}`,
+        null
+    );
+    bindRevision();
+}
+
+function bindRevision() {
+    const main = document.getElementById('main');
+    if (!main) return;
+    main.onclick = (event) => {
+        const target = event.target.closest('button');
+        if (!target || target.disabled) return;
+        if (target.dataset.pick === undefined) return;
+        const box = target.closest('.rev-item');
+        if (!box) return;
+        const lecId = box.dataset.revLec;
+        const index = Number(box.dataset.revI);
+        const items = revItems(lecId);
+        const item = items[index];
+        if (!item) return;
+        const answers = revAnswers(lecId);
+        if (answers[index]) return;
+        answers[index] = LETTERS[Number(target.dataset.pick)];
+        save(revKey(lecId), answers);
+        box.outerHTML = revItemHTML(lecId, item, index, items.length, answers[index]);
+        const part = document.querySelector(`.part[data-rev-part="${lecId}"]`);
+        const counter = part && part.querySelector('.rev-count');
+        if (counter) counter.textContent = `${Object.keys(answers).length} of ${items.length} answered`;
+    };
+}
+
 function bindChrome() {
     document.querySelectorAll('[data-act="theme"]').forEach((btn) => {
         btn.onclick = () => setTheme(currentTheme() === 'dark' ? 'light' : 'dark');
@@ -1370,6 +1520,7 @@ function route() {
         renderTfSet(parts[1]);
     } else if (parts[0] === 'tf') renderTfIndex();
     else if (parts[0] === 'mixed') renderMixed();
+    else if (parts[0] === 'revision') renderRevision();
     else if (parts[0] === 'lecture' && parts[1]) {
         renderLesson(parts[1]);
         bindLesson(parts[1]);
