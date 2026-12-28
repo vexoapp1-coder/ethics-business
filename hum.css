@@ -372,3 +372,33 @@ html[data-theme="dark"] .listen-mini { color: #06201D; }
 @media (max-width: 620px) {
     .listen-mini { padding: 0 10px; font-size: 12px; }
 }
+
+/* ---------------------------------------------------------------- revision */
+/* The revision views drop the three-column chrome: one full-width column. */
+.shell-bare { grid-template-columns: minmax(0, 1fr); max-width: 1180px; }
+.app.bare .iconbtn.menu { display: none; }
+
+.rev-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; align-items: stretch; }
+.rev-card {
+    display: block; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    box-shadow: var(--shadow-sm); padding: 18px 18px 14px; color: inherit;
+    transition: box-shadow var(--speed), border-color var(--speed);
+}
+.rev-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); color: inherit; }
+.rev-card-title { font-family: var(--serif); font-size: 17px; font-weight: 600; line-height: 1.35; margin: 0 0 6px; }
+.rev-card-meta { font-size: 13px; color: var(--muted); margin: 0; }
+.rev-card .lec-bar { margin-top: 12px; }
+
+.rev-head { display: flex; align-items: flex-start; gap: 16px; }
+.rev-head-text { min-width: 0; }
+.rev-back { flex: none; margin-top: 3px; white-space: nowrap; }
+.rev-back-ic { width: 15px; height: 15px; transform: rotate(180deg); }
+.rev-paper { margin-top: 14px; }
+.rev-paper .q:first-child { margin-top: 0; }
+.rev-foot { margin: 24px 0 0; display: flex; gap: 10px; }
+
+@media (max-width: 620px) {
+    .rev-grid { grid-template-columns: minmax(0, 1fr); }
+    .rev-head { flex-direction: column; gap: 10px; }
+    .rev-back { margin-top: 0; }
+}
